@@ -77,16 +77,16 @@ Tempo total: 7.3 s (inclui subir o servidor)
 ```text
 Athenix · processar ren20251137.pdf para distribuidora
   1. Obrigações extraídas: 170 dispositivos lidos
-  2. Deveres da distribuidora: 153 · outros dispositivos (faculdades, direitos, outros agentes): 16 · fora do perfil: 1
-  3. Prazos: 25 vencidas · 0 nos próximos 90 dias · 2 recorrentes · 126 sem data
+  2. Deveres da distribuidora: 147 · outros dispositivos (faculdades, direitos, outros agentes): 16 · fora do perfil: 1
+  3. Prazos: 8 vencidas (mais 11 itens de detalhe) · 0 nos próximos 90 dias · 2 recorrentes · 126 sem data
   4. Enquadramento na REN 846: 42 identificados no texto · 111 a confirmar (102 com sugestão da IA em cache, marcadas) · 0 sem multa
   5. Temas: 8 · plano gravado em plano.json
 Tempo total: 14.2 s
 ```
 
-  REN 1.174: 167 lidos · 85 deveres · 82 outros · 0 vencidas · 1 nos próximos 90 dias · 2 recorrentes ·
-  0 identificados no texto · 85 a confirmar (79 com sugestão da IA) · 5 temas. Sujeito implícito (a
-  revisar): RN 64 de 153, REN 37 de 85. Marcos de transição (REN): 22 adequação até 03/05/2027, 2 até
+  REN 1.174: 167 lidos · 75 deveres · 10 condicionais (separados) · 82 outros · 0 vencidas · 1 nos próximos 90 dias · 2 recorrentes ·
+  0 identificados no texto · 75 a confirmar (79 com sugestão da IA) · 5 temas. Sujeito implícito (a
+  revisar): RN 64 de 147, REN 37 de 75. Marcos de transição (REN): 22 adequação até 03/05/2027, 2 até
   04/11/2027, 7 vigência a partir de 03/05/2027, 1 a partir de 02/02/2027, 46 em vigor desde 04/11/2026,
   6 a confirmar. Por evento: RN 21 (inclui o item 105, até 15 min / 1 h), REN 1. Tempos de 3 execuções em
   [pitch/metricas.md](pitch/metricas.md).
@@ -134,6 +134,6 @@ Clone novo de `Cacapepe2/Athenix` em `d2b058b` (sem `.env`, sem `.local/`) e ven
 | :-- | :-- | :-- | --: |
 | Instalar | `python -m pip install -r requirements-dev.lock` | ok | 38 s |
 | Testar | `python -m pytest -q` | 507 passed, 6 skipped | 2 min 5 s |
-| Processar | `python -m athenix processar tests/norma_poc/ren20251137.pdf --saida plano.json` | 153 deveres, 8 temas | 16 s |
+| Processar | `python -m athenix processar tests/norma_poc/ren20251137.pdf --saida plano.json` | 147 deveres, 8 temas | 16 s |
 
 Não testado: Python 3.11 local (o CI usa 3.11), Linux e macOS locais (cobertos pelo CI).

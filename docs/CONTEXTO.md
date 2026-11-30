@@ -20,7 +20,7 @@ identificado no texto vem antes do sugerido. "Confirmado" fica reservado à revi
   `fix/vigencia-transicao`. 541 testes Python e 114 do site; gabarito 29/29 (trava v2).
 - `/demo` completa (plano por tema, cenário preliminar x só identificados no texto, diagnóstico
   gerado no site, análise regulatória preliminar). A contagem principal é só de **deveres da
-  distribuidora**: RN 1.137 = 153, REN 1.174 = 85; faculdades, direitos de terceiros, competências
+  distribuidora**: RN 1.137 = 147 (8 vencidas, mais 11 itens de detalhe), REN 1.174 = 75 (mais 10 condicionais, separados); faculdades, direitos de terceiros, competências
   da ANEEL e deveres de outros agentes (RN 16, REN 83) ficam em "Outros dispositivos relevantes", e
   o que não tem dever identificado (RN 59, REN 141) também aparece, nada some em silêncio. Cada infração citada traz fonte, SHA-256 e origem da
   redação, e o export relê o arquivo para conferir o trecho. As duas redações do art. 11, XXIII
@@ -32,7 +32,7 @@ identificado no texto vem antes do sugerido. "Confirmado" fica reservado à revi
   quanto cai se regularizar antes da fiscalização, prazos), as 5 obrigações para olhar primeiro e a
   referência do setor, em linguagem de negócio ("infração grave (Grupo IV)"; mapeamento em
   `landing/src/content/gravidade.ts`). Abre duas normas, ambas pelo mesmo motor: RN 1.137/2025 e
-  **REN 1.174/2026** (abertura do mercado livre; 85 deveres da distribuidora; marcos da transição (arts. 16 e 18): adequação 03/05/2027 e 04/11/2027, vigência 02/02/2027 e 03/05/2027, o resto em vigor desde 04/11/2026; 1 condicional e 2 recorrentes; enquadramento
+  **REN 1.174/2026** (abertura do mercado livre; 75 deveres da distribuidora e 10 condicionais, separados; marcos da transição (arts. 16 e 18): adequação 03/05/2027 e 04/11/2027, vigência 02/02/2027 e 03/05/2027, o resto em vigor desde 04/11/2026; 1 condicional e 2 recorrentes; enquadramento
   só por sugestão de IA, marcada, `docs/enquadramento_ia_ren1174.md`). Sem enquadramento não há valor:
   nada de teto da escala como "pior caso". A página completa `/demo?norma=ren1174` mostra a segunda norma.
 - **Comando único:** `python -m athenix processar <arquivo> --agente distribuidora --saida <json>` (do
