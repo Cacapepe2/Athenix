@@ -51,12 +51,12 @@ Tempo total: 7.3 s (inclui subir o servidor)
 RN ANEEL 1.137/2025 · tests/norma_poc/ren20251137.pdf
   SHA-256 do arquivo = declarado no plano: sim
   obrigacoes: 147 de 147 trechos encontrados
-  outros_dispositivos: 16 de 16 trechos encontrados
+  outros_dispositivos: 22 de 22 trechos encontrados
   sem_dever_identificado: 59 de 59 trechos encontrados
 REN ANEEL 1.174/2026 · tests/fontes_impacto/dou/dou_ren20261174.html
   SHA-256 do arquivo = declarado no plano: sim
   obrigacoes: 75 de 75 trechos encontrados
-  outros_dispositivos: 82 de 82 trechos encontrados
+  outros_dispositivos: 92 de 92 trechos encontrados
   sem_dever_identificado: 141 de 141 trechos encontrados
 Resultado: todas as citações conferem
 ```

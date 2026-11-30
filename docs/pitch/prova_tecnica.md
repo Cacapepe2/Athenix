@@ -13,7 +13,7 @@ Cada linha tem o número e o comando ou arquivo de onde veio. Conferido em 22/11
 4. **Segunda leitura independente: 108 de 108 infrações da REN 846 no mesmo grupo**
    (catálogo Athenix: 109; segunda leitura: 108; em comum: 108; grupo diferente: 0).
    `scripts/demo/conferir_segunda_leitura.py` sobre `.review/gpt/` (respostas de IA, fora do Git)
-5. **Da norma ao plano em 15,3 s (RN 1.137, 31 páginas, 147 deveres) e 12,0 s (REN 1.174, 75 deveres e 10 condicionais, separados)**,
+5. **Da norma ao plano em 16,0 s (RN 1.137, 31 páginas, 147 deveres) e 11,7 s (REN 1.174, 75 deveres e 10 condicionais, separados)**,
    sem IA e sem rede. `python scripts/demo/medir_normas.py --execucoes 3`
 6. **Custo de IA: US$ 1,02 registrados para as duas normas (≈ US$ 0,51 por norma); reprocessar custa
    US$ 0** (as sugestões ficam em cache versionado). `python scripts/demo/custo_ia.py`
