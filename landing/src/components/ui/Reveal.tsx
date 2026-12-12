@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import { motion, type HTMLMotionProps } from 'motion/react'
 
 const ease = [0.16, 1, 0.3, 1] as const
@@ -51,9 +52,9 @@ export function MaskedTitle({
 }) {
   const words = text.split(' ')
   return (
-    <Tag className={className} aria-label={text}>
+    <Tag className={className}>
       {words.map((word, i) => (
-        <span key={i} aria-hidden="true" className="inline-block align-top">
+        <Fragment key={i}><span className="inline-block align-top">
           <motion.span
             className="inline-block"
             initial={{ opacity: 0, y: '0.4em' }}
@@ -62,9 +63,8 @@ export function MaskedTitle({
             transition={{ duration: 0.9, ease, delay: delay + i * 0.035 }}
           >
             {word}
-            {i < words.length - 1 ? ' ' : ''}
           </motion.span>
-        </span>
+        </span>{i < words.length - 1 ? ' ' : ''}</Fragment>
       ))}
     </Tag>
   )

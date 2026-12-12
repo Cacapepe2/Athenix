@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F8F6F1"/>
+  <rect x="0" y="0" width="18" height="630" fill="#C43C2E"/>
+  <g transform="translate(74 58) scale(2.8)">
+    <rect width="32" height="32" rx="7" fill="#111C2F"/>
+    <path d="M7 25 15.2 7h2.4L9.9 25z" fill="#B6A38B"/>
+    <path d="M14.6 25 20 13l5 12h-2.6L20 19.2 17.3 25z" fill="#E9E6E0"/>
+  </g>
+  <g fill="#111C2F" font-family="Arial, sans-serif">
+    <text x="186" y="120" font-size="60" font-weight="700">Athenix</text>
+    <text x="74" y="240" font-size="24" letter-spacing="2">INTELIGÊNCIA REGULATÓRIA</text>
+    <text x="74" y="330" font-size="60" font-weight="700">Da norma da ANEEL</text>
+    <text x="74" y="405" font-size="60" font-weight="700">ao plano de ação.</text>
+    <text x="74" y="475" font-size="28">Deveres, prazos e citações para distribuidoras.</text>
+    <text x="74" y="568" font-size="22">MVP em validação · revisão humana necessária</text>
+    <text x="876" y="568" font-size="22">athenix-two.vercel.app</text>
+  </g>
+</svg>
