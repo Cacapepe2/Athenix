@@ -10,6 +10,9 @@ for (const p of pages) {
   assert.ok(!html.includes('<div id="root"></div>'), `Sem conteúdo em ${p.path}`)
   assert.match(html, /<div id="root" data-dia="\d{4}-\d{2}-\d{2}">/, `Sem o dia do build em ${p.path}`)
   assert.equal(html.match(/<h1[\s>]/g)?.length, 1, `Um único <h1> em ${p.path}`)
+  if (p.path === '/demo' || p.path === '/demo/executivo') {
+    assert.doesNotMatch(html, /<link[^>]+href="[^"]*\/plano-[^"]+\.js"/, `Plano fixo antes de ler ?norma= em ${p.path}`)
+  }
   assert.ok(html.includes('rel="modulepreload"'), `Sem modulepreload do pedaço da rota em ${p.path}`)
   // Uma só marca nas páginas da demo: a da barra lateral (no celular, a barra recolhida conta como a mesma).
   if (p.path !== '/') assert.equal(html.match(/M2\.5 28 13\.2 4h5\.1L7\.6 28z/g)?.length, 2, `Marca repetida em ${p.path}`)

@@ -12,7 +12,7 @@ if (!template.includes(empty)) throw new Error('HTML sem ponto de pré-renderiza
 const fonte = (await readdir(resolve('dist/assets'))).find((f) => /^inter-tight-latin-wght-normal-.*\.woff2$/.test(f))
 if (!fonte) throw new Error('Fonte latin da Inter Tight não encontrada em dist/assets')
 const preload = `<link rel="preload" href="/assets/${fonte}" as="font" type="font/woff2" crossorigin />`
-// Pedaço JS da rota, o que ele importa e os planos que ela mostra sem ?norma= (src/content/carregar-planos.ts): baixados junto com o index.js, não depois dele.
+// Pedaço JS da rota, o que ele importa e os planos da Home da demo: baixados junto com o index.js, não depois dele.
 const manifesto = JSON.parse(await readFile(resolve('dist/.vite/manifest.json'), 'utf8'))
 const pedacos = (chave, vistos = new Set()) => {
   const m = manifesto[chave]
@@ -23,6 +23,8 @@ const pedacos = (chave, vistos = new Set()) => {
 // O plano (sem o detalhe) de cada norma: módulo virtual do vite.config.ts, chave "plano:<caminho>/plano-<slug>.json.js".
 const pedacoDoPlano = (slug) => Object.keys(manifesto).find((k) => k.startsWith('plano:') && k.endsWith(`/plano-${slug}.json.js`)) ?? `plano-${slug}`
 for (const page of pages) {
+  // O HTML est?tico n?o conhece ?norma=. S? a Home da demo sempre usa todos os planos.
+  const planos = page.path === '/demo/inicio' ? planosDaRota(page.path, '') : []
   const body = render(page.path)
   if (body.length < 1000) throw new Error(`Pré-renderização incompleta: ${page.path}`)
   let html = template.replace(empty, `<div id="root" data-dia="${diaDoBuild}">${body}</div>`)
@@ -30,7 +32,7 @@ for (const page of pages) {
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escape(page.description)}" />`)
     .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${escape(page.title)}" />`)
     .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${escape(page.description)}" />`)
-    .replace('</head>', `${preload}${[...planosDaRota(page.path, '').reduce((v, s) => pedacos(pedacoDoPlano(s), v), pedacos(page.entry))].filter((a) => !template.includes(a)).map((a) => `<link rel="modulepreload" crossorigin href="/${a}" />`).join('')}<link rel="canonical" href="https://athenix-two.vercel.app${page.path}" /><meta property="og:url" content="https://athenix-two.vercel.app${page.path}" /><meta name="twitter:title" content="${escape(page.title)}" /><meta name="twitter:description" content="${escape(page.description)}" /></head>`)
+    .replace('</head>', `${preload}${[...planos.reduce((v, s) => pedacos(pedacoDoPlano(s), v), pedacos(page.entry))].filter((a) => !template.includes(a)).map((a) => `<link rel="modulepreload" crossorigin href="/${a}" />`).join('')}<link rel="canonical" href="https://athenix-two.vercel.app${page.path}" /><meta property="og:url" content="https://athenix-two.vercel.app${page.path}" /><meta name="twitter:title" content="${escape(page.title)}" /><meta name="twitter:description" content="${escape(page.description)}" /></head>`)
   const file = resolve('dist', page.file)
   await mkdir(dirname(file), { recursive: true })
   await writeFile(file, html)

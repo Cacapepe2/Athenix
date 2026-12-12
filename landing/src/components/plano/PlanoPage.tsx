@@ -707,6 +707,8 @@ function ItemObrigacao({ o, nivel = 5 }: { o: Obrigacao; nivel?: 2 | 5 }) {
 function PorQue({ o, nivel }: { o: Obrigacao; nivel: 2 | 3 | 4 | 5 }) {
   const H = `h${nivel}` as const
   const espera = useDetalhe() // rascunhos à ANEEL: pedaço de detalhe do plano, pedido ao abrir o dever
+  // O DOU inclui a assinatura após o inciso. O link usa a chave literal completa da fonte.
+  const [inciso, assinatura] = o.marco?.trecho?.split(/ (?=SANDOVAL DE ARAÚJO FEITOSA NETO$)/) ?? []
   const rascunhos = rascunhosDoItem(plano.rascunhos_aneel, o.id)
   return <div className="mt-4 space-y-4 text-sm leading-relaxed">
       <ComparacaoAnterior o={o} />
@@ -725,7 +727,8 @@ function PorQue({ o, nivel }: { o: Obrigacao; nivel: 2 | 3 | 4 | 5 }) {
           <p className="mt-1 text-xs">Entra só no cenário preliminar, marcada como sugerida, até uma pessoa confirmar.</p></div>}
         {!o.enquadramento.length && !o.ia && <p className="mt-1">Enquadramento a confirmar.</p>}</div>
       <div><H className="font-semibold">Prazo</H><p>{o.prazo.texto}{o.prazo.provisorio ? '. Data provisória: calculada a partir da publicação da norma, aguarda confirmação da contagem por uma pessoa.' : '.'}</p>
-        {o.marco?.trecho && <blockquote className="mt-2 border-l-2 border-bronze bg-ivory p-3"><strong><LinkFonte sha256={plano.norma.sha256} trecho={o.marco.trecho}>{o.marco.dispositivo}</LinkFonte></strong> · “{o.marco.trecho}”</blockquote>}</div>
+        {o.marco?.trecho && <blockquote className="mt-2 border-l-2 border-bronze bg-ivory p-3"><strong><LinkFonte sha256={plano.norma.sha256} trecho={o.marco.trecho}>{o.marco.dispositivo}</LinkFonte></strong> · “{inciso}”</blockquote>}
+        {assinatura && <p className="mt-1 text-xs text-ink-soft">Assinatura: {assinatura}</p>}</div>
       {o.premissas.length > 0 && <div><H className="font-semibold">Premissas da faixa</H><ul className="list-disc space-y-1 pl-5">{o.premissas.map((p) => <li key={p}>{p}</li>)}</ul></div>}
       {o.evidencias.length > 0 && <div><H className="font-semibold">Como provar <Tag kind="review" label="Sugestão" /></H><ul className="list-disc space-y-1 pl-5">{o.evidencias.map((e) => <li key={e.id}>{plano.evidencias[e.id]}: <span className="text-ink-soft">“…{e.trecho}…”</span></li>)}</ul></div>}
       {espera ? <p role="status" className="text-xs text-ink-soft">{espera}</p> : rascunhos.length > 0 && <details className="border border-line p-3"><summary className="flex min-h-11 cursor-pointer items-center font-semibold">Rascunho de pergunta à ANEEL ({rascunhos.length})</summary><div className="mt-3"><RascunhosAneel rascunhos={rascunhos} /></div></details>}
