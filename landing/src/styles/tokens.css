@@ -46,6 +46,7 @@
   --borda-forte: 2px;
   --borda-titulo: 3px;
   --sombra-hover: 5px 5px 0 var(--cor-texto);
+  --sombra-menu: 0 8px 24px rgb(0 0 0 / 10%);
 
   --duracao-rapida: 160ms;
   --duracao-painel: 320ms;
