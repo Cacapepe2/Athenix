@@ -82,4 +82,4 @@ function paraReais(faixa: Faixa, s: Simulacao): number | null {
   return pctAten == null ? null : reaisDe(pctAten, s)
 }
 
-export const planoDaNorma = (id: 'rn1137' | 'ren1174') => planos[id]
+export const planoDaNorma = (id: 'rn1137' | 'ren1174' | 'ren1176') => planos[id]

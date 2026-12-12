@@ -44,6 +44,11 @@
    "arquivo": "tests/fontes_impacto/dou/dou_ren20261174.html",
    "url": "/fontes/dou_ren20261174.html",
    "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
+  },
+  "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9": {
+   "arquivo": "tests/fontes_impacto/dou/dou_ren20261176.html",
+   "url": "/fontes/dou_ren20261176.html",
+   "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
   }
  },
  "citacoes": {
@@ -2149,6 +2154,18 @@
     "pagina": 10,
     "ultima_pagina": 10,
     "localizacao": "trecho literal"
+   },
+   "XX-descumprirasdisposiçõesregulamentaresoucontratuaisrelativasàimplantação,adequação,operação,envio,recebimentoetratamentodedadosdosistemademonitoramentoremotodegrandezaselétricaseconsumodecombustívelemusinabeneficiadapelasistemáticaderateiodaContadeConsumodeCombustíveisFósseis-CCCoupelaContadeDesenvolvimentoEnergético-CDE,incluindooSistemadeColetadeDadosOperacionais-SCD;": {
+    "url": "/fontes/atren2019846.pdf#page=10",
+    "pagina": 10,
+    "ultima_pagina": 10,
+    "localizacao": "trecho literal"
+   },
+   "XXII-enviaràANEELdocumentoouinformaçãocomconteúdoincorreto,resultandoemprejuízoàsdecisõesdaAgênciaouàdivulgaçãodeinformações.": {
+    "url": "/fontes/atren2019846.pdf#page=8",
+    "pagina": 8,
+    "ultima_pagina": 8,
+    "localizacao": "trecho literal"
    }
   },
   "2e5e9962c8541a0732d4cf404b6270accb2e790654ea379a86d69105a7cb03f5": {
@@ -4194,6 +4211,320 @@
    },
    "a)art.5º,napartequeincluioart.9º-AnaResoluçãoNormativanº1.011,de29demarçode2022;": {
     "url": "/fontes/dou_ren20261174.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   }
+  },
+  "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9": {
+   "Art.9ºEncerradooperíodotransitórioprevistonosarts.3ºe4º,asdistribuidorasdeverãoincorporardeformaestruturadaaofaturamentoasinformaçõesrelativasàaplicaçãodoECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§1ºAfaturadeverápermitiraidentificaçãoclaradabasedeincidênciadoECR,doFatorECRvigenteedovalorapuradodoencargo,deformaapermitiracompreensãodobenefíciooriginalmenteapuradoedoefeitoproduzidopelomecanismo.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§2ºOscanaisdigitaisindividualizadosdevemserutilizadoscomoinstrumentocomplementardetransparênciaedeverãodisponibilizarmemóriadecálculo,históricodosfatoresaplicadosedemaiselementosnecessáriosàconferênciapeloconsumidor.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.2ºAsdistribuidoraseoOperadorNacionaldoSistemaElétrico-ONSdeverãoaplicaroFatorECRvigenteaosbenefíciosabrangidospelomecanismodesdeadatadeiníciodesuavigência,observadasasregrasespecíficasetransitóriasprevistasnestaResolução.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.5ºAsdistribuidorasdeverãoencaminharàANEELasinformaçõesnecessáriasàapuraçãoeaoacompanhamentodoECRpormeiodossistemaseestruturasdedadosdefinidospelaAgência,inclusiveoSistemadeAcompanhamentodeInformaçõesdeMercadoparaRegulaçãoEconômica-SAMP,quandoaplicável.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§1ºAsinformaçõesdeverãosersuficientesparapermitirareproduçãodaapuração,arastreabilidadedosvalorespraticadoseaidentificação,porcompetênciaebenefício,dasgrandezasnecessáriasàverificaçãodacorretaaplicaçãodomecanismo.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§2ºDeverãoserutilizados,semprequepossível,campos,domínioseestruturasdedadosjáexistentes,semprejuízodainclusãodasvariáveisadicionaisindispensáveisàaplicaçãodoECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§3ºAsdistribuidorassãoresponsáveispelaintegridade,consistênciaetempestividadedasinformaçõesdeclaradasedeverãopromoveracorreçãodeeventuaisinconsistênciasidentificadas.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§2ºOconjuntodedadosdeverápermitiraidentificação,porusuárioecompetência,dabasedecálculo,dobenefíciobruto,doFatorECRaplicado,dovalordoECRedobenefíciolíquidoresultante,semprejuízodecamposadicionaisnecessáriosàreproduçãodaapuração.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§3ºEncerradooperíodotransitório,asinformaçõesdequetrataesteartigodeverãoserincorporadasaosfluxosestruturadosdedadosmantidosentreoONSeaANEEL.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.10.Noregimedefinitivo,asinformaçõesnecessáriasaoacompanhamentodoECRpelaANEELdeverãointegrarosfluxosregulareseestruturadosdedadosmantidosentreosagenteseaAgência,observadooconteúdomínimonecessárioàapuraçãoeàrastreabilidadedomecanismo.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "d)ovalordoEncargoComplementardeRecursos-ECR,quandoaplicável,conformeregulamentaçãoespecífica.\".35.1.....................................................................35.2.....................................................................35.3.NahipótesedehaverECRnafatura,devemserapresentadosseparadamenteemquadroadicionalosvaloresde:(i)benefíciobruto;(ii)ofatorECRaplicado;e(iii)ovalordoencargo.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "I-deveserconsideradaatéolimiteemqueovalormonetáriorelativoaofaturamentodequetratao§1ºsejamaiorouigualaocustodedisponibilidade,observadooart.310-A,§3º;e.........................................................................\".": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "I-dequetrataoart.195;": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "II-daGDII,dequetrataoart.655-Q;": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "III-daGDIII,dequetrataoart.655-P;e": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "IV-daGDI,dequetrataoart.655-O,somentenocasodeunidadesconsumidorasatendidaspordistribuidoracommercadoinferiora700GWh/ano.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§1ºNosciclosdefaturamentoemquehouveralteraçãodofatorECR,deveserutilizadoumfatorECRproporcionalaosdiasdevigênciadecadafator.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§2ºNocasodeunidadeconsumidoracommediçãoapropriada,adistribuidoradeveaplicarofatorECRcorrespondentesobreobenefíciobrutonosdiasdevigênciadecadafatorECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§3ºNocasodeunidadeconsumidoraparticipantedoSCEE,paraefeitosdoart.655-I,§2º,I,aenergiacompensadadeveserconsideradaatéolimiteemqueovalormonetáriorelativoaofaturamentosejamaiorouigualaocustodedisponibilidadeacrescidodovalordoECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.310-B.AdistribuidoradeveconsiderarosfatoresECRvigentesemcadaciclodefaturamentoparafinsdecálculoderevisãodefaturamentoouderecuperaçãodereceita.\".": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§1ºDuranteoperíododequetrataocaput,oECRpoderáseroperacionalizadomediantereduçãodopercentualdebenefíciotarifárioaplicadonofaturamento,semexigênciadecriaçãoimediatadenovarubricaoudealteraçãoestruturaldoleiautedafatura.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Parágrafoúnico.OsprocedimentosoperacionaisdeapuraçãomensaldosbenefícioscusteadospelaCDEedoECRpoderãoserdetalhadospelaANEELemprocedimentoespecífico,precedido,quandocabível,deTomadadeSubsídios.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.7ºOONSdeveráconsideraroECRnaapuraçãodosbenefíciostarifáriosincidentessobreaTarifadeUsodoSistemadeTransmissão-TUSTdesdeoiníciodavigênciadomecanismo,preservadaametodologiaaplicávelàapuraçãodobenefíciooriginário.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§1ºAaplicaçãodoECRdeverápermitiraidentificaçãodobenefíciotarifáriobruto,doFatorECRaplicado,dovalordoECRedobenefíciolíquidoresultante,oudeinformaçõesequivalentesqueasseguremarastreabilidadedaapuração.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§2ºAmemóriadecálculodosEncargosdeUsodoSistemadeTransmissão-EUSTdisponibilizadaaosusuáriosdeveráevidenciar,deformaclara,osefeitosdaaplicaçãodoECRsobreobenefíciotarifário.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.15.ASuperintendênciadeGestãoTarifáriaeRegulaçãoEconômica-STRpoderáexpedirorientaçõescomplementaresnecessáriasàpadronizaçãodosfluxosearquivosdeinformaçãoprevistosnestaResolução,semalteraçãodeseuconteúdomaterial.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.1ºEstabelecerregrasaplicáveisaofaturamentodosbenefíciosalcançadospeloEncargoComplementardeRecursos-ECRedisciplinar,noâmbitodestaetapadaregulamentação,asinformaçõesmínimasaosbeneficiárioseàANEELnecessáriasàaplicação,transparência,rastreabilidadeeacompanhamentodomecanismo.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§1ºOECRproduziráseusefeitosmediantereduçãodobenefíciocusteadopelaContadeDesenvolvimentoEnergético-CDE,preservadasasregrassetoriaisaplicáveisàapuraçãodobenefíciooriginário.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§2ºParafinsdestaResolução,ovalorlíquidodobenefíciocorrespondeaobenefíciotarifáriobrutoreduzidodovalordoECRapuradomedianteaplicaçãodoFatorECRvigenteparaarespectivarubrica.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§3ºBenefíciotarifáriobrutocorrespondeaovalortotaldobenefícioapuradoconformeasregrasprevistasnalegislaçãoenaregulamentaçãoaplicáveisàrespectivarubrica,custeadopelaCDE,antesdaincidênciadoECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Parágrafoúnico.AANEELdarápublicidadeaosFatoresECRvigenteseàsrespectivasdatasdeaplicaçãopelosmeiosoficiaisdedivulgação.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.3ºFicaestabelecidoperíodotransitóriocorrespondenteaoperíododefaturamentodejaneiroajunhode2027,paraadequaçãodossistemascomerciaisedefaturamentodasdistribuidoras.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§2ºAsimplificaçãoprevistano§1ºnãoafastaaobrigaçãodadistribuidorademanteridentificáveiserastreáveisoselementosutilizadosnaapuraçãodosbenefíciostarifáriosedoECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "I-ofundamentolegaldoencargo;": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "II-oatodaANEELqueohomologou;": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "III-informaçãosobreocarátertransitóriodasuaformadeapresentaçãonafatura;e": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "IV-ovalorvigentedefatorECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.6ºAutilizaçãodedadosretificadosnãoafastaaresponsabilidadedoagentepelaqualidadedasinformaçõesoriginalmenteprestadasnemasdemaisconsequênciasprevistasnaregulamentaçãoaplicável.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.8ºParafinsdeprestaçãodeinformaçõesàANEEL,ficaestabelecidoperíododeaté365(trezentosesessentaecinco)dias,contadodaentradaemvigordoECR,paraadaptaçãodosfluxosestruturadosdedadosentreoONSeaAgência.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§1ºDuranteoperíododequetrataocaput,oONSencaminharámensalmenteàANEEL,emarquivopadronizadoououtromeiodefinidopelaAgência,asinformaçõesnecessáriasaoacompanhamentoregulatóriodoECR.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "§4ºOperíodoprevistonesteartigorefere-seexclusivamenteàformadedisponibilizaçãodeinformaçõesàANEELenãopostergaaincidênciadoECRnofaturamentodosusuáriosdosistemadetransmissão.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.11.Alterarositens35e36doAnexoXIdaResoluçãoNormativanº956,de7dedezembrode2021,quepassamavigorarcomasseguintesredações:": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "35.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "36.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "i)mensagemparaousuáriocontendoonovofatorECR,aidentificaçãodoatoqueohomologoueadata(dia,mêseano)deiníciodesuavigência,naprimeirafaturaemqueincidiremosefeitosdaalteraçãodefatorECR,conformeitem35.\".": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.12.AResoluçãoNormativanº1.000,de7dedezembrode2021,passaavigoraracrescidadaSeçãoX-AdoCapítuloXdoTítuloI,apósoart.310eantesdaSeçãoXI,comaseguinteredação:": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.13.Alterarosarts.327e655-IdaResoluçãoNormativanº1.000,de7dedezembrode2021,quepassamavigorarcomaseguintesredações:\"327.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "XII-valordoEncargoComplementardeRecursos-ECR,casoaplicável.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.655-I.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.14.AsregrasrelativasàmetodologiadoTetodaCDEedoFatorECR,aoorçamentodaCDEeàoperacionalizaçãodefinitivapelaCâmaradeComercializaçãodeEnergiaElétrica-CCEEserãoobjetoderegulamentaçãoposterior,nãointegrandooescopodestaResolução,salvoquandoexpressamentenecessárioàexecuçãodasregrasdefaturamentoaquiestabelecidas.": {
+    "url": "/fontes/dou_ren20261176.html",
+    "pagina": null,
+    "ultima_pagina": null,
+    "localizacao": "HTML oficial salvo"
+   },
+   "Art.16.EstaResoluçãoentraemvigornadatadasuapublicação.": {
+    "url": "/fontes/dou_ren20261176.html",
     "pagina": null,
     "ultima_pagina": null,
     "localizacao": "HTML oficial salvo"
