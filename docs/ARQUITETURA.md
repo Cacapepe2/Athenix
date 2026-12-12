@@ -4,7 +4,8 @@ O Athenix automatiza o fluxo regulatório: da publicação da norma no Diário O
 dividido por área, com prazo, valor em risco e o que guardar como prova. Este documento mostra
 **como**: cada etapa, o módulo que a faz, como ela é testada e um exemplo real.
 
-Números e exemplos conferidos em 22/11/2026 no código da `main` em `2859688`. Exemplos tirados de
+Atualizado em 12/12/2026 sobre a base `ca94f97`, com conferência de citações nas três normas.
+Exemplos principais tirados de
 `landing/src/content/plano-rn1137.json`, o plano publicado da RN ANEEL 1.137/2025.
 
 ## Fluxo
@@ -148,9 +149,24 @@ sobe o app FastAPI num banco SQLite descartável, envia o arquivo e lê as obrig
   `athenix/app.py` (API), `landing/src/content/tarefas.ts` (CSV por área e .ics),
   `landing/src/components/plano/` (site).
 - **Testes:** `tests/test_plano.py`, `tests/test_comando.py`, `tests/test_demo.py`; no site,
-  `landing/src/content/*.test.ts` (127 testes).
+  `landing/src/content/*.test.ts` (152 testes no site).
 - **Exemplo:** `python -m athenix processar tests/norma_poc/ren20251137.pdf --saida plano.json` → JSON
   com 147 deveres em 8 temas; detalhes em [INVENTARIO_TECNICO.md](INVENTARIO_TECNICO.md).
+
+### 9. Radar INLABS, GPS, FAQ e modo palco
+
+- `scripts/inlabs_radar.py`: coleta local da DO1 em ZIP/XML, credenciais por ambiente, cache fora
+  do Git, filtro ANEEL e saída pública apenas com metadados em `radar-inlabs.json`. Não há serviço
+  agendado em produção. A janela já coletada tem 30 dias e nove Resoluções Normativas.
+- `scripts/gerar_gps.py` e `scripts/gerar_faq.py`: geração de sugestões com limite de custo,
+  validação de âncoras literais e publicação dos JSONs. GPS cobre 143/147, 59/59 e 21/21 deveres;
+  FAQ contém 13, 15 e 11 perguntas. A IA não é chamada por visita ao site.
+- `athenix/palco.py`: lê arquivo oficial ou matéria dos ZIPs já baixados, registra a norma,
+  executa o motor e publica GPS/FAQ/índice a partir do cache. IA nova exige `--executar` e teto.
+  Não inicia o servidor do site, não faz merge nem deploy. Instruções em [PALCO.md](PALCO.md).
+- O site público é estático: motor local → JSONs versionados → build React/Vite → Vercel.
+  Anexar PDF na Home informa sobre a versão local; não é upload para uma API hospedada.
+  Sistemas e time ilustrativos da Home não representam integrações ou clientes reais.
 
 ## Decisões de projeto
 
@@ -179,8 +195,10 @@ sobe o app FastAPI num banco SQLite descartável, envia o arquivo e lê as obrig
   todo enquadramento é sugestão da IA (0 identificados no texto).
 - **Prazos provisórios.** As datas são contadas da publicação ou da vigência e marcadas como
   provisórias. Na REN 1.174, nenhum dever tem data única (o art. 14, § 1º, II é condicional).
-- **Cobertura:** duas normas no plano (RN 1.137/2025 e REN 1.174/2026), perfil de distribuidora.
-  Monitoramento automático do DOU ainda não existe (desenho em `docs/INLABS.md`).
+- **Cobertura:** três normas no plano (RN 1.137/2025, REN 1.174/2026 e REN 1.176/2026), perfil
+  de distribuidora. Radar local implementado; monitoramento agendado não implantado.
+  Os 21 registros da REN 1.176 incluem enumerações classificadas como deveres, a revisar.
+  Quatro deveres da RN 1.137 não têm GPS validado; não se preenchem lacunas inventando passos.
 - **Auditoria independente de 21/11/2026** (feita no commit `36efdb4`): **C1** ("pode" singular virava
   dever; item 145(a) com R$ 50 mi) e **A1** (prazos em minutos/horas ignorados; item 105) foram
   corrigidos no #46, com testes em `tests/test_auditoria.py`. No #48: **A2** (o HTML do relatório-piloto

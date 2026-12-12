@@ -1,8 +1,18 @@
-# Ingestão diária do DOU pelo INLABS (desenho)
+# Ingestão do DOU pelo INLABS
 
-**Só desenho.** Nenhum login, download ou chamada foi feito. Tudo que depende do formato dos arquivos
-ou do endereço do serviço está marcado **(a confirmar)** na documentação do repositório oficial da
-Imprensa Nacional no GitHub, que não foi lida aqui.
+## Implementado em 12/12/2026
+
+`scripts/inlabs_radar.py` baixa a DO1 em ZIP/XML, mantém cache em `.local/inlabs/`, filtra o órgão
+ANEEL e gera `landing/src/content/radar-inlabs.json`. A janela coletada tem 30 dias e nove RN.
+Credenciais entram pelo ambiente; cookie fica na sessão. Não há agendamento ou envio de alertas.
+O comando `--dias 30 --sem-rede` apenas relê ZIPs existentes. O modo palco usa a matéria já baixada;
+ele não conecta automaticamente o radar à API ou ao site. Veja [PALCO.md](PALCO.md).
+
+## Desenho original e extensões ainda não implementadas (18/11/2026)
+
+As seções abaixo preservam a proposta de ingestão contínua, compilação e alertas. Não devem ser
+interpretadas como capacidades já implantadas. As pendências de formato/endereço nelas são históricas;
+o formato ZIP/XML e o fluxo de login/download foram implementados no script acima.
 
 ## Objetivo
 Todo dia útil: baixar a edição do DOU, achar os atos da ANEEL, separar cada ato, ingeri-lo no pipeline,

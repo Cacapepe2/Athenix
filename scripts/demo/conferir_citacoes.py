@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PLANOS = [
     ("landing/src/content/plano-rn1137.json", "tests/norma_poc/ren20251137.pdf"),
     ("landing/src/content/plano-ren1174.json", "tests/fontes_impacto/dou/dou_ren20261174.html"),
+    ("landing/src/content/plano-ren1176.json", "tests/fontes_impacto/dou/dou_ren20261176.html"),
 ]
 LISTAS = ("obrigacoes", "outros_dispositivos", "sem_dever_identificado")
 

@@ -9,6 +9,10 @@ Frase curta: **"Quanto cada mudança regulatória pode custar à sua empresa, e 
 
 ## Diferencial
 
+Os itens abaixo expressam a proposta em validação. Na implementação atual, a demo calcula teto
+por infração e cenários de redução; não entrega uma faixa de valor provável validada por obrigação.
+As evidências e áreas são sugestões, e nenhum enquadramento foi confirmado por especialista.
+
 1. Impacto em reais e prazo por obrigação: faixa (mínimo/provável/máximo), premissas visíveis,
    confiança e fonte.
 2. Priorização para quem decide: o que fazer primeiro, por exposição e urgência.
