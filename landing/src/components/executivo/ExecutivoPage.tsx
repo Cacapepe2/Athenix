@@ -129,7 +129,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
             <span className={`inline-flex items-center gap-1.5 text-xs font-bold ${vencida && !aberta ? 'text-bronze-deep' : ''}`}>
               <span aria-hidden="true" className={`inline-block h-2 w-2 rounded-full ${vencida ? 'bg-acento' : aberta ? 'bg-white' : 'bg-obsidian'}`} />{hoje ? l.prazoCurto : 'prazo contado com a data de hoje'}
             </span>
-            <span className="text-base leading-tight font-semibold">{l.titulo}</span>
+            <span className="text-base leading-tight font-semibold" title={l.titulo.endsWith('…') ? l.frase : undefined}>{l.titulo}</span>
             <span className="mt-auto"><ValorInfracao texto={valorDoBloco(l)} enquadrado={l.valor?.reais != null} preliminar={!!l.preliminar} className="text-[30px]" /></span>
             <span className="flex items-center justify-between border-t border-current pt-2.5 text-[13px] font-semibold">
               <span>{aberta ? 'Fechar' : 'Ver o que fazer'}</span><span aria-hidden="true" className="seta text-lg">{aberta ? '↑' : '↓'}</span>

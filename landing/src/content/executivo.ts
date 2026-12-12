@@ -149,13 +149,20 @@ export function simplificar(texto: string): string {
 
 const FINAIS_FRACOS = /\s+(?:de|da|do|das|dos|e|em|no|na|nos|nas|que|para|por|com|a|o|as|os|ao|à)$/i
 
-/** Frase curta (até `max` caracteres), sem reticências nem palavra cortada; o texto inteiro está no detalhe. */
-export function frase(o: Obrigacao, max = 110): string {
-  const completo = simplificar(o.titulo_completo)
-  let corte = completo.length <= max ? completo : completo.slice(0, max).replace(/\s+\S*$/, '')
-  corte = corte.replace(/[,;:\s]+$/, '').replace(/[;,]\s+(?:e|ou)$/i, '')
+function limpar(t: string): string {
+  let corte = t.replace(/[,;:\s]+$/, '').replace(/[;,]\s+(?:e|ou)$/i, '')
   while (FINAIS_FRACOS.test(corte)) corte = corte.replace(FINAIS_FRACOS, '')
   return corte.replace(/[,;:\s]+$/, '')
+}
+
+/** Título simplificado inteiro; com `max`, encurta só no fim de frase ou oração (. ; : ou vírgula) e põe "…". */
+export function frase(o: Obrigacao, max = Infinity): string {
+  const completo = limpar(simplificar(o.titulo_completo))
+  if (completo.length <= max) return completo
+  // sem fronteira até `max`, usa a primeira depois dele: melhor longo que cortado seco
+  const fins = [...completo.matchAll(/[;:]|,(?=\s)|\.(?=\s+[A-ZÀ-Ú])/g)].map((m) => m.index)
+  const i = fins.filter((f) => f <= max).at(-1) ?? fins[0]
+  return i == null ? completo : `${limpar(completo.slice(0, i))}…`
 }
 
 /** "contada de 12/08/2026": de onde vem a data provisória (o marco que o motor leu no texto). */
@@ -242,7 +249,7 @@ export const idDaObrigacao = (id: string) => `obrigacao-${id}`
 /** "Detalhes no plano": o plano da norma só com esta obrigação (?item=), aberta (#obrigacao-). */
 export const urlDetalhe = (id: NormaId, obrigacaoId: string) => `${urlPlanoCompleto(id)}${id === NORMA_PADRAO ? '?' : '&'}item=${obrigacaoId}#${idDaObrigacao(obrigacaoId)}`
 
-/** Título curto do bloco: o rótulo de até 5 palavras gerado por IA; sem ele, o título completo encurtado. */
+/** Título curto do bloco: o rótulo de até 5 palavras gerado por IA; sem ele, o título completo encurtado no fim de uma oração. */
 export function tituloCurto(o: Obrigacao): string {
   return o.titulo_curto ?? frase(o, 40)
 }
