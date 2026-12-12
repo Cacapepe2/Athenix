@@ -55,7 +55,8 @@ def test_off_makes_no_network_call_even_with_credentials(env, monkeypatch):
     assert client.get("/api/obligations").json()["count"] == 1
     page = client.get("/impacto")
     assert "IA: off" in page.text
-    assert client.get("/health").json()["ai_mode"]["efetivo"] == "off"
+    saude = client.get("/health").json()
+    assert saude["ai_mode"]["efetivo"] == "off" and "ai_configured" not in saude
     with app.state.factory() as session:
         extraction = extraction_data(session, doc["id"])
     run = {"spent": 0, "calls": []}

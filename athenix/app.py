@@ -232,8 +232,7 @@ def create_app(settings=None, embedded_worker=False):
         return {
             "status": "ok",
             "version": "0.1.0",
-            "ai_mode": modo(settings),
-            "ai_configured": bool(settings.api_key and settings.model),
+            "ai_mode": modo(settings),  # sem dizer se há chave paga configurada: a rota é pública
         }
 
     @app.get("/login", response_class=HTMLResponse)
