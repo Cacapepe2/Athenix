@@ -79,7 +79,7 @@ O que existe e o que funciona, com a saída dos comandos: [docs/INVENTARIO_TECNI
 | Citações conferidas contra o arquivo oficial, com outro extrator | **536 de 536** (RN 1.137: 228; REN 1.174: 308) | `python scripts/demo/conferir_citacoes.py` |
 | Segunda leitura independente da REN 846 (outro modelo) | **108 de 108 infrações no mesmo grupo** (catálogo: 109) | `python scripts/demo/conferir_segunda_leitura.py` |
 | Auditorias independentes (21/11) | amostra de **20 de 20 citações** conferidas; achados da primeira auditoria corrigidos no #43; da segunda, C1 e A1 corrigidos no #46 (`tests/test_auditoria.py`); os abertos em [Limitações](#limitações-e-roteiro) | relatórios locais das auditorias |
-| Tempo da norma ao plano | **15,5 s** (RN 1.137, 31 páginas) · **11,9 s** (REN 1.174), mediana de 3 | `python scripts/demo/medir_normas.py` → [docs/pitch/metricas.md](docs/pitch/metricas.md) |
+| Tempo da norma ao plano | **15,6 s** (RN 1.137, 31 páginas) · **11,4 s** (REN 1.174), mediana de 3, medida em 12/12/2026 | `python scripts/demo/medir_normas.py` → [docs/pitch/metricas.md](docs/pitch/metricas.md) |
 | Custo de IA | **US$ 1,02 para as duas normas (≈ US$ 0,51 por norma)**; reprocessar custa US$ 0 (cache) | `python scripts/demo/custo_ia.py` |
 
 O export do plano é reproduzível: o CI regenera os dois JSONs do site e compara com os versionados
@@ -126,18 +126,19 @@ Os CSVs dos dados abertos de autos de infração ficam fora do Git e alimentam s
 - Nenhum enquadramento revisado por especialista; na REN 1.174 todos são sugestão da IA.
 - Prazos provisórios, contados da publicação ou da vigência.
 - Deveres de sujeito impessoal contam como da distribuidora, marcados "sujeito implícito (a revisar)":
-  63 de 147 na RN 1.137 e 37 de 75 na REN 1.174.
-- Marcos de vigência e transição lidos da própria norma. Na REN 1.174, 6 deveres sem artigo no bloco do
+  63 de 147 na RN 1.137 e 21 de 59 na REN 1.174. Na REN, o sujeito herdado de outro agente (CCEE,
+  consumidor, comercializador, representante varejista) tira o dispositivo da conta.
+- Marcos de vigência e transição lidos da própria norma. Na REN 1.174, 5 deveres sem artigo no bloco do
   art. 2º usam o artigo inferido pela posição (342-A, 655-Y), marcados "a confirmar".
 - Vencidas na RN 1.137: 8 obrigações · 11 itens de detalhe (19 registros; os prazos do art. 13, I a V, valem
   nos itens que eles citam). Prazo do art. 13, VI ("180 dias mês") e do art. 14 esclarecidos pelo FAQ oficial da ANEEL.
-- REN 1.174: 75 deveres e mais 10 "dever condicional: se aderir ao sandbox" (art. 11 e art. 166, § 6º, I),
-  fora do top 5, da exposição e da agenda principal.
+- REN 1.174: 59 deveres e mais 12 condicionais (9 "se aderir ao sandbox", 1 "se exercer a faculdade do
+  caput", art. 166, § 6º, I, e 2 "se oferecer o serviço"), fora do top 5, da exposição e da agenda principal.
 - Auditoria de 21/11/2026: C1 e A1 corrigidos no #46; A2 (relatório-piloto no CI), M1 (área de tipo
   "a revisar") e M2 (script antigo de IA sob a mesma trava de modo e custo) no #48. Abertos: M3
   (comentários antigos) e B1 (tamanho do bundle); 1 dever sem título curto, na REN 1.174 (a tela usa o título completo).
 - Duas normas no plano; 1 dever com área "A definir" (RN 1.137, item 142, alínea f: o trecho citado pela IA não
-  está no dever). Outros 67, antes em "A definir", têm "área sugerida (IA)" com trecho literal conferido, a
+  está no dever). Outros 60, antes em "A definir", têm "área sugerida (IA)" com trecho literal conferido, a
   revisar (amostra em [docs/pitch/amostra_areas_ia.md](docs/pitch/amostra_areas_ia.md)); PostgreSQL não testado nesta conferência.
 - Datas no site: "hoje" é o dia em São Paulo; na executiva os prazos aparecem só no navegador e o plano completo
   só hidrata no mesmo dia do build (correção do erro 418 do React no #54).
