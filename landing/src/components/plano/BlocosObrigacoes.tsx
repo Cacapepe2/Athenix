@@ -4,7 +4,7 @@ import { ValorInfracao } from '../ui/ValorInfracao'
 import { brlCurto, dataBR, HOJE, normaDaUrl, pct } from '../../content/plano'
 import { norma as dadosDa, NORMAS, urlPlanoCompleto } from '../../content/executivo'
 import { calendarioIcs, tarefasCsv } from '../../content/tarefas'
-import { FILTROS_TODAS, filtrar, type BlocoPlano, type Filtros } from '../../content/filtros'
+import { FILTROS_TODAS, filtrar, totalDaNorma, type BlocoPlano, type Filtros } from '../../content/filtros'
 import { ComparacaoAnterior } from './ComparacaoAnterior'
 import { RevisaoLocal } from './RevisaoLocal'
 
@@ -30,7 +30,7 @@ export function BlocosObrigacoes({ todos, filtros, mudar }: { todos: BlocoPlano[
     <h2 id="titulo-obrigacoes" className="border-b-[length:var(--borda-titulo)] border-obsidian pb-3 text-[32px] leading-none font-bold ">Obrigações</h2>
       <div className="flex min-w-0 flex-col gap-3.5">
         {outra && <p className="border-[length:var(--borda-forte)] border-obsidian px-4 py-2.5 text-sm font-semibold">Mostrando obrigações da {dadosDa(outra).rotulo.replace('/2025', '').replace('/2026', '')}. O resto da página é da {dadosDa(naPagina).rotulo.replace('/2025', '').replace('/2026', '')} · <a href={urlPlanoCompleto(outra)} className="underline underline-offset-4 hover:text-acento">Ver a página da {dadosDa(outra).rotulo.replace('/2025', '').replace('/2026', '')} →</a></p>}
-        <p className="text-sm" aria-live="polite">Mostrando <strong>{visiveis.length}</strong> de {todos.length} obrigações · clique num bloco para abrir · dias contados até {dataBR(HOJE)}</p>
+        <p className="text-sm" aria-live="polite">Mostrando <strong>{visiveis.length}</strong> de {totalDaNorma(todos, filtros)} obrigações · clique num bloco para abrir · dias contados até {dataBR(HOJE)}</p>
         <div className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
           {visiveis.map((b) => <Bloco key={`${b.norma}-${b.id}`} b={b} aberta={aberto === `${b.norma}-${b.id}`} alternar={() => setAberto(aberto === `${b.norma}-${b.id}` ? null : `${b.norma}-${b.id}`)} />)}
         </div>
@@ -55,7 +55,7 @@ function Bloco({ b, aberta, alternar }: { b: BlocoPlano; aberta: boolean; altern
   return <article id={`bloco-${b.id}`} className={`flex flex-col ${aberta ? 'col-span-full' : ''}`}>
     <button type="button" className="bloco flex min-h-[150px] flex-col gap-2 p-4 text-left" aria-expanded={aberta} aria-controls={painel} onClick={alternar}>
       <span className="text-xs font-semibold">{b.normaRotulo.replace('/2025', '').replace('/2026', '')} · {b.dispositivo ?? 'dispositivo a confirmar'}</span>
-      <span className="text-base leading-tight font-semibold">{b.titulo}</span>
+      <span className="text-base leading-tight font-semibold" title={b.titulo.endsWith('…') ? b.frase : undefined}>{b.titulo}</span>
       <span className="mt-auto flex flex-col gap-1">
         <ValorInfracao texto={valorCurto(b)} enquadrado={!!b.valor} preliminar={!!b.preliminar} />
         <span className={`inline-flex items-center gap-1.5 text-xs font-semibold ${vencida && !aberta ? 'text-bronze-deep' : ''}`}>
@@ -64,7 +64,7 @@ function Bloco({ b, aberta, alternar }: { b: BlocoPlano; aberta: boolean; altern
       </span>
     </button>
     <div id={painel} role="region" aria-label={`Detalhes de ${b.dispositivo ?? 'obrigação'}`} hidden={!aberta} className="border-[length:var(--borda-forte)] border-t-0 border-obsidian bg-white">
-      {aberta && o && b.norma === normaDaUrl() && <div className="p-5"><RevisaoLocal o={o} /></div>}
+      {aberta && o && b.norma === normaDaUrl() && <div className="p-5"><RevisaoLocal o={o} nivel={3} /></div>}
       {aberta && o && b.norma === normaDaUrl() && <div className="p-5"><ComparacaoAnterior o={o} /></div>}
       {aberta && <div className="grid gap-6 p-5 [grid-template-columns:repeat(auto-fit,minmax(240px,1fr))]">
         <div className="flex flex-col gap-2">
@@ -80,11 +80,11 @@ function Bloco({ b, aberta, alternar }: { b: BlocoPlano; aberta: boolean; altern
           {b.evite && <><span className="mt-2 text-[13px] font-bold text-evite">Evite</span><span className="border-l-[length:var(--borda-titulo)] border-evite pl-3.5 text-[15px] leading-snug">{b.evite}</span><span className="text-xs font-semibold">Sugestão (IA), aguarda revisão humana</span></>}
         </div>
         <div className="flex flex-col gap-2">
-          <span className="text-[13px] font-bold">O que provar</span>
-          <span className="text-[15px] leading-snug">{b.proveCom ?? '—'}</span>
-          <span className="mt-2 text-[13px] font-bold">Defesa possível</span>
-          <span className="text-[15px] leading-snug">{b.defesa.texto}{b.defesa.origem ? ` (${b.defesa.origem})` : ''}</span>
-          {b.reduzidoReais != null && <span className="mt-2 text-[13px]">Se regularizar antes da fiscalização: {brlCurto(b.reduzidoReais)}</span>}
+          {b.proveCom && <><span className="text-[13px] font-bold">O que provar</span>
+          <span className="text-[15px] leading-snug">{b.proveCom}</span></>}
+          {b.defesa.origem && <><span className="mt-2 text-[13px] font-bold">Defesa possível</span>
+          <span className="text-[15px] leading-snug">{b.defesa.texto} ({b.defesa.origem})</span></>}
+          {b.reduzidoReais != null && <span className="mt-2 text-[13px]">Se corrigir antes da fiscalização: {brlCurto(b.reduzidoReais)}</span>}
         </div>
       </div>}
     </div>

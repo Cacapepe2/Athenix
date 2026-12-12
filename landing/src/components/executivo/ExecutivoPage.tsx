@@ -68,9 +68,10 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
     setUltimo(id)
   }
 
-  return <main id="executivo" className="mx-auto flex max-w-[1200px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
+  return <main id="executivo" className="mx-auto flex max-w-[1440px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
     <header className="flex flex-wrap items-center justify-between gap-4 border-b-[length:var(--borda-titulo)] border-obsidian pb-4">
-      <a href="/" aria-label="Athenix, voltar ao início" className="text-[28px] font-bold ">Athenix</a>
+      <h1 className="sr-only">Visão executiva · {n.rotulo}</h1>
+      <a href="/" aria-label="Athenix, voltar ao início" className="inline-flex min-h-11 items-center text-[28px] font-bold">Athenix</a>
       <div className="flex flex-wrap items-center gap-3.5">
         <div role="group" aria-label="Norma" className="flex">
           {NORMAS.map((x) => <button key={x.id} type="button" className="seg" aria-pressed={normaId === x.id} onClick={() => trocarNorma(x.id)}>{x.rotulo.replace('/2025', '').replace('/2026', '')}</button>)}
@@ -80,7 +81,6 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
         </div>
       </div>
     </header>
-    <h1 className="sr-only">Visão executiva do plano de ação: quanto pode custar, o que vence e o que fazer primeiro</h1>
 
     {p.comparacao_anterior && <p aria-label="Resumo da comparação histórica" className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm"><strong>{textoDeveresCriados(p)}</strong><small className="text-xs">Base: Módulo 4 do PRODIST ({p.comparacao_anterior.resumo.sem_fonte} registros sem histórico anterior e {p.comparacao_anterior.resumo.divergencias_v3} com divergências entre a v3 e a RN)</small></p>}
     <section aria-label="Resumo" aria-live="polite" className={`grid gap-x-8 gap-y-1.5 ${pr.algumaMarcada ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
@@ -91,8 +91,8 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
       </div>
       <div className={COLUNA_NUMERO}>
         <span className={grande}>{q ? `−${Math.round(q.reducaoPct)}%` : '—'}</span>
-        <span className={LEGENDA}>se agir antes da fiscalização</span>
-        <span className={DETALHE} />
+        <span className={LEGENDA}>se corrigir antes da fiscalização</span>
+        <span className={DETALHE}>cessar a infração e reparar o dano antes da fiscalização · art. 24, I, REN 846</span>
       </div>
       <div className={COLUNA_NUMERO}>
         {!pz
@@ -122,7 +122,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
         </div>
         <span aria-hidden="true" className="mt-3.5 hidden flex-1 border-t border-line sm:block" />
       </div>
-      <div className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(190px,1fr))]">
+      <div className="grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(190px,1fr))]">
         {linhas.map((l) => {
           const aberta = aberto === l.id
           const vencida = hoje != null && l.situacao === 'vencida'
@@ -130,7 +130,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
             <span className={`inline-flex items-center gap-1.5 text-xs font-bold ${vencida && !aberta ? 'text-bronze-deep' : ''}`}>
               <span aria-hidden="true" className={`inline-block h-2 w-2 rounded-full ${vencida ? 'bg-acento' : aberta ? 'bg-white' : 'bg-obsidian'}`} />{hoje ? l.prazoCurto : 'prazo contado com a data de hoje'}
             </span>
-            <span className="text-base leading-tight font-semibold">{l.titulo}</span>
+            <span className="text-base leading-tight font-semibold" title={l.titulo.endsWith('…') ? l.frase : undefined}>{l.titulo}</span>
             <span className="mt-auto"><ValorInfracao texto={valorDoBloco(l)} enquadrado={l.valor?.reais != null} preliminar={!!l.preliminar} className="text-[30px]" /></span>
             <span className="flex items-center justify-between border-t border-current pt-2.5 text-[13px] font-semibold">
               <span>{aberta ? 'Fechar' : 'Ver o que fazer'}</span><span aria-hidden="true" className="seta text-lg">{aberta ? '↑' : '↓'}</span>
@@ -161,7 +161,7 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
   return <div className="painel-in">
     <div className="flex flex-wrap items-start justify-between gap-4 border-b-[length:var(--borda-forte)] border-obsidian px-6 py-5">
       <div className="flex min-w-0 flex-[1_1_280px] flex-col gap-1">
-        <span className="text-[13px] font-semibold"><LinkFonte sha256={dadosDa(l.normaId).dados.norma.sha256} trecho={l.trecho}>{l.dispositivo ?? 'dispositivo a confirmar'}</LinkFonte></span>
+        <span className="text-[13px] font-semibold"><LinkFonte alvo sha256={dadosDa(l.normaId).dados.norma.sha256} trecho={l.trecho}>{l.dispositivo ?? 'dispositivo a confirmar'}</LinkFonte></span>
         <span className="text-[22px] leading-tight font-bold">{l.frase}</span>
       </div>
       <div className="flex flex-wrap gap-3">
@@ -180,7 +180,7 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
         <span className="text-[15px]">{l.valor ? `${l.gravidadeRotulo} · ${l.preliminar ? 'sugerida pela IA, aguarda revisão humana' : 'identificada no texto'}` : 'gravidade a enquadrar'}</span>
         {l.barras.length > 0 && <span className="text-xs">Atenuantes do art. 24: valem se a infração cessar e o dano for reparado antes da fiscalização.</span>}
         {l.barras.map((b) => { const m = p.reducao.medidas.find((m) => m.dispositivo.toLowerCase() === b.rotulo.toLowerCase()); return <div key={b.rotulo} className="grid grid-cols-[70px_minmax(0,1fr)_72px] items-center gap-2 text-xs">
-          <span>{m ? <LinkFonte sha256={m.sha256} trecho={m.trecho}>{b.rotulo}</LinkFonte> : b.rotulo}</span>
+          <span>{m ? <LinkFonte alvo sha256={m.sha256} trecho={m.trecho}>{b.rotulo}</LinkFonte> : b.rotulo}</span>
           <span className="block h-2 bg-trilho"><span className="barra" style={{ width: `${Math.max(b.fracao * 100, 2)}%`, background: b.cor === 'teto' ? 'var(--cor-barra-teto)' : b.cor === 'media' ? 'var(--cor-barra-media)' : 'var(--cor-barra-reducao)' }} /></span>
           <span className="text-right font-bold">{b.reais != null ? brlCurto(b.reais) : '—'}</span>
         </div> })}
@@ -191,11 +191,11 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
         {l.evite && <span className="text-[15px] leading-snug text-evite">✕ {l.evite} <span className="text-xs font-semibold">Sugestão</span></span>}
         {l.proveCom && <span className="mt-1 text-[13px] leading-snug"><strong>Prove com:</strong> {l.proveCom}</span>}
       </div>
-      <div className={COLUNA}>
+      {l.defesa.origem && <div className={COLUNA}>
         <span className={TITULO_COLUNA}>Defesa possível</span>
         <span className="text-[15px] leading-snug">{l.defesa.texto}</span>
-        {l.defesa.origem && <span className="self-start border border-obsidian px-2 py-0.5 text-xs font-semibold">{l.defesa.origem}</span>}
-      </div>
+        <span className="self-start border border-obsidian px-2 py-0.5 text-xs font-semibold">{l.defesa.origem}</span>
+      </div>}
     </div>
   </div>
 }

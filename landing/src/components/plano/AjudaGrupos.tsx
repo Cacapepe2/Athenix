@@ -28,7 +28,7 @@ export function AjudaGrupos({ p }: { p: PlanoDados }) {
   return <span className="inline-flex align-middle">
     <button ref={botao} type="button" aria-expanded={aberto} aria-controls={id} aria-label="O que são os grupos de infração" onClick={() => setAberto(!aberto)} className={BOTAO_AJUDA}>?</button>
     {aberto && <span ref={caixa} id={id} role="dialog" aria-label="Grupos de infração da REN 846" tabIndex={-1}
-      className="fixed top-1/2 left-1/2 z-50 block max-h-[85vh] w-[min(28rem,calc(100vw-2rem))] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-2xl border-2 border-slate-blue bg-white p-5 text-left text-sm font-normal text-obsidian ">
+      className="fixed top-1/2 left-1/2 z-50 block max-h-[85vh] w-[min(28rem,calc(100vw-2rem))] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-card border-2 border-slate-blue bg-white p-5 text-left text-sm font-normal text-obsidian ">
       <span className="flex items-start justify-between gap-3">
         <span className="block font-semibold text-slate-blue">Grupos de infração da REN 846 (o regulamento de multas da ANEEL)</span>
         <button type="button" onClick={() => { setAberto(false); botao.current?.focus() }} aria-label="Fechar" className="-m-2 inline-grid h-11 w-11 shrink-0 cursor-pointer place-items-center text-slate-blue hover:bg-slate-blue/10"><X aria-hidden="true" className="h-5 w-5" /></button>

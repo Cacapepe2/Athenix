@@ -1,7 +1,7 @@
 // Filtros do plano completo (/demo): norma, situação, gravidade e enquadramento. Ficam na URL
 // (?norma=…&situacao=…) para o link ser compartilhável. Lógica pura, testada em filtros.test.ts.
 import { NORMAS, NORMA_PADRAO, top5, type LinhaTop5 } from './executivo.ts'
-import { planos, type Modo, type NormaId, type Simulacao } from './plano.ts'
+import { HOJE, SIM_INICIAL, planos, type Modo, type NormaId, type Simulacao } from './plano.ts'
 
 export type FiltroNorma = 'todas' | NormaId
 export type FiltroSituacao = 'todas' | 'vencida' | 'a-vencer' | 'recorrente' | 'sem-prazo'
@@ -11,8 +11,14 @@ export type FiltroEnquadramento = 'todas' | 'identificado' | 'sugerido'
 export interface Filtros { norma: FiltroNorma; situacao: FiltroSituacao; gravidade: FiltroGravidade; enquadramento: FiltroEnquadramento; area: string }
 export const FILTROS_TODAS: Filtros = { norma: 'todas', situacao: 'todas', gravidade: 'todas', enquadramento: 'todas', area: 'todas' }
 
-/** Ao abrir: a norma da página (?norma=) e o primeiro item de Situação e Gravidade; enquadramento e área sem recorte. */
-export const filtrosIniciais = (norma: NormaId): Filtros => ({ ...FILTROS_TODAS, norma, situacao: 'vencida', gravidade: 'grave' })
+/** Ao abrir: a norma da página (?norma=); Situação "Vencida" e Gravidade "Grave" só se a norma tiver obrigação nesse
+ *  recorte, senão "Todas" (a página nunca abre vazia); enquadramento e área sem recorte. */
+export function filtrosIniciais(norma: NormaId, blocos = blocosDoPlano(SIM_INICIAL, 'preliminar', HOJE)): Filtros {
+  const f: Filtros = { ...FILTROS_TODAS, norma }
+  if (filtrar(blocos, { ...f, situacao: 'vencida' }).length) f.situacao = 'vencida'
+  if (filtrar(blocos, { ...f, gravidade: 'grave' }).length) f.gravidade = 'grave'
+  return f
+}
 
 /** Parâmetro de URL de cada filtro. O de norma NÃO é `norma`: esse escolhe o plano da página inteira. */
 export const PARAM: Record<keyof Filtros, string> = { norma: 'so_norma', situacao: 'situacao', gravidade: 'gravidade', enquadramento: 'enquadramento', area: 'area' }
@@ -61,6 +67,9 @@ export const gravidadeDoBloco = (b: LinhaTop5): FiltroGravidade | 'outra' => (b.
 export function blocosDoPlano(s: Simulacao | null, modo: Modo, hoje?: string): BlocoPlano[] {
   return NORMAS.flatMap((n) => top5(n.id, s, modo, n.dados.obrigacoes.length, hoje).map((l) => ({ ...l, norma: n.id, normaRotulo: n.rotulo })))
 }
+
+/** Denominador do "Mostrando N de M": as obrigações da norma escolhida no filtro (todas, se "Todas"). */
+export const totalDaNorma = (blocos: BlocoPlano[], f: Filtros) => filtrar(blocos, { ...FILTROS_TODAS, norma: f.norma }).length
 
 export function filtrar(blocos: BlocoPlano[], f: Filtros): BlocoPlano[] {
   return blocos.filter((b) =>

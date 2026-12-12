@@ -34,8 +34,7 @@
   --tamanho-data-executiva: 38px;
 
   --raio: 6px;
-  /* Cards, quadros e contêineres (home da demo). */
-  --radius-card: 5px;
+  --raio-card: 5px; /* cards, quadros e contêineres da executiva e do plano (Tailwind: rounded-card) */
   --raio-ponto: 50%;
   --borda-forte: 2px;
   --borda-titulo: 3px;

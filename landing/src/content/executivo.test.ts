@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { MIN_AUTOS_REFERENCIA, NORMAS, acaoGerencial, eGerencial, textoMaiorMulta, contagemDeEnquadramentos, defesa, destaqueDaNorma, frase, prazoTexto, idDaObrigacao, norma, prazos, queda, referenciaDoSetor, simplificar, tabelaDeGrupos, textoContagem, top5, urlDetalhe, urlPlanoCompleto, valorDaObrigacao, valorGeral } from './executivo.ts'
+import { MIN_AUTOS_REFERENCIA, NORMAS, acaoGerencial, eGerencial, textoMaiorMulta, contagemDeEnquadramentos, defesa, destaqueDaNorma, frase, prazoTexto, idDaObrigacao, norma, prazos, queda, referenciaDoSetor, simplificar, tabelaDeGrupos, tituloCurto, textoContagem, top5, urlDetalhe, urlPlanoCompleto, valorDaObrigacao, valorGeral } from './executivo.ts'
 import { GRUPOS, NOME_DA_GRAVIDADE, nomeDaGravidade, rotuloDoGrupo } from './gravidade.ts'
 import { SIM_INICIAL, planos as planosDaPagina, type Simulacao } from './plano.ts'
 import { planoEm } from './referencia.ts'
@@ -111,14 +111,43 @@ test('links "detalhes" caem na âncora da obrigação certa, na página da norma
   assert.equal(urlPlanoCompleto('ren1174'), '/demo?norma=ren1174')
 })
 
-test('frases curtas: sem reticências, sem jargão de publicação e sem sigla solta', () => {
+test('frases: título inteiro, sem jargão de publicação e sem sigla solta', () => {
   assert.equal(simplificar('Disponibilizar em sítio eletrônico o plano'), 'Publicar no site o plano')
   assert.match(simplificar('Apurar o DISE mensalmente'), /DISE \(duração da interrupção/)
   for (const n of NORMAS) {
     for (const o of n.dados.obrigacoes) {
       const f = frase(o)
-      assert.ok(f.length > 0 && f.length <= 110 && !f.endsWith('…'), `${o.id}: ${f}`)
+      assert.ok(f.length > 0 && !f.endsWith('…'), `${o.id}: ${f}`)
+      assert.ok(simplificar(o.titulo_completo).startsWith(f), `${o.id}: frase não é o título inteiro`)
       assert.doesNotMatch(f, /sítio eletrônico/i)
+    }
+  }
+})
+
+test('título encurtado só no fim de uma oração e com "…"; nunca corte seco', () => {
+  const o = { ...planos.ren1174.obrigacoes[0], titulo_curto: null, titulo_completo: 'Informar o consumidor, por escrito; e publicar no site o resultado da apuração mensal' }
+  assert.equal(frase(o, 40), 'Informar o consumidor, por escrito…')
+  assert.equal(frase(o, 20), 'Informar o consumidor…')
+  assert.equal(frase({ ...o, titulo_completo: 'Uma frase longa sem nenhuma pausa até o fim do texto' }, 10), 'Uma frase longa sem nenhuma pausa até o fim do texto')
+  for (const n of NORMAS) {
+    for (const x of n.dados.obrigacoes) {
+      const inteiro = frase(x)
+      for (const t of [frase(x, 40), frase(x, 110), ...(x.titulo_curto ? [] : [tituloCurto(x)])]) {
+        if (t === inteiro) continue
+        assert.ok(t.endsWith('…'), `${x.id}: encurtado sem "…": ${t}`)
+        const corpo = t.slice(0, -1)
+        assert.ok(inteiro.startsWith(corpo) && /^(?:\s+(?:de|da|do|das|dos|e|ou|em|no|na|nos|nas|que|para|por|com|a|o|as|os|ao|à))*\s*[,;:.]/i.test(inteiro.slice(corpo.length)), `${x.id}: corte fora de uma oração: ${t}`)
+      }
+    }
+  }
+})
+
+test('painel da executiva recebe o título inteiro, não encurtado', () => {
+  for (const id of NORMAS_IDS) {
+    for (const l of top5(id, SIM_INICIAL, 'preliminar', 10, DIA)) {
+      const o = norma(id).dados.obrigacoes.find((x) => x.id === l.id)!
+      assert.equal(l.frase, frase(o))
+      assert.ok(!l.frase.endsWith('…') && simplificar(o.titulo_completo).startsWith(l.frase), `${l.id}: ${l.frase}`)
     }
   }
 })
