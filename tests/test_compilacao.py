@@ -333,7 +333,6 @@ def test_original_de_2019_x_compilado_oficial():
         if k in original
         and chave(nota.sub("", original[k])) != chave(nota.sub("", base[k]["texto"]))
     ]
-    # As 2 diferenças são ruído: "26." solto no fim do art. 27 do HTML e o aviso "Este texto não
-    # substitui o publicado no D.O." no fim do art. 51 do compilado.
-    assert diferentes == ["article:27", "article:51"]
+    # Resta o "26." solto no art. 27 do HTML; assinatura e nota editorial do art. 51 já são isoladas.
+    assert diferentes == ["article:27"]
     assert len(base) - len(original) == 142  # dispositivos criados por alterações até a RN 1.137
