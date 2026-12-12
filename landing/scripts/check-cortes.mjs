@@ -26,6 +26,7 @@ if (!base) {
 
 const PAGINAS = [
   ['/'],
+  ['/demo/inicio'],
   ['/demo/executivo', '.bloco'],
   ['/demo/executivo?norma=ren1174', '.bloco'],
   ['/demo'],
@@ -104,7 +105,7 @@ function procurar() {
     for (const el of document.body.querySelectorAll('p, span, a, li, h1, h2, h3, h4, h5, blockquote, button, td')) {
       if (f.contains(el) || el.contains(f) || el.children.length || !el.textContent.trim() || !el.checkVisibility({ visibilityProperty: true }) || getComputedStyle(el).position === 'fixed') continue
       const e = el.getBoundingClientRect()
-      if (!e.height || e.bottom <= r.top + 1 || e.top >= r.bottom) continue
+      if (!e.height || e.bottom <= r.top + 1 || e.top >= r.bottom || e.right <= r.left + 1 || e.left >= r.right - 1) continue
       // Já escondido por um contêiner de rolagem (ex.: menu lateral) não conta como coberto pela faixa.
       let recortado = false
       for (let a = el.parentElement; a && !recortado; a = a.parentElement) if (getComputedStyle(a).overflowY !== 'visible' && a.getBoundingClientRect().bottom <= r.top + 1) recortado = true

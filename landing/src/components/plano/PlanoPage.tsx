@@ -9,6 +9,7 @@ import { Chevron } from '../ui/Chevron'
 import { AjudaGrupos } from './AjudaGrupos'
 import { BlocosObrigacoes } from './BlocosObrigacoes'
 import { MenuLateral, type GrupoMenu } from './MenuLateral'
+import { LayoutDemo } from '../demo/LayoutDemo'
 import { FiltrosMenu } from './FiltrosMenu'
 import { blocosDoPlano, filtrar, filtrosDaUrl, filtrosIniciais, totalDaNorma, urlComFiltros, type Filtros } from '../../content/filtros'
 import { resumoComparacao } from '../../content/comparacao'
@@ -177,7 +178,7 @@ export function PlanoPage() {
     ] },
   ]
 
-  return <RespostasProvider norma={normaDaUrl()}><Cenario.Provider value={{ sim, modo, relatorio: () => setImprimindo(true) }}>
+  return <LayoutDemo atual="plano"><RespostasProvider norma={normaDaUrl()}><Cenario.Provider value={{ sim, modo, relatorio: () => setImprimindo(true) }}>
     <header className="border-b border-line bg-ivory print:hidden"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8"><a href="/" aria-label="Athenix, voltar ao início" className="inline-flex min-h-11 items-center"><Logo /></a><nav aria-label="Páginas da demonstração" className="flex flex-wrap items-center gap-2">{itemUnico && <a href={urlPlanoCompleto(normaDaUrl())} className="botao">← Plano completo</a>}<a href={URL_EXECUTIVO} className="botao">← Visão executiva</a><a href="/" className="botao">← Voltar ao site</a></nav></div></header>
     {itemUnico ? <ItemUnico o={itemUnico} /> : <div className="mx-auto max-w-[1440px] px-4 pt-6 sm:px-8 sm:pt-10 xl:grid xl:grid-cols-[256px_minmax(0,1fr)] xl:items-start xl:gap-10 print:block">
     <MenuLateral grupos={menu} />
@@ -275,10 +276,10 @@ export function PlanoPage() {
       <footer className="border-t border-line pt-6 text-sm text-ink-soft">{plano.aviso} Iniciativa em validação. Não constitui parecer jurídico. <a className="botao ml-2 print:hidden" href="/">← Voltar à Athenix</a></footer>
     </main></div>}
     <Relatorio ativo={imprimindo} fim={fimRelatorio} diag={diag} sim={sim} modo={modo} />
-    <div role="note" className="z-30 border-t md:fixed md:inset-x-0 md:bottom-0 border-line bg-obsidian/95 px-4 py-2.5 text-center text-xs leading-snug text-ivory print:hidden">
+    <div role="note" className="z-30 border-t md:fixed md:inset-x-0 md:bottom-0 lg:left-60 border-line bg-obsidian/95 px-4 py-2.5 text-center text-xs leading-snug text-ivory print:hidden">
       Iniciativa em validação · títulos resumidos por IA · não constitui parecer jurídico
     </div>
-  </Cenario.Provider></RespostasProvider>
+  </Cenario.Provider></RespostasProvider></LayoutDemo>
 }
 
 /** Abre o <details> do tema e o da obrigação do hash, rola até ela e dá foco com realce azul (index.css). */

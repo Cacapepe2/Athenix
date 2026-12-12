@@ -14,8 +14,8 @@ const ITENS: { id: PaginaDemo; href: string; rotulo: string }[] = [
  *  `children` traz o próprio <header>/<main> da página (a executiva e o plano já têm o seu). */
 export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: ReactNode }) {
   const [aberto, setAberto] = useState(false)
-  return <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)]">
-    <div className="sticky top-0 z-30 border-b-[length:var(--borda-forte)] border-obsidian bg-white lg:h-screen lg:border-r-[length:var(--borda-forte)] lg:border-b-0">
+  return <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)] print:block">
+    <div className="z-30 border-b-[length:var(--borda-forte)] border-obsidian bg-white lg:sticky lg:top-0 lg:h-screen lg:border-r-[length:var(--borda-forte)] lg:border-b-0 print:hidden">
       <div className="flex items-center justify-between gap-2 px-4 py-2 lg:hidden">
         <a href="/" className="inline-flex min-h-11 items-center gap-2 text-lg font-bold"><LogoMark />Athenix</a>
         <button type="button" className="botao" aria-expanded={aberto} aria-controls="menu-demo" onClick={() => setAberto(!aberto)}>
@@ -36,6 +36,7 @@ export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: R
   </div>
 }
 
+// No celular a barra não é fixa: o menu de tópicos do plano (MenuLateral) é que acompanha a rolagem.
 // "Buscar na norma" entra aqui como segunda aba (tablist) quando existir.
 function Duvidas() {
   const dialogo = useRef<HTMLDialogElement>(null)

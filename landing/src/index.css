@@ -527,5 +527,5 @@
 /* Card da home da demo (/demo/inicio): mesma borda dos blocos do plano, raio do token de card. */
 .cartao {
   border: var(--borda-forte) solid var(--cor-texto);
-  border-radius: var(--radius-card);
+  border-radius: var(--raio-card);
 }

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { MousePointerClick } from 'lucide-react'
 import { NORMA_PADRAO, NORMAS, norma as dadosDa, prazos, queda, textoContagem, top5, urlPlanoCompleto, urlRelatorio, valorGeral, type LinhaTop5 } from '../../content/executivo'
 import { RespostasProvider, useRespostas } from '../plano/Respostas'
+import { LayoutDemo } from '../demo/LayoutDemo'
 import { prontidao } from '../../content/prontidao'
 import { useHoje } from '../../hooks/useHoje'
 import { textoDeveresCriados } from '../../content/comparacao'
@@ -24,7 +25,7 @@ const valorDoBloco = (l: LinhaTop5) => (l.valor?.reais != null ? brlCurto(l.valo
 
 export function ExecutivoPage() {
   const [normaId, setNormaId] = useState<NormaId>(normaDaUrl)
-  return <RespostasProvider norma={normaId}><Executiva normaId={normaId} setNormaId={setNormaId} /></RespostasProvider>
+  return <LayoutDemo atual="executivo"><RespostasProvider norma={normaId}><Executiva normaId={normaId} setNormaId={setNormaId} /></RespostasProvider></LayoutDemo>
 }
 
 function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id: NormaId) => void }) {
