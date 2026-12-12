@@ -4,7 +4,6 @@ import { rascunhosDoItem } from '../../content/rascunhos-aneel'
 import { LinkFonte } from '../ui/LinkFonte'
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode, type Ref } from 'react'
 import { AlertTriangle, ArrowDown, ArrowUp, ChevronDown, ClipboardList, Download, FileText, Printer, Sparkles } from 'lucide-react'
-import { Logo } from '../ui/Logo'
 import { Tag } from '../product/Tag'
 import { Chevron } from '../ui/Chevron'
 import { AjudaGrupos } from './AjudaGrupos'
@@ -181,12 +180,12 @@ export function PlanoPage() {
   ]
 
   return <LayoutDemo atual="plano"><RespostasProvider norma={normaDaUrl()}><Cenario.Provider value={{ sim, modo, relatorio: () => setImprimindo(true) }}>
-    <header className="border-b border-line bg-ivory print:hidden"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8"><a href="/" aria-label="Athenix, voltar ao início" className="inline-flex min-h-11 items-center"><Logo /></a><nav aria-label="Páginas da demonstração" className="flex flex-wrap items-center gap-2">{itemUnico && <a href={urlPlanoCompleto(normaDaUrl())} className="botao">← Plano completo</a>}<a href={URL_EXECUTIVO} className="botao">← Visão executiva</a><a href="/" className="botao">← Voltar ao site</a></nav></div></header>
+    <header className="border-b border-line bg-ivory print:hidden"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-end gap-x-4 gap-y-3 px-4 py-4 sm:px-8"><nav aria-label="Páginas da demonstração" className="flex flex-wrap items-center gap-2">{itemUnico && <a href={urlPlanoCompleto(normaDaUrl())} className="botao">← Plano completo</a>}<a href={URL_EXECUTIVO} className="botao">← Visão executiva</a><a href="/" className="botao">← Voltar ao site</a></nav></div></header>
     {itemUnico ? <ItemUnico o={itemUnico} /> : <div className="mx-auto max-w-[1440px] px-4 pt-6 sm:px-8 sm:pt-10 xl:grid xl:grid-cols-[256px_minmax(0,1fr)] xl:items-start xl:gap-10 print:block">
     <MenuLateral grupos={menu} />
     <main id="plano" className={`min-w-0 space-y-14 pt-6 pb-8 md:pb-28 xl:pt-0 print:pb-10 ${soDiagnostico ? 'so-diagnostico' : ''} ${imprimindo ? 'so-relatorio' : ''}`}>
       <section id="visao-geral" aria-labelledby="titulo-plano" className="space-y-6">
-        <p className={kicker}>Plano de ação · {ROTULO_NORMA} · {plano.perfil.rotulo.toLowerCase()} (não é empresa real)</p>
+        <p className={kicker}>Plano de ação gerado pelo Athenix a partir do texto oficial da {ROTULO_NORMA} · {plano.perfil.rotulo.toLowerCase()} (não é empresa real) · valores ilustrativos</p>
         <Porte setSim={setSim} />
         <p className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-card border border-slate-blue/40 border-l-4 border-l-slate-blue bg-acento-claro py-2 pr-4 pl-3 text-sm text-obsidian print:hidden">
           <span data-acento="etiqueta" className="inline-flex shrink-0 items-center bg-acento-escuro px-3 py-1 text-xs leading-none font-bold text-white ">Novo</span>

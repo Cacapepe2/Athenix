@@ -27,6 +27,13 @@
   --cor-barra-media: #555555;
   --cor-barra-reducao: #c8261a;
   --cor-trilho: #eeeeee;
+  /* Status (sistemas da demo): fundo pastel + texto escuro, sempre com o rótulo escrito ao lado. */
+  --cor-status-ativo-fundo: #e3f4e6;
+  --cor-status-ativo-texto: #14532d;
+  --cor-status-pendente-fundo: #fdf3c4;
+  --cor-status-pendente-texto: #5c4400;
+  --cor-status-desativado-fundo: #fde4e1;
+  --cor-status-desativado-texto: #8a1c12;
 
   --fonte-base: "Inter Tight Variable", "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --tamanho-numero: clamp(51px, 6.4vw, 77px);

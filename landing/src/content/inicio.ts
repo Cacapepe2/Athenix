@@ -29,6 +29,8 @@ export function normasDaDemo(indice: IndiceNormas | undefined, planos: Record<st
 export type StatusGeral = 'Ativo' | 'Algumas pendências' | 'Desativado'
 /** Todos ativos: Ativo; nenhum: Desativado; senão: Algumas pendências. */
 export const statusGeral = (ativos: boolean[]): StatusGeral => (ativos.every(Boolean) ? 'Ativo' : ativos.some(Boolean) ? 'Algumas pendências' : 'Desativado')
+/** Selo pastel do status (tokens --cor-status-*); o texto do status vai sempre junto, nunca só a cor. */
+export const classeDoStatus = (s: StatusGeral) => ({ Ativo: 'bg-status-ativo text-status-ativo-texto', 'Algumas pendências': 'bg-status-pendente text-status-pendente-texto', Desativado: 'bg-status-desativado text-status-desativado-texto' })[s]
 
 export interface AreaPendente { area: string; vencidas: number; aVencer: number; recorrentes: number }
 const CONTA: Partial<Record<Situacao, keyof Omit<AreaPendente, 'area'>>> = { vencida: 'vencidas', '90dias': 'aVencer', depois: 'aVencer', recorrente: 'recorrentes' }

@@ -2,7 +2,7 @@
 
 > Lê uma norma da ANEEL e devolve o plano de ação: o que a distribuidora deve fazer, qual área, até quando e quanto pode custar não fazer, com o trecho exato da norma.
 
-Iniciativa em validação: MVP técnico que funciona de ponta a ponta em duas normas reais (RN ANEEL 1.137/2025 e REN ANEEL 1.174/2026), ainda sem validação comercial nem revisão jurídica humana. Não constitui parecer jurídico. Os valores em reais da demonstração são ilustrativos.
+Iniciativa em validação: MVP técnico que funciona de ponta a ponta em duas normas reais (RN ANEEL 1.137/2025 e REN ANEEL 1.174/2026), ainda sem validação comercial nem revisão jurídica humana. Não constitui parecer jurídico. Os valores em reais da demonstração são ilustrativos. Na Home da demonstração, os sistemas acoplados (SharePoint, Teams, Outlook, Power BI), as datas de conexão, os status e o time são fictícios: não há clientes nem integrações reais; normas, deveres, prazos e áreas vêm do texto oficial das normas.
 
 ## Para quem
 
@@ -29,6 +29,7 @@ Ouvimos 9 profissionais do setor elétrico e entrevistamos gestores de regulaç�
 ## Links
 
 - [Página inicial](https://athenix-two.vercel.app/)
+- [Home da demonstração](https://athenix-two.vercel.app/demo/inicio): normas acompanhadas, áreas com pendências, sistemas e time
 - [Demonstração executiva](https://athenix-two.vercel.app/demo/executivo): quanto pode custar, o que vence e o que fazer primeiro
 - [Plano completo da RN 1.137/2025](https://athenix-two.vercel.app/demo)
 - [Plano completo da REN 1.174/2026](https://athenix-two.vercel.app/demo?norma=ren1174)

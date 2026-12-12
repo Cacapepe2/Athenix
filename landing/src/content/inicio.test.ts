@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { areasPendentes, filtrarRadar, normasDaDemo, situacaoDaArea, statusGeral, type IndiceNormas, type RadarInlabs } from './inicio.ts'
+import { areasPendentes, classeDoStatus, filtrarRadar, normasDaDemo, situacaoDaArea, statusGeral, type IndiceNormas, type RadarInlabs } from './inicio.ts'
 import indice from './fixtures/normas-index.json' with { type: 'json' }
 import radar from './fixtures/radar-inlabs.json' with { type: 'json' }
 import p1137 from './plano-rn1137.json' with { type: 'json' }
@@ -10,6 +10,12 @@ test('status geral dos sistemas acoplados', () => {
   assert.equal(statusGeral([true, true, true, true]), 'Ativo')
   assert.equal(statusGeral([true, false, true, true]), 'Algumas pendências')
   assert.equal(statusGeral([false, false, false, false]), 'Desativado')
+})
+
+test('cada status tem o seu selo pastel (verde, amarelo, vermelho)', () => {
+  assert.equal(classeDoStatus('Ativo'), 'bg-status-ativo text-status-ativo-texto')
+  assert.equal(classeDoStatus('Algumas pendências'), 'bg-status-pendente text-status-pendente-texto')
+  assert.equal(classeDoStatus('Desativado'), 'bg-status-desativado text-status-desativado-texto')
 })
 
 test('normas: entrada do índice aparece na lista; resumo só com o rótulo do índice', () => {

@@ -25,6 +25,12 @@
   --color-evite: var(--cor-evite);
   --color-destaque: var(--cor-destaque);
   --color-trilho: var(--cor-trilho);
+  --color-status-ativo: var(--cor-status-ativo-fundo);
+  --color-status-ativo-texto: var(--cor-status-ativo-texto);
+  --color-status-pendente: var(--cor-status-pendente-fundo);
+  --color-status-pendente-texto: var(--cor-status-pendente-texto);
+  --color-status-desativado: var(--cor-status-desativado-fundo);
+  --color-status-desativado-texto: var(--cor-status-desativado-texto);
 
   --font-serif: var(--fonte-base);
   --font-sans: var(--fonte-base);

@@ -2,7 +2,6 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Download, Paperclip, Search } from 'lucide-react'
 import { LayoutDemo } from './LayoutDemo'
 import { FAQS, urlPerguntas } from '../plano/FaqNorma'
-import { LogoMark } from '../ui/Logo'
 import { useHoje } from '../../hooks/useHoje'
 import { dataBR, HOJE, SIM_INICIAL, type NormaId, type PlanoDados } from '../../content/plano'
 import { urlPlanoCompleto } from '../../content/executivo'
@@ -10,7 +9,7 @@ import { blocosDoPlano } from '../../content/filtros'
 import { tarefasCsv } from '../../content/tarefas'
 import { armazemDoNavegador } from '../../content/respostas'
 import { contact } from '../../content/site'
-import { areasPendentes, filtrarRadar, iniciais, normasDaDemo, situacaoDaArea, SISTEMAS, statusGeral, TIME, type IndiceNormas, type RadarInlabs } from '../../content/inicio'
+import { areasPendentes, classeDoStatus, filtrarRadar, iniciais, normasDaDemo, situacaoDaArea, SISTEMAS, statusGeral, TIME, type IndiceNormas, type RadarInlabs, type StatusGeral } from '../../content/inicio'
 
 // Os arquivos do gerador podem ainda não existir: o glob devolve {} e a página segue com o que há.
 const indice = Object.values(import.meta.glob<IndiceNormas>('../../content/normas-index.json', { eager: true, import: 'default' }))[0]
@@ -35,7 +34,11 @@ function baixar(nome: string, conteudo: string, tipo: string) {
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 
-const Demonstracao = () => <span className="cartao px-2 py-0.5 text-sm font-semibold text-bronze-deep">Demonstração</span>
+const AVISO_FICTICIO = 'Sistemas acoplados, datas de conexão, status e o time são exemplos para mostrar a interface: não há clientes nem integrações reais. Normas, deveres, prazos e áreas vêm do texto oficial das normas da ANEEL processado pelo Athenix. Nada do que você faz aqui é enviado.'
+const DADOS_REAIS = 'Dados reais do plano gerado a partir da norma oficial.'
+
+const Demonstracao = () => <span className="cartao px-2 py-0.5 text-sm font-semibold text-bronze-deep">Demonstração · dados fictícios</span>
+const Status = ({ s }: { s: StatusGeral }) => <strong className={`rounded-card px-2 py-0.5 ${classeDoStatus(s)}`}>{s}</strong>
 
 function Secao({ id, titulo, demo, children }: { id: string; titulo: string; demo?: boolean; children: ReactNode }) {
   return <section id={id} aria-labelledby={`titulo-${id}`} className="flex flex-col gap-4">
@@ -58,15 +61,16 @@ export function InicioPage() {
 
   return <LayoutDemo atual="inicio">
     <header className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3 text-sm sm:px-8">
-      <span className="inline-flex items-center gap-2 font-bold"><LogoMark className="h-5 w-5" />Athenix</span>
       <span>{hoje ? dataBR(hoje) : 'hoje'}</span>
-      <span>Status dos sistemas: <strong>{status}</strong> <span className="text-ink-soft">(demonstração)</span></span>
+      <span>Status dos sistemas: <Status s={status} /> <span className="text-ink-soft">(demonstração · dados fictícios)</span></span>
     </header>
     <main id="conteudo" className="mx-auto flex max-w-[1100px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
       <h1 className="sr-only">Home da demonstração Athenix</h1>
       <p className="text-[15px] leading-snug">{BOAS_VINDAS}</p>
+      <p className="cartao -mt-6 bg-status-pendente p-4 text-[15px] leading-snug text-obsidian"><strong>Demonstração com dados fictícios.</strong> {AVISO_FICTICIO}</p>
 
       <Secao id="normas" titulo="Normas que a Athenix acompanha para você">
+        <p className="text-sm">{DADOS_REAIS}</p>
         <Acoes />
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(260px,1fr))]">
           {NORMAS_DEMO.map((n) => {
@@ -91,7 +95,7 @@ export function InicioPage() {
       </Secao>
 
       <Secao id="areas" titulo="Áreas com normas pendentes">
-        <p className="text-sm">Área sugerida de cada obrigação das normas acompanhadas, com prazos contados até hoje.</p>
+        <p className="text-sm">{DADOS_REAIS} Área sugerida de cada obrigação das normas acompanhadas, com prazos contados até hoje.</p>
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
           {areas.map((a) => <li key={a.area} className="cartao flex flex-col gap-1 p-4 text-sm">
             <strong className="text-base">{a.area}</strong>
@@ -110,9 +114,10 @@ export function InicioPage() {
             const on = ativo(s.id)
             return <li key={s.id} className="cartao flex flex-col gap-1.5 p-4 text-sm">
               <strong className="text-base">{s.sistema}</strong>
+              <span className="font-semibold text-bronze-deep">Conexão fictícia</span>
               <span>{s.conexao}</span>
-              <span>Conectado desde {dataBR(s.desde)}</span>
-              <span>Status: <strong>{on ? 'Ativo' : 'Desativado'}</strong></span>
+              <span>Conectado desde {dataBR(s.desde)} (data fictícia)</span>
+              <span>Status: <Status s={on ? 'Ativo' : 'Desativado'} /></span>
               {s.id === 'sharepoint' && <button type="button" className="botao" onClick={() => baixar('tarefas-todas-as-areas.csv', `﻿${tarefasCsv(blocos, null)}`, 'text/csv;charset=utf-8')}><Download aria-hidden="true" className="h-4 w-4" />Exportar tarefas para o SharePoint</button>}
               <button type="button" className="botao" onClick={() => setLigados({ ...ligados, [s.id]: !on })}>{on ? 'Desativar' : 'Ativar'}<span className="sr-only"> {s.sistema}</span></button>
             </li>
@@ -120,12 +125,12 @@ export function InicioPage() {
         </ul>
       </Secao>
 
-      <Secao id="time" titulo="Seu time" demo>
-        <p className="text-sm">Pessoas fictícias; a situação vem das áreas acima.</p>
+      <Secao id="time" titulo="Time fictício (exemplo)" demo>
+        <p className="text-sm">Pessoas fictícias, sem fotos; a situação vem das áreas acima.</p>
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
           {TIME.map((p) => <li key={p.nome} className="cartao flex items-center gap-3 p-3 text-sm">
             <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center bg-obsidian font-bold text-ivory" style={{ borderRadius: 'var(--raio-ponto)' }}>{iniciais(p.nome)}</span>
-            <span className="flex flex-col"><strong>{p.nome}</strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span></span>
+            <span className="flex flex-col"><strong>{p.nome} <span className="font-semibold text-bronze-deep">(pessoa fictícia)</span></strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span></span>
           </li>)}
         </ul>
       </Secao>

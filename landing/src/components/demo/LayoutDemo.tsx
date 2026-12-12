@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
-import { Menu, X } from 'lucide-react'
+import { CircleHelp, Menu, X } from 'lucide-react'
 import { LogoMark } from '../ui/Logo'
 import { armazemDoNavegador } from '../../content/respostas'
 import { normaDaUrl, planos, type NormaId } from '../../content/plano'
@@ -14,7 +14,7 @@ const ITENS: { id: PaginaDemo; href: string; rotulo: string }[] = [
 ]
 
 /** Layout das páginas da demo: sidebar fixa (menu recolhível no celular) e o conteúdo ao lado.
- *  `children` traz o próprio <header>/<main> da página (a executiva e o plano já têm o seu). */
+ *  `children` traz o próprio <header>/<main> da página. A marca Athenix mora só aqui (no celular, na barra recolhida). */
 export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: ReactNode }) {
   const [aberto, setAberto] = useState(false)
   return <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)] print:block">
@@ -64,7 +64,7 @@ function Duvidas() {
   }
   return <>
     <button type="button" className="botao w-full justify-start" aria-haspopup="dialog" aria-controls="dialogo-duvidas" onClick={() => { setRecebido(false); dialogo.current?.showModal() }}>
-      <LogoMark className="h-6 w-6" /><span className="cartao px-2 py-0.5 text-sm">Tire suas dúvidas</span>
+      <CircleHelp aria-hidden="true" className="h-6 w-6" /><span className="cartao px-2 py-0.5 text-sm">Tire suas dúvidas</span>
     </button>
     {/* <dialog> nativo: prende o foco, Esc fecha e o foco volta ao botão. */}
     <dialog ref={dialogo} id="dialogo-duvidas" aria-labelledby="titulo-duvidas" className="cartao m-auto w-[min(92vw,440px)] bg-white p-5 text-obsidian backdrop:bg-obsidian/50">

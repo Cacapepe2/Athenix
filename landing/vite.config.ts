@@ -19,4 +19,6 @@ const recorteDaHome: Plugin = {
 
 export default defineConfig({
   plugins: [recorteDaHome, react(), tailwindcss()],
+  // O prerender lê o manifesto para pôr modulepreload do pedaço de cada rota (e apaga dist/.vite depois).
+  build: { manifest: true },
 })

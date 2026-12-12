@@ -8,10 +8,10 @@ import { hojeISO } from './content/datas'
 aplicarTema()
 const root = document.getElementById('root')!
 const path = window.location.pathname
-const iniciar = (demo?: ReactNode, executivo?: ReactNode, inicio?: ReactNode) => {
+const iniciar = (demo?: ReactNode, executivo?: ReactNode, inicio?: ReactNode, home?: ReactNode) => {
   const app = (
     <StrictMode>
-      <App path={path} demo={demo} executivo={executivo} inicio={inicio} />
+      <App path={path} home={home} demo={demo} executivo={executivo} inicio={inicio} />
     </StrictMode>
   )
   // Build de produção chega pré-renderizado (scripts/prerender.mjs): hidrata; em desenvolvimento, renderiza.
@@ -24,8 +24,9 @@ const iniciar = (demo?: ReactNode, executivo?: ReactNode, inicio?: ReactNode) =>
   if (root.hasChildNodes() && !window.location.search && mesmoDia) hydrateRoot(root, app)
   else createRoot(root).render(app)
 }
-// O plano da demo (dados de 168 obrigações) só é baixado em /demo e /demo/executivo; a página inicial não o carrega.
+// Cada página é um pedaço à parte: o plano da demo (dados de 168 obrigações) não pesa na página inicial, nem o Motion das seções da inicial na demo.
+// O prerender (scripts/prerender.mjs) põe modulepreload do pedaço de cada rota no HTML, para não esperar o index.js.
 if (isInicio(path)) import('./components/demo/InicioPage').then(({ InicioPage }) => iniciar(undefined, undefined, <InicioPage />))
 else if (isExecutivo(path)) import('./components/executivo/ExecutivoPage').then(({ ExecutivoPage }) => iniciar(undefined, <ExecutivoPage />))
 else if (isDemo(path)) import('./components/plano/PlanoPage').then(({ PlanoPage }) => iniciar(<PlanoPage />))
-else iniciar()
+else import('./Home').then(({ Home }) => iniciar(undefined, undefined, undefined, <Home />))

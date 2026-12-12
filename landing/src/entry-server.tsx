@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import App from './App'
+import { Home } from './Home'
 import { PlanoPage } from './components/plano/PlanoPage'
 import { ExecutivoPage } from './components/executivo/ExecutivoPage'
 import { InicioPage } from './components/demo/InicioPage'
@@ -12,7 +13,7 @@ export { HOJE as diaDoBuild } from './content/plano'
 export function render(path = "/"): string {
   return renderToString(
     <StrictMode>
-      <App path={path} demo={<PlanoPage />} executivo={<ExecutivoPage />} inicio={<InicioPage />} />
+      <App path={path} home={<Home />} demo={<PlanoPage />} executivo={<ExecutivoPage />} inicio={<InicioPage />} />
     </StrictMode>,
   )
 }

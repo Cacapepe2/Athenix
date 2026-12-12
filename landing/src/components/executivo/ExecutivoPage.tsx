@@ -73,8 +73,10 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
 
   return <main id="executivo" className="mx-auto flex max-w-[1440px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
     <header className="flex flex-wrap items-center justify-between gap-4 border-b-[length:var(--borda-titulo)] border-obsidian pb-4">
-      <h1 className="sr-only">Visão executiva · {n.rotulo}</h1>
-      <a href="/" aria-label="Athenix, voltar ao início" className="inline-flex min-h-11 items-center text-[28px] font-bold">Athenix</a>
+      <div className="flex min-w-0 flex-col gap-1">
+        <h1 className="text-[28px] leading-tight font-bold">Visão executiva · {n.rotulo}</h1>
+        <p className="text-sm">Plano de ação gerado pelo Athenix a partir do texto oficial da norma, para uma <strong>distribuidora ilustrativa (não é empresa real)</strong>: valores ilustrativos, em validação.</p>
+      </div>
       <div className="flex flex-wrap items-center gap-3.5">
         <div role="group" aria-label="Norma" className="flex">
           {NORMAS.map((x) => <button key={x.id} type="button" className="seg" aria-pressed={normaId === x.id} onClick={() => trocarNorma(x.id)}>{x.rotulo.replace('/2025', '').replace('/2026', '')}</button>)}
