@@ -4,7 +4,7 @@ O Athenix **acerta 10 de 10 cobertas · 16 não cobertas**. Cobertura: 10 de 26 
 
 Fonte: [FAQ - Resolução Normativa nº 1.137/2025 (ANEEL)](https://www.gov.br/aneel/pt-br/acesso-a-informacao/perguntas-frequentes/faq-resolucao-normativa-no-1-137-2025), consulta salva em 2026-11-22. SHA-256: `a3ace3d565c44118f29952ebad2b7a5012ab1e210d3d97e687a601f3b276f4da`. Nenhuma consulta à rede ou chamada de IA nesta avaliação.
 
-Plano: `landing/src/content/plano-rn1137.json`, gerado em 2026-12-12, origem `43b261d`; norma com SHA-256 `4a581592e981158bb9a9ebbbed10a019d3c06399fd2890389bf88f3609cc5887`. O CI também confere a reprodução do plano. O motor e a linha de base não foram alterados.
+Plano: `landing/src/content/plano-rn1137.json`, gerado em 2026-12-12, origem `85e2100`; norma com SHA-256 `4a581592e981158bb9a9ebbbed10a019d3c06399fd2890389bf88f3609cc5887`. O CI também confere a reprodução do plano. O motor e a linha de base não foram alterados.
 
 ## Como ler o resultado
 
@@ -157,7 +157,7 @@ Critérios: `trecho` — igual; `trecho` — igual.
 
   Prazo exportado: Prazo conta de um evento ainda sem data · esclarecido (FAQ da ANEEL); data: `None`.
 
-- **item 114** (`sem_dever_identificado`): “114. A ANEEL estabelecerá procedimento para comunicação e acompanhamento das situações de crise enfrentadas pelas distribuidoras. Diretrizes de Comunicação”
+- **item 114** (`sem_dever_identificado`): “114. A ANEEL estabelecerá procedimento para comunicação e acompanhamento das situações de crise enfrentadas pelas distribuidoras.”
 
 **Veredito: o motor não cobre.** A Tabela 25 não está representada como dever com esse gatilho no plano; não se infere equivalência por proximidade temática.
 
@@ -429,7 +429,7 @@ Critérios: `trecho` — igual; `trecho` — o motor não cobre.
 
   Prazo exportado: Prazo conta de um evento ainda sem data · esclarecido (FAQ da ANEEL); data: `None`.
 
-- **item 114** (`sem_dever_identificado`): “114. A ANEEL estabelecerá procedimento para comunicação e acompanhamento das situações de crise enfrentadas pelas distribuidoras. Diretrizes de Comunicação”
+- **item 114** (`sem_dever_identificado`): “114. A ANEEL estabelecerá procedimento para comunicação e acompanhamento das situações de crise enfrentadas pelas distribuidoras.”
 
 **Veredito: o motor não cobre.** O motor cobre o prazo dependente de evento, mas não extrai o dever provisório de evidências que o FAQ acrescenta.
 
@@ -503,7 +503,7 @@ Critérios: `trecho` — igual; `trecho` — igual.
 
 **Resposta do Athenix:**
 
-- **item 108** (`obrigacoes`): “108. As distribuidoras devem disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico na Internet e nos postos de atendimento presencial, de forma acessível ao público, com uso de linguagem clara e adequada. Informações Detalhadas”
+- **item 108** (`obrigacoes`): “108. As distribuidoras devem disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico na Internet e nos postos de atendimento presencial, de forma acessível ao público, com uso de linguagem clara e adequada.”
 
   Prazo exportado: Vencido desde 28/01/2026 (293 dias); data: `2026-01-28`.
 
@@ -521,7 +521,7 @@ Critérios: `indicador_especifico_instituido` — o motor não cobre.
 
 **Resposta do Athenix:**
 
-- **item 108** (`obrigacoes`): “108. As distribuidoras devem disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico na Internet e nos postos de atendimento presencial, de forma acessível ao público, com uso de linguagem clara e adequada. Informações Detalhadas”
+- **item 108** (`obrigacoes`): “108. As distribuidoras devem disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico na Internet e nos postos de atendimento presencial, de forma acessível ao público, com uso de linguagem clara e adequada.”
 
   Prazo exportado: Vencido desde 28/01/2026 (293 dias); data: `2026-01-28`.
 
@@ -543,7 +543,7 @@ Critérios: `trecho` — igual; `trecho` — igual.
 
   Prazo exportado: Vencido desde 28/01/2026 (293 dias); data: `2026-01-28`.
 
-- **item 108** (`obrigacoes`): “108. As distribuidoras devem disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico na Internet e nos postos de atendimento presencial, de forma acessível ao público, com uso de linguagem clara e adequada. Informações Detalhadas”
+- **item 108** (`obrigacoes`): “108. As distribuidoras devem disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico na Internet e nos postos de atendimento presencial, de forma acessível ao público, com uso de linguagem clara e adequada.”
 
   Prazo exportado: Vencido desde 28/01/2026 (293 dias); data: `2026-01-28`.
 

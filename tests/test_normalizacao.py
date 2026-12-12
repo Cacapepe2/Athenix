@@ -89,3 +89,37 @@ def test_sem_pontilhado_corta_o_preenchimento_do_fim():
     assert sem_pontilhado('para o subgrupo AS." ..........') == 'para o subgrupo AS."'
     assert sem_pontilhado("Art. 13. Até 90 dias.") == "Art. 13. Até 90 dias."
     assert sem_pontilhado(None) is None
+
+
+def test_titulo_de_secao_colado_no_fim_sai_e_o_resto_fica_literal():
+    from athenix.normalizacao import fim_limpo, sem_cabecalho_colado
+
+    fonte = "108. As distribuidoras devem divulgar o plano, com linguagem clara e adequada. Informações Detalhadas"
+    limpo = sem_cabecalho_colado(fonte)
+    assert limpo == "108. As distribuidoras devem divulgar o plano, com linguagem clara e adequada."
+    assert fonte.startswith(limpo)
+    assert sem_cabecalho_colado("d) prazo de resposta; Critérios de Cessão de Equipes").endswith(
+        "resposta;"
+    )
+    # Sem ponto antes, ou com pontuação própria, não é título colado: nada muda.
+    for t in (
+        "conforme o Plano de Contingência",
+        "e adequada. Ver o Anexo 8.",
+        "nos termos da Lei nº 9.427",
+    ):
+        assert sem_cabecalho_colado(t) == t
+    assert fim_limpo("Art. 1º.......... .......... Informações Detalhadas") is not None
+
+
+def test_nenhum_titulo_ou_trecho_publicado_termina_em_titulo_de_secao():
+    import json
+    from pathlib import Path
+
+    for plano in Path("landing/src/content").glob("plano-*.json"):
+        p = json.loads(plano.read_text(encoding="utf-8"))
+        for o in p["obrigacoes"] + p["outros_dispositivos"] + p["sem_dever_identificado"]:
+            for campo in ("titulo_completo", "titulo", "trecho"):
+                assert not (o.get(campo) or "").endswith("Informações Detalhadas"), (
+                    plano.name,
+                    o["id"],
+                )

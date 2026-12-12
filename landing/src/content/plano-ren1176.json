@@ -1,6 +1,6 @@
 {
  "gerado_por": "scripts/exportar_plano_demo.py",
- "commit_origem": "d320a63",
+ "commit_origem": "85e2100",
  "gerado_em": "2026-12-12",
  "aviso": "Estimativa com base nas premissas listadas, não constitui parecer jurídico.",
  "norma": {
@@ -2659,7 +2659,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0039",
-   "trecho": "\"35. .....................................................................",
+   "trecho": "\"35.",
    "motivo": "sem dever identificado",
    "dispositivo": "item 35"
   },
@@ -2669,7 +2669,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0041",
-   "trecho": "36. ....................................................................",
+   "trecho": "36.",
    "motivo": "sem dever identificado",
    "dispositivo": "item 36"
   },
@@ -2699,7 +2699,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0055",
-   "trecho": "Art. 13. Alterar os arts. 327 e 655-I da Resolução Normativa nº 1.000, de 7 de dezembro de 2021, que passam a vigorar com a seguintes redações: \"327.......................................................................",
+   "trecho": "Art. 13. Alterar os arts. 327 e 655-I da Resolução Normativa nº 1.000, de 7 de dezembro de 2021, que passam a vigorar com a seguintes redações: \"327.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 13"
   },
@@ -2709,7 +2709,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0056",
-   "trecho": "XII - valor do Encargo Complementar de Recursos - ECR, caso aplicável. .............................................................................\"",
+   "trecho": "XII - valor do Encargo Complementar de Recursos - ECR, caso aplicável.",
    "motivo": "sem dever identificado",
    "dispositivo": "inciso XII"
   },
@@ -2719,7 +2719,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0057",
-   "trecho": "\"Art. 655-I. ..........................................................",
+   "trecho": "\"Art. 655-I.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 655-I"
   },
