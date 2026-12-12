@@ -1,9 +1,9 @@
 {
-  "rewrites": [
-    { "source": "/demo", "has": [{ "type": "query", "key": "norma", "value": "ren1174" }], "destination": "/normas/ren1174/plano.html" },
-    { "source": "/demo", "has": [{ "type": "query", "key": "norma", "value": "ren1176" }], "destination": "/normas/ren1176/plano.html" },
-    { "source": "/demo/executivo", "has": [{ "type": "query", "key": "norma", "value": "ren1174" }], "destination": "/normas/ren1174/executivo.html" },
-    { "source": "/demo/executivo", "has": [{ "type": "query", "key": "norma", "value": "ren1176" }], "destination": "/normas/ren1176/executivo.html" }
+  "routes": [
+    { "src": "^/demo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1174" }], "dest": "/normas/ren1174/plano.html" },
+    { "src": "^/demo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1176" }], "dest": "/normas/ren1176/plano.html" },
+    { "src": "^/demo/executivo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1174" }], "dest": "/normas/ren1174/executivo.html" },
+    { "src": "^/demo/executivo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1176" }], "dest": "/normas/ren1176/executivo.html" }
   ],
   "headers": [
     {
