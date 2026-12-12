@@ -41,7 +41,14 @@ PAUSA_S = 2.0
 ORIGEM = "736372697074"  # cabeçalho do script oficial ("scripts" em hexadecimal)
 ANEEL = "Agência Nacional de Energia Elétrica"
 BRT = timezone(timedelta(hours=-3))
-JA_PROCESSADAS = {"1.137": "rn1137", "1.174": "ren1174"}
+# Já publicadas no site: as normas do registro com número e slug.
+JA_PROCESSADAS = {
+    n["numero"]: n["slug"]
+    for n in json.loads((ROOT / "athenix/data/normas_plano.json").read_text(encoding="utf-8"))[
+        "normas"
+    ].values()
+    if n.get("numero") and n.get("slug")
+}
 TIPOS = re.compile(
     r"^(RESOLUÇÃO NORMATIVA|RESOLUÇÃO HOMOLOGATÓRIA|RESOLUÇÃO AUTORIZATIVA|DESPACHO|PORTARIA)", re.I
 )

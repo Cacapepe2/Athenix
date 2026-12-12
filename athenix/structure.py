@@ -214,7 +214,7 @@ def act_dates(text):
                 {"kind": kind, "date": parsed, "start": start, "end": end, "quote": text[start:end]}
             )
     publication = {d["date"] for d in found if d["kind"] == "publication"}
-    vigor = r"entra(?:rá)?\s+em\s+vigor\s+na\s+data\s+de\s+sua\s+publicação"
+    vigor = r"entra(?:rá)?\s+em\s+vigor\s+na\s+data\s+d[ae]\s+sua\s+publicação"
     for match in re.finditer(vigor, text, re.I):
         if len(publication) != 1:  # sem data única de publicação, a vigência fica sem data
             break

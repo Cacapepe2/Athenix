@@ -19,7 +19,7 @@ from .db import digest
 from .evidence import verify
 from .enquadramento import chave as chave_texto
 from .enquadramento import infracoes_validas
-from .normalizacao import espacos, sem_pontilhado
+from .normalizacao import espacos, fim_limpo
 
 DATA = Path(__file__).parent / "data"
 TEMAS = DATA / "plano_temas.json"
@@ -120,7 +120,7 @@ def sem_dever_identificado(units, resultado):
             "rotulo": "Sem dever identificado",
             "sujeito": "",
             "unidade": u["id"],
-            "trecho": texto,
+            "trecho": fim_limpo(texto),
             "motivo": MOTIVO_SEM_DEVER,
         })  # fmt: skip
     return saida
@@ -809,7 +809,7 @@ def montar(
                 "rotulo": NOMES_NATUREZA[nat],
                 "sujeito": espacos(row.get("subject", "")),
                 "unidade": unidade["id"] if unidade else None,
-                "trecho": espacos(ancora["quote"]) if ancora else None,
+                "trecho": fim_limpo(espacos(ancora["quote"])) if ancora else None,
                 "motivo": MOTIVO_CABECALHO
                 if CABECALHO.search(espacos(row.get("action", "")))
                 else MOTIVO_SEM_DEVER + ": o sujeito não é a distribuidora (nem pelo caput)",
@@ -823,7 +823,7 @@ def montar(
                 # Sujeito herdado (caput ou dispositivo pai) quando o próprio é impessoal: é o motivo de sair da conta.
                 "sujeito": f"{herdado} (herdado)" if herdado else espacos(row.get("subject", "")),
                 "unidade": unidade["id"] if unidade else None,
-                "trecho": sem_pontilhado(espacos(ancora["quote"])) if ancora else None,
+                "trecho": fim_limpo(espacos(ancora["quote"])) if ancora else None,
                 "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
                 **({"condicao": condicao, "rotulo": condicao["texto"],
                     "motivo": "Dever da distribuidora apenas se exercer a faculdade do caput; fora da exposição principal."}
@@ -846,7 +846,13 @@ def montar(
                 titulo = (
                     contextual if len(contextual) <= 88 else contextual[:85].rsplit(" ", 1)[0] + "…"
                 )
-        titulo, completo = sem_pontilhado(titulo), sem_pontilhado(completo)
+        titulo, completo = fim_limpo(titulo), fim_limpo(completo)
+        inicio = titulo[:-1].rstrip()
+        if titulo.endswith("…") and not (
+            completo.startswith(inicio) and len(completo) > len(inicio)
+        ):
+            # o corte do título curto pegou o cabeçalho que a limpeza tirou do completo: corta de novo
+            titulo = completo if len(completo) <= 88 else completo[:85].rsplit(" ", 1)[0] + "…"
         pedacos = [espacos(row.get("action", ""))] + [
             espacos(e.get("quote", "")) for e in row.get("evidence", [])
         ]
@@ -881,7 +887,7 @@ def montar(
             "evite": (evite or {}).get(item["chave"]),
             # Ações específicas sugeridas pela IA para ESTE dispositivo (validadas: citam o próprio texto).
             "recomendacoes": (recomendacoes or {}).get(item["chave"], []),
-            "contexto": sem_pontilhado(caput_do_dispositivo(unidade, by_id)[:300]),  # caput do inciso/parágrafo, para o leitor e a IA
+            "contexto": fim_limpo(caput_do_dispositivo(unidade, by_id)[:300]),  # caput do inciso/parágrafo, para o leitor e a IA
             "tema": tema,
             "motivo_tema": motivo_tema,
             "unidade": unidade["id"] if unidade else None,
@@ -889,7 +895,7 @@ def montar(
             # contam por principal ("N obrigações vencidas · M itens de detalhe").
             "principal": _principal(unidade, by_id),
             "detalhe": bool(unidade and unidade["kind"] == "letter" and unidade.get("parent")),
-            "trecho": sem_pontilhado(espacos(ancora["quote"])) if ancora else None,
+            "trecho": fim_limpo(espacos(ancora["quote"])) if ancora else None,
             "situacao": situacao(item),
             # Marco da transição lido da própria norma (vigencia.py): adequação, vigência diferida, em vigor.
             "marco": _marco_do_dever(row),
