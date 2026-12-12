@@ -130,7 +130,7 @@ def enumerating(text):
 
 
 LEADING_LABEL = re.compile(
-    r'^\s*[“"]?\s*(?:Art\.?\s*\d+(?:-[A-Z])?[º°]?\.?|§\s*\d+[º°]?\.?|Parágrafo único\.?'
+    r'^\s*[“"]?\s*(?:Art\.?\s*\d+[º°]?(?:-[A-Z])?[º°]?\.?|§\s*\d+[º°]?\.?|Parágrafo único\.?'
     r"|[IVXLCDM]+\s*[–—-]|[a-z]\)|\d+(?:-[A-Z])?\.)\s*"
 )
 

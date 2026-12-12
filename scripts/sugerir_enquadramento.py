@@ -207,8 +207,8 @@ def executar_arquivo(settings, params, rows, confirmo, saida, parcial):
         return None
     parcial = Path(
         parcial
-    )  # reserva inicial de US$ 0,10 por chamadas de uma 1ª tentativa interrompida por timeout (custo não registrado)
-    estado = json.loads(parcial.read_text(encoding="utf-8")) if parcial.exists() else {"sugestoes": {}, "falhas": {}, "gasto": "0.10"}  # fmt: skip
+    )  # progresso de uma execução anterior desta norma; norma nova começa do zero
+    estado = json.loads(parcial.read_text(encoding="utf-8")) if parcial.exists() else {"sugestoes": {}, "falhas": {}, "gasto": "0"}  # fmt: skip
     gasto = Decimal(estado["gasto"])
     feitas = set(estado["sugestoes"]) | set(
         estado["falhas"]

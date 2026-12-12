@@ -5,8 +5,9 @@ from pathlib import Path
 ENV = Path(__file__).resolve().parents[1] / ".env"
 
 
-def carregar_env(path=ENV):
-    """Lê variáveis ATHENIX_* de .env para o ambiente, sem sobrescrever as já definidas.
+def carregar_env(path=ENV, prefixos=("ATHENIX_",)):
+    """Lê variáveis ATHENIX_* (ou dos `prefixos` dados, ex.: INLABS_) de .env para o ambiente, sem
+    sobrescrever as já definidas.
     Nunca imprime valores: devolve só os nomes lidos. Chamado nos pontos de entrada (CLI e scripts),
     não na importação, para os testes não herdarem o .env de quem desenvolve."""
     path = Path(path)
@@ -18,7 +19,7 @@ def carregar_env(path=ENV):
         if linha.startswith("#") or "=" not in linha:
             continue
         nome, valor = (p.strip() for p in linha.split("=", 1))
-        if nome.startswith("ATHENIX_"):
+        if nome.startswith(tuple(prefixos)):
             os.environ.setdefault(nome, valor.strip("\"'"))
             nomes.append(nome)
     return nomes

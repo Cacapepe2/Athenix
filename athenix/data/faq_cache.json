@@ -1,0 +1,641 @@
+{
+ "normas": {
+  "rn1137": {
+   "bruto_n": 15,
+   "perguntas": [
+    {
+     "pergunta": "Qual é o prazo para revisar e publicar os planos de manejo vegetal, de comunicação e de contingência?",
+     "resposta": "A norma prevê um prazo específico para revisar e publicar esses planos. Esse prazo consta na regra de transição para revisão e publicação.",
+     "citacoes": [
+      {
+       "dever_id": null,
+       "dispositivo": "Art. 13, inciso I",
+       "trecho": "Até 90 (noventa) dias para revisar e publicar os planos de manejo vegetal, de comunicação e de contingência",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Onde devemos disponibilizar a versão mais atualizada dos planos de manejo vegetal e de comunicação?",
+     "resposta": "As versões mais atualizadas devem ser disponibilizadas no sítio eletrônico e nos postos de atendimento presencial. Devem ser acessíveis ao público com linguagem clara e adequada.",
+     "citacoes": [
+      {
+       "dever_id": "4bc7805026308769",
+       "dispositivo": "item 103",
+       "trecho": "disponibilizar a versão mais atualizada de seu plano de manejo vegetal em seu sítio eletrônico",
+       "conferido": true
+      },
+      {
+       "dever_id": "d0d9b13f247409a5",
+       "dispositivo": "item 108",
+       "trecho": "disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "O que comunicar aos consumidores após uma interrupção e em que prazo?",
+     "resposta": "É necessário informar a provável causa, a área afetada e o tempo previsto para normalização. Essa comunicação deve ser feita em até 15 minutos após o conhecimento da causa e em até 1 hora após o reconhecimento da ocorrência.",
+     "citacoes": [
+      {
+       "dever_id": "c3b421e728c88b65",
+       "dispositivo": "item 105",
+       "trecho": "comunicar aos consumidores, por meio dos canais disponíveis, a provável causa da interrupção",
+       "conferido": true
+      },
+      {
+       "dever_id": "c3b421e728c88b65",
+       "dispositivo": "item 105",
+       "trecho": "em até 15 (quinze) minutos após o conhecimento da causa",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Quais canais devem ser usados para o envio automático de mensagens aos consumidores?",
+     "resposta": "A comunicação obrigatória sobre interrupções deve ser realizada por SMS e aplicativos de mensagens. Essas mensagens devem ser automáticas aos consumidores afetados.",
+     "citacoes": [
+      {
+       "dever_id": "73f0657fc5edfaa2",
+       "dispositivo": "item 110",
+       "trecho": "por meio de SMS e aplicativos de mensagens",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Com que frequência deve ser atualizada a informação de unidades consumidoras afetadas no site?",
+     "resposta": "O número total de unidades consumidoras afetadas deve ser disponibilizado em sítio eletrônico. A atualização deve ocorrer a cada 30 minutos.",
+     "citacoes": [
+      {
+       "dever_id": "8bf769e8049238bf",
+       "dispositivo": "item 106",
+       "trecho": "disponibilizar em sítio eletrônico, com atualização a cada 30 minutos",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Quais dados devem constar sobre as ocorrências abertas na divulgação pública?",
+     "resposta": "Devem constar sinalização do status da ocorrência e a quantidade de unidades consumidoras interrompidas. Também deve constar o Consumidor Hora Interrompido (CHI) da ocorrência aberta e o total da área de atuação.",
+     "citacoes": [
+      {
+       "dever_id": "04807cfc5d8b19fd",
+       "dispositivo": "item 107, alínea e",
+       "trecho": "Sinalização do status da ocorrência aberta (Em preparação/Em Deslocamento/Em Execução)",
+       "conferido": true
+      },
+      {
+       "dever_id": "145e90e0d6e92fa1",
+       "dispositivo": "item 107, alínea f",
+       "trecho": "Quantidade de unidades consumidoras interrompidas da ocorrência aberta e o total da área de atuação",
+       "conferido": true
+      },
+      {
+       "dever_id": "4530929b6c0a1c85",
+       "dispositivo": "item 107, alínea h",
+       "trecho": "Consumidor Hora Interrompido (CHI) da ocorrência aberta e o total da área de atuação",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Devemos disponibilizar uma API para a ANEEL?",
+     "resposta": "A norma exige disponibilizar uma API ou outra solução tecnológica segura. A API deve permitir que a ANEEL extraia os dados de interrupção diretamente da fonte, observando segurança, disponibilidade e integridade.",
+     "citacoes": [
+      {
+       "dever_id": "36d97e25c9c45652",
+       "dispositivo": "item 113",
+       "trecho": "permitindo que a ANEEL extraia os dados de interrupção do fornecimento diretamente da fonte",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Por quanto tempo manter os registros das solicitações relacionadas ao manejo da vegetação?",
+     "resposta": "Os registros detalhados dessas solicitações devem ser mantidos por um período de cinco anos. O compartilhamento deve observar a Lei Geral de Proteção de Dados (LGPD).",
+     "citacoes": [
+      {
+       "dever_id": "cde0648e7a44c0f1",
+       "dispositivo": "item 104",
+       "trecho": "manter registro detalhado durante o período de 05 anos de todas as solicitações relacionadas ao serviço de manejo da vegetação",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Como devemos articular a comunicação com os poderes públicos e representantes oficiais?",
+     "resposta": "A distribuidora deve solicitar que os poderes públicos informem até dois representantes oficiais responsáveis pelo recebimento das comunicações. Também devem ser estabelecidos canais adicionais de comunicação exclusivos para atendimento a esses representantes.",
+     "citacoes": [
+      {
+       "dever_id": "dd9e67e41aa4ea38",
+       "dispositivo": "item 115",
+       "trecho": "solicitar aos Poderes Públicos municipal, estadual e distrital que informem previamente até dois representantes oficiais",
+       "conferido": true
+      },
+      {
+       "dever_id": "75085cea3e560534",
+       "dispositivo": "Art. 371-A",
+       "trecho": "estabelecer canais adicionais de comunicação exclusivos ao atendimento de órgão central e representantes designados dos poderes públicos",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Devemos enviar alertas meteorológicos à ANEEL?",
+     "resposta": "Sim. A norma prevê o envio regular à ANEEL dos alertas meteorológicos que justifiquem o acionamento do plano de contingência.",
+     "citacoes": [
+      {
+       "dever_id": "7f63a33087eca2b1",
+       "dispositivo": "item 23-M",
+       "trecho": "enviar regularmente à ANEEL os alertas meteorológicos que justifiquem o acionamento de plano de contingência",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Quais elementos mínimos devem constar no plano de contingência?",
+     "resposta": "O plano de contingência deve garantir a continuidade do fornecimento e minimizar impactos das contingências. Deve conter os nomes e telefones de contato dos responsáveis.",
+     "citacoes": [
+      {
+       "dever_id": "b7c2d81bf787af70",
+       "dispositivo": "item 140",
+       "trecho": "garantir a continuidade do fornecimento de energia elétrica, minimizar os impactos das contingências e responder a eventos críticos",
+       "conferido": true
+      },
+      {
+       "dever_id": "5a66534ae45af0c6",
+       "dispositivo": "item 141",
+       "trecho": "O plano de contingência deve conter os nomes e telefones de contato dos responsáveis",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Com que periodicidade devem ser realizados treinamentos e simulados?",
+     "resposta": "A realização de simulados ou disponibilização de treinamentos atualizados deve ser feita com periodicidade máxima de um ano. A mesma periodicidade se aplica aos agentes designados pelo Poder Público quando indicado.",
+     "citacoes": [
+      {
+       "dever_id": "a1b6115028690bc1",
+       "dispositivo": "item 145",
+       "trecho": "A realização de simulados ou disponibilização de treinamentos atualizados deve ser feita com periodicidade máxima de um ano.",
+       "conferido": true
+      },
+      {
+       "dever_id": "9248ddd0d9436761",
+       "dispositivo": "item 145, alínea b",
+       "trecho": "A disponibilização de treinamentos atualizados, também deve ser fornecida na mesma periodicidade máxima para os agentes designados pelo Poder Público.",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Como são feitas as compensações ao consumidor por interrupções em Situação de Emergência (DISE)?",
+     "resposta": "A distribuidora deve calcular a compensação e efetuar o crédito na fatura apresentada em até 2 meses após o período de apuração. Há previsão específica de compensação para interrupções em Situação de Emergência que superem o limite do DISE.",
+     "citacoes": [
+      {
+       "dever_id": "fa76d96bea74ec08",
+       "dispositivo": "item 219",
+       "trecho": "calcular a compensação ao consumidor ou central geradora, inclusive aqueles conectados em DIT, e efetuar o crédito na fatura apresentada em até 2 meses após o período de apuração.",
+       "conferido": true
+      },
+      {
+       "dever_id": "1c9deb8e873af795",
+       "dispositivo": "item 220-A",
+       "trecho": "A distribuidora deve efetuar uma compensação ao consumidor ou central geradora de média ou baixa tensão para cada interrupção ocorrida em Situação de Emergência que superar o limite do indicador DISE.",
+       "conferido": true
+      }
+     ]
+    }
+   ]
+  },
+  "ren1174": {
+   "bruto_n": 15,
+   "perguntas": [
+    {
+     "pergunta": "O que a distribuidora deve fazer ao receber a comunicação da opção do consumidor?",
+     "resposta": "A distribuidora deve fornecer protocolo ao receber a comunicação. Também deve disponibilizar interface padronizada no atendimento na internet para o exercício da opção.",
+     "citacoes": [
+      {
+       "dever_id": "8ca5f1def5e87ce5",
+       "dispositivo": "Art. 166, § 3º",
+       "trecho": "§ 3º A distribuidora deve fornecer protocolo quando receber a comunicação da opção do consumidor de que trata o caput.",
+       "conferido": true
+      },
+      {
+       "dever_id": "f4bb99990831d27a",
+       "dispositivo": "Art. 166, § 1º",
+       "trecho": "A distribuidora deve disponibilizar no espaço reservado para atendimento na internet",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Podemos cobrar do consumidor pela migração na modalidade regular?",
+     "resposta": "Não, nenhuma cobrança deve ser realizada no caso de migração na modalidade regular. Assim, não se deve aplicar valores ao consumidor nessa hipótese.",
+     "citacoes": [
+      {
+       "dever_id": "93230d4b3dad607f",
+       "dispositivo": "Art. 142, inciso IV, alínea a",
+       "trecho": "nenhuma cobrança deve ser realizada no caso de migração na modalidade regular;",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Como se calcula e quando se cobra o faturamento em migração antecipada?",
+     "resposta": "No caso de migração antecipada, o valor a faturar pelos meses faltantes deve ser calculado pela média dos doze últimos consumos e pelas tarifas vigentes. A cobrança pelo encerramento antecipado do CCER só é feita quando o mês efetivo for anterior ao prazo regular, e deve constar na fatura no prazo de até 90 dias da efetiva migração.",
+     "citacoes": [
+      {
+       "dever_id": "0b3bd6ad5b32c8bd",
+       "dispositivo": "Art. 142, inciso IV, alínea b",
+       "trecho": "calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis",
+       "conferido": true
+      },
+      {
+       "dever_id": "096251809e2f4fba",
+       "dispositivo": "Art. 166, § 7º, inciso II",
+       "trecho": "na fatura emitida pela distribuidora, no prazo de até 90 dias da efetiva migração",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "O que ocorre se a migração for indeferida pela distribuidora?",
+     "resposta": "Se a migração for indeferida, a solicitação do consumidor será encerrada pela distribuidora. Nesse caso, não ocorrerá o encerramento do CCER.",
+     "citacoes": [
+      {
+       "dever_id": "a0b9d489bb8af5f3",
+       "dispositivo": "Art. 166-A, § 4º",
+       "trecho": "§ 4º Indeferida a migração, a solicitação feita pelo consumidor conforme art. 166 será encerrada pela distribuidora, não ocorrendo o encerramento do CCER.",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Se o consumidor desistir do processo de migração, o CCER é mantido e podemos cobrar custos?",
+     "resposta": "Em caso de desistência da migração, o CCER será mantido. A distribuidora deve efetuar a cobrança no faturamento, na forma prevista no art. 325, dos custos relacionados ao processo de migração.",
+     "citacoes": [
+      {
+       "dever_id": "f0fd6378ea9db150",
+       "dispositivo": "Art. 167-A, Parágrafo único",
+       "trecho": "o CCER será mantido, devendo a distribuidora efetuar a cobrança no faturamento, na forma prevista no art. 325, dos seguintes custos, desde que relacionados ao processo de migração:",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Se a migração não se concluir por motivo atribuível à distribuidora, podemos faturar o consumo previsto?",
+     "resposta": "Não, se o atraso for por motivo atribuível à distribuidora, após o prazo previsto ela não poderá faturar o consumo previsto no art. 293 pelos ciclos em que o atraso persistir. Isso vigora até a efetiva migração do consumidor.",
+     "citacoes": [
+      {
+       "dever_id": "8a0223ac7c168448",
+       "dispositivo": "Art. 167-C",
+       "trecho": "a distribuidora não poderá faturar o consumo de energia elétrica previsto no art. 293 pelos ciclos de faturamento em que o atraso persistir até a efetiva migração.",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Que documentação técnica a distribuidora deve apresentar em caso de inviabilidade técnica para migração?",
+     "resposta": "A distribuidora deve apresentar descritivo detalhado e justificativas das inviabilidades técnicas. Também deve indicar as providências de adaptação, regularização ou substituição nas instalações de entrada de energia.",
+     "citacoes": [
+      {
+       "dever_id": "8ceadb0f8fb6a1b2",
+       "dispositivo": "Art. 166-A, § 3º, inciso I",
+       "trecho": "descritivo detalhado e justificativas das inviabilidades técnicas;",
+       "conferido": true
+      },
+      {
+       "dever_id": "c0a868f1dc449059",
+       "dispositivo": "Art. 166-A, § 3º, inciso II",
+       "trecho": "indicação das providências de adaptação, regularização ou substituição nas instalações de entrada de energia",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Quem deve informar permanentemente o público sobre o funcionamento do ACL?",
+     "resposta": "A comunicação sobre o funcionamento do ACL é prevista como dever de outro agente e deve ser feita de forma permanente na página da CCEE na internet. A obrigação inclui informar consumidores, demais usuários e o público em geral sobre o funcionamento do ACL.",
+     "citacoes": [
+      {
+       "dever_id": null,
+       "dispositivo": "Art. 159-B, inciso I",
+       "trecho": "informação ao consumidor, aos demais usuários e ao público em geral sobre o funcionamento do Ambiente de Contratação Livre - ACL;",
+       "conferido": true
+      },
+      {
+       "dever_id": null,
+       "dispositivo": "Art. 159-B, § 1º",
+       "trecho": "deve ser realizada de forma permanente na página da CCEE na internet",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Como devemos notificar o consumidor sobre atraso no processo de migração?",
+     "resposta": "A distribuidora deve notificar o consumidor sobre o atraso e a possibilidade de encerramento do processo de migração a partir do término do prazo aplicável. A notificação pode ser impressa em destaque na própria fatura.",
+     "citacoes": [
+      {
+       "dever_id": "710f9b643c7508e6",
+       "dispositivo": "Art. 167-B, inciso I",
+       "trecho": "notificar o consumidor sobre o atraso e a possibilidade de encerramento do processo de migração a partir do término do prazo do inciso III, podendo a notificação ser impressa em destaque na própria fatura",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "O que acontece se decorrerem dois ciclos de faturamento sem manifestação do consumidor?",
+     "resposta": "Decorridos dois ciclos de faturamento conforme art. 168, deve-se considerar a desistência tácita do consumidor do processo de migração. Nessa situação, aplica-se o art. 167-A e o processo é finalizado.",
+     "citacoes": [
+      {
+       "dever_id": "fd91bb7aa7e0a252",
+       "dispositivo": "Art. 167-B, inciso III",
+       "trecho": "decorridos dois ciclos de faturamento conforme art. 168, considerar a desistência tácita do consumidor do processo de migração, aplicar o art. 167-A e finalizar o processo.",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "As opções oferecidas ao consumidor devem gerar custos no faturamento?",
+     "resposta": "A adoção de uma das opções deve ser comprovadamente e previamente autorizada pelo consumidor, mediante manifestação voluntária. As opções devem ser disponibilizadas gratuitamente ao consumidor, não podendo representar custo adicional no faturamento.",
+     "citacoes": [
+      {
+       "dever_id": "542b07c93c1a9898",
+       "dispositivo": "§ 2º",
+       "trecho": "deve ser comprovadamente e previamente autorizada, mediante manifestação voluntária do consumidor.",
+       "conferido": true
+      },
+      {
+       "dever_id": "4a15738dfbb6bcee",
+       "dispositivo": "§ 3º",
+       "trecho": "As opções previstas no caput devem ser disponibilizadas gratuitamente ao consumidor, não podendo representar custo adicional no faturamento.",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Como devemos identificar nosso segmento de atuação nas comunicações e materiais?",
+     "resposta": "A distribuidora deve identificar de forma nítida e inequívoca seu segmento de atuação incluindo visivelmente o termo relativo à atividade de distribuição nas informações e materiais. Além disso, distribuidoras e comercializadoras do mesmo grupo econômico devem assegurar clareza e distinção em suas comunicações, vedada ambiguidade.",
+     "citacoes": [
+      {
+       "dever_id": "17605232023781dd",
+       "dispositivo": "Art. 172-C",
+       "trecho": "deverá identificar de forma nítida e inequívoca seu segmento de atuação com a inclusão visível do termo relativo à atividade de distribuição",
+       "conferido": true
+      },
+      {
+       "dever_id": "1829ab6332d473ce",
+       "dispositivo": "Art. 3º-A",
+       "trecho": "devem assegurar clareza e distinção em suas comunicações, sendo vedados quaisquer tipos de ambiguidade",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Quando a distribuidora pode efetivar o retorno de um consumidor ao ACR?",
+     "resposta": "A efetivação para retorno ao ACR somente será realizada pela distribuidora após notificação pela CCEE. É vedado à distribuidora efetivar o retorno de um consumidor cuja solicitação tenha ocorrido exclusivamente à distribuidora, salvo no modelo simplificado previsto no Submódulo 1.8.",
+     "citacoes": [
+      {
+       "dever_id": "16f2c52f324abe9d",
+       "dispositivo": "Art. 170, § 5º",
+       "trecho": "§ 5º A efetivação para retorno ao ACR somente será realizada pela distribuidora após notificação pela CCEE",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Se entregarmos a fatura de forma digital, há arquivo adicional obrigatório a enviar?",
+     "resposta": "Sim. No caso de entrega de forma digital, a distribuidora deve enviar adicionalmente ao consumidor e demais usuários o arquivo da nota fiscal de energia elétrica eletrônica.",
+     "citacoes": [
+      {
+       "dever_id": "f2d3efb9e62de56b",
+       "dispositivo": "Art. 333, § 4º",
+       "trecho": "§ 4º No caso de entrega de forma digital, a distribuidora deve enviar adicionalmente ao consumidor e demais usuários o arquivo da nota fiscal de energia elétrica eletrônica",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Qual a multa aplicada por cobrar serviços não previstos na legislação?",
+     "resposta": "A multa para cobrar serviços não previstos ou valores diversos pode ser de até R$ 50 milhões por infração. O enquadramento é preliminar, conforme indicado no dado.",
+     "citacoes": [
+      {
+       "dever_id": null,
+       "dispositivo": "REN 846, Art. 12, XIV",
+       "trecho": "XIV - cobrar dos consumidores ou usuários serviços não previstos na legislação ou valores diversos dos estabelecidos na legislação;",
+       "conferido": true
+      }
+     ]
+    }
+   ]
+  },
+  "ren1176": {
+   "bruto_n": 12,
+   "perguntas": [
+    {
+     "pergunta": "O que deve ser incorporado ao faturamento encerrado o período transitório?",
+     "resposta": "Encerrado o período transitório, a distribuidora deve incorporar ao faturamento as informações relativas à aplicação do ECR de forma estruturada. Isso garante que os dados do mecanismo constem do leiaute de faturamento. Consulte a norma para os detalhes operacionais.",
+     "citacoes": [
+      {
+       "dever_id": "05a6998d24ee6f00",
+       "dispositivo": "Art. 9º",
+       "trecho": "incorporar de forma estruturada ao faturamento as informações relativas à aplicação do ECR.",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "O que a fatura precisa deixar claro para o consumidor sobre o ECR?",
+     "resposta": "A fatura deve permitir a identificação clara da base de incidência, do fator vigente e do valor apurado do encargo. Quando houver ECR, valores específicos devem constar separadamente em quadro adicional.",
+     "citacoes": [
+      {
+       "dever_id": "c1076f85edb4b547",
+       "dispositivo": "Art. 9º, § 1º",
+       "trecho": "A fatura deverá permitir a identificação clara da base de incidência do ECR, do Fator ECR vigente",
+       "conferido": true
+      },
+      {
+       "dever_id": "703df6d57b209d87",
+       "dispositivo": "item 35, alínea d",
+       "trecho": "devem ser apresentados separadamente em quadro adicional os valores de: (i) benefício bruto;",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Devemos disponibilizar memória de cálculo e histórico nos canais digitais?",
+     "resposta": "Sim. Os canais digitais individualizados devem disponibilizar memória de cálculo, histórico dos fatores aplicados e elementos necessários à conferência pelo consumidor.",
+     "citacoes": [
+      {
+       "dever_id": "9177265c295547b4",
+       "dispositivo": "Art. 9º, § 2º",
+       "trecho": "deverão disponibilizar memória de cálculo, histórico dos fatores aplicados",
+       "conferido": true
+      },
+      {
+       "dever_id": null,
+       "dispositivo": "Art. 7º, § 2º",
+       "trecho": "deverá evidenciar, de forma clara, os efeitos da aplicação do ECR",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Que informações devemos encaminhar à ANEEL para apuração e acompanhamento do ECR?",
+     "resposta": "As distribuidoras devem encaminhar à ANEEL as informações necessárias à apuração e ao acompanhamento do ECR por meio dos sistemas definidos pela Agência. Essas informações precisam permitir a reprodução da apuração e a rastreabilidade dos valores praticados.",
+     "citacoes": [
+      {
+       "dever_id": "66e7c3684a57945e",
+       "dispositivo": "Art. 5º",
+       "trecho": "As distribuidoras deverão encaminhar à ANEEL as informações necessárias à apuração",
+       "conferido": true
+      },
+      {
+       "dever_id": "e22c1930402e95ee",
+       "dispositivo": "Art. 5º, § 1º",
+       "trecho": "As informações deverão ser suficientes para permitir a reprodução da apuração, a rastreabilidade dos valores praticados",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Quais campos e estruturas de dados devemos utilizar?",
+     "resposta": "Deverão ser utilizados, sempre que possível, campos, domínios e estruturas de dados já existentes. Pode-se incluir variáveis adicionais indispensáveis à aplicação do ECR quando necessário.",
+     "citacoes": [
+      {
+       "dever_id": "4ed8ce35fd71c834",
+       "dispositivo": "Art. 5º, § 2º",
+       "trecho": "Deverão ser utilizados, sempre que possível, campos, domínios e estruturas de dados já existentes",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Quem é responsável pela integridade e correção das informações declaradas?",
+     "resposta": "As distribuidoras são responsáveis pela integridade, consistência e tempestividade das informações declaradas. Elas devem promover a correção de eventuais inconsistências identificadas.",
+     "citacoes": [
+      {
+       "dever_id": "d2f60e5f98ffe31f",
+       "dispositivo": "Art. 5º, § 3º",
+       "trecho": "As distribuidoras são responsáveis pela integridade, consistência e tempestividade das informações declaradas",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Como os dados devem permitir a identificação por usuário e competência?",
+     "resposta": "O conjunto de dados deverá permitir a identificação, por usuário e competência, da base de cálculo, do benefício bruto e do Fator ECR aplicado. Isso assegura a reprodução da apuração para cada usuário e competência.",
+     "citacoes": [
+      {
+       "dever_id": "4c30b657ca81ee05",
+       "dispositivo": "Art. 8º, § 2º",
+       "trecho": "O conjunto de dados deverá permitir a identificação, por usuário e competência, da base de cálculo, do benefício bruto",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Após o período transitório, como integrar as informações entre ONS e ANEEL?",
+     "resposta": "Encerrado o período transitório, as informações deverão ser incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL. No regime definitivo, essas informações deverão integrar os fluxos regulares e estruturados de dados entre agentes e Agência.",
+     "citacoes": [
+      {
+       "dever_id": "2e1991ac0a126d5a",
+       "dispositivo": "Art. 8º, § 3º",
+       "trecho": "deverão ser incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL",
+       "conferido": true
+      },
+      {
+       "dever_id": "f1963ea2e05d716c",
+       "dispositivo": "Art. 10",
+       "trecho": "integrar os fluxos regulares e estruturados de dados mantidos entre os agentes e a Agência",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Qual é o papel do ONS na apuração relativa ao ECR?",
+     "resposta": "O ONS deverá considerar o ECR na apuração dos benefícios tarifários incidentes sobre a TUST desde o início da vigência do mecanismo. A aplicação deve permitir identificar benefício bruto, fator aplicado e valor do ECR.",
+     "citacoes": [
+      {
+       "dever_id": null,
+       "dispositivo": "Art. 7º",
+       "trecho": "O ONS deverá considerar o ECR na apuração dos benefícios tarifários",
+       "conferido": true
+      },
+      {
+       "dever_id": null,
+       "dispositivo": "Art. 7º, § 1º",
+       "trecho": "A aplicação do ECR deverá permitir a identificação do benefício tarifário bruto, do Fator ECR aplicado, do valor do ECR",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Podemos operacionalizar o ECR sem criar nova rubrica durante o período transitório?",
+     "resposta": "Durante o período de que trata o caput, o ECR poderá ser operacionalizado mediante redução do percentual de benefício tarifário aplicado no faturamento. Não há exigência imediata de criação de nova rubrica ou alteração estrutural do leiaute da fatura nesse período.",
+     "citacoes": [
+      {
+       "dever_id": null,
+       "dispositivo": "Art. 3º, § 1º",
+       "trecho": "o ECR poderá ser operacionalizado mediante redução do percentual de benefício tarifário aplicado no faturamento",
+       "conferido": true
+      }
+     ]
+    },
+    {
+     "pergunta": "Como aplicar o fator ECR quando há alteração durante o ciclo de faturamento?",
+     "resposta": "Nos ciclos de faturamento com alteração do fator ECR, deve ser utilizado um fator proporcional aos dias de vigência de cada fator. Em unidades com medição apropriada, a distribuidora deve aplicar o fator correspondente sobre o benefício bruto nos dias de vigência de cada fator.",
+     "citacoes": [
+      {
+       "dever_id": "0d6f353d4b41c315",
+       "dispositivo": "Art. 310-A, § 1º",
+       "trecho": "deve ser utilizado um fator ECR proporcional aos dias de vigência de cada fator",
+       "conferido": true
+      },
+      {
+       "dever_id": "9375ce78c8814d1b",
+       "dispositivo": "Art. 310-A, § 2º",
+       "trecho": "a distribuidora deve aplicar o fator ECR correspondente sobre o benefício bruto",
+       "conferido": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "execucoes": [
+  {
+   "data": "2026-12-12",
+   "modelo": "gpt-5-mini",
+   "versao_do_prompt": "faq-1",
+   "prompt_hash": "b12497a9506fc452b53f7585311f4f46f4c0830c688efe28ec6fac6dbcc48489",
+   "preco_usd_por_milhao": {
+    "input": "0.275",
+    "output": "2.20",
+    "source": "https://azure.microsoft.com/pt-br/pricing/details/azure-openai/",
+    "date": "2026-11-17",
+    "currency": "USD"
+   },
+   "chamadas": 2,
+   "custo_usd": "0.0408",
+   "falhas": []
+  },
+  {
+   "data": "2026-12-12",
+   "modelo": "gpt-5-mini",
+   "versao_do_prompt": "faq-1",
+   "prompt_hash": "b12497a9506fc452b53f7585311f4f46f4c0830c688efe28ec6fac6dbcc48489",
+   "preco_usd_por_milhao": {
+    "input": "0.275",
+    "output": "2.20",
+    "source": "https://azure.microsoft.com/pt-br/pricing/details/azure-openai/",
+    "date": "2026-11-17",
+    "currency": "USD"
+   },
+   "chamadas": 1,
+   "custo_usd": "0.0256",
+   "falhas": []
+  }
+ ]
+}

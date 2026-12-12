@@ -70,8 +70,12 @@ sobe o app FastAPI num banco SQLite descartável, envia o arquivo e lê as obrig
   - item 145(a): «a periodicidade máxima pode ser contada da sua última aplicação» → `faculdade`
     ("pode" singular; corrigido no #46, antes virava dever com teto de R$ 50 mi).
   - Resultado RN 1.137: 170 dispositivos classificados → 147 deveres (63 com sujeito implícito),
-    22 outros, 1 fora do perfil. REN 1.174: 167 → 75 deveres (37 com sujeito implícito) e 92 outros,
-    dos quais 10 são "dever condicional: se aderir ao sandbox" (art. 11 e art. 166, § 6º, I).
+    22 outros, 1 fora do perfil. REN 1.174: 167 → 59 deveres (21 com sujeito implícito) e 108 outros,
+    dos quais 12 são deveres condicionais (9 do sandbox, 1 do art. 166, § 6º, I, e 2 "se oferecer o serviço").
+  - Sujeito herdado: dispositivo de sujeito impessoal herda o agente do caput do pai imediato (Art. 159-B, § 1º:
+    «A comunicação prevista neste artigo deve…», caput «A CCEE deve elaborar…» → `dever_de_outro_agente`);
+    "fica autorizada" é faculdade; "devem ser observadas as seguintes disposições:" é cabeçalho, sem dever.
+    Gabarito: `tests/test_sujeito_gabarito.py`.
 
 ### 4. Prazos (data-base, vigência, recorrência, dependência de ato da ANEEL)
 - **O que faz:** encontra o prazo no texto ("até 90 dias", "anual", "na data de publicação"), o marco
@@ -189,7 +193,7 @@ sobe o app FastAPI num banco SQLite descartável, envia o arquivo e lê as obrig
 - **Dados privados fora do Git:** 6 testes dependem de arquivos em `.local/` (CSV de autos, votos,
   cópia de conferência) e são pulados no CI; a referência de escala (mediana de 21 autos) não se
   reproduz só com o repositório.
-- **Áreas e recomendações são sugestões:** 1 dever segue com área "A definir" (RN 1.137, item 142, alínea f); 67 têm
+- **Áreas e recomendações são sugestões:** 1 dever segue com área "A definir" (RN 1.137, item 142, alínea f); 60 têm
   "área sugerida (IA)" com trecho literal conferido (`athenix/areas_ia.py`, `scripts/sugerir_areas_ia.py`), a revisar.
 - **Títulos curtos:** 1 dever sem título curto da IA (REN 1.174, o de 6 palavras); a tela encurta
   o título completo.

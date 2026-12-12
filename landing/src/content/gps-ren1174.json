@@ -1,0 +1,1961 @@
+{
+ "norma": "ren1174",
+ "gerado_em": "2026-12-12T11:19:07-03:00",
+ "modelo": "gpt-5-mini",
+ "rotulo": "Sugestão da IA, aguarda revisão humana",
+ "deveres": {
+  "096251809e2f4fba": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir migrações efetivas e anotar datas para inclusão de cobrança na fatura",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Calcular cobrança considerando exclusivamente número de meses antecipados e o disposto no art. 142, inciso IV",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir a cobrança na fatura emitida pela distribuidora dentro do prazo previsto",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Não emitir a cobrança na fatura da distribuidora",
+    "Ultrapassar o prazo de até 90 dias para realização da cobrança após a efetiva migração",
+    "Considerar elementos além do número de meses antecipados e o disposto no inciso IV do art. 142"
+   ],
+   "provas": [
+    "Fatura emitida pela distribuidora com a cobrança e data de emissão",
+    "Registro do cálculo que considere apenas os meses antecipados e referência ao art.142 IV"
+   ],
+   "ancora": {
+    "trecho": "na fatura emitida pela distribuidora, no prazo de até 90 dias da efetiva migração",
+    "dispositivo": "Art. 166, § 7º, inciso II",
+    "conferido": true
+   }
+  },
+  "0b3bd6ad5b32c8bd": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar casos de migração na modalidade antecipada recebidos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Calcular valor dos meses faltantes usando média dos 12 últimos consumos e tarifas vigentes",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar base de cálculo, consumo usado e tarifas aplicadas na data da migração",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Deixar de calcular usando a média dos 12 últimos consumos disponíveis anteriores ao encerramento",
+    "Não considerar a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração"
+   ],
+   "provas": [
+    "Histórico dos 12 últimos consumos usados na média",
+    "Registro do cálculo com tarifas de energia e bandeira tarifária vigentes na migração"
+   ],
+   "ancora": {
+    "trecho": "média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento",
+    "dispositivo": "Art. 142, inciso IV, alínea b",
+    "conferido": true
+   }
+  },
+  "0d4598afde5c12e3": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar solicitações de retorno ao ACR e identificar casos com antecedência mínima de 5 anos",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Emitir e encaminhar ao consumidor o CCER, observando o prazo de até 30 dias da solicitação",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolo de envio com data, hora e número e arquivar comprovante de entrega",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de encaminhar o CCER quando houver antecedência mínima de 5 anos",
+    "Ultrapassar o prazo de até 30 dias para atendimento da solicitação"
+   ],
+   "provas": [
+    "Protocolos de envio com data, hora e número",
+    "Registro da solicitação com indicação da antecedência mínima de 5 anos"
+   ],
+   "ancora": {
+    "trecho": "I - no caso de antecedência mínima de 5 anos: encaminhar ao consumidor o CCER; ou",
+    "dispositivo": "Art. 170, § 4º, inciso I",
+    "conferido": true
+   }
+  },
+  "0ebf1f2b460f7298": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Avaliar se a substituição do sistema de medição é possível sem alterar instalações do consumidor",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Planejar substituição do sistema de medição e comunicação sem necessidade de alteração nas instalações do consumidor",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar eventual indisponibilidade de sistemas e abrir chamado ao fornecedor quando aplicável",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Exigir alteração das instalações do consumidor quando a substituição do sistema puder ocorrer sem alteração",
+    "Impedir a migração ao ACL alegando necessidade de alteração quando não for necessária"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais, com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "substituição do sistema de medição e comunicação sem a necessidade de alteração nas instalações do consumidor",
+    "dispositivo": "Art. 42, § 2º, inciso II",
+    "conferido": true
+   }
+  },
+  "0ef7999640c79216": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar unidades livres ou especiais sujeitas à arrecadação",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Assegurar na emissão de faturas a continuidade da arrecadação disposta no caput",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Guardar comprovantes de arrecadação e conciliá‑los financeiramente",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Deixar de arrecadar conforme disposto no caput para unidades livres ou especiais",
+    "Não consignar a arrecadação na fatura emitida ao consumidor"
+   ],
+   "provas": [
+    "Faturas e comprovantes de arrecadação relativos às unidades consumidoras livres ou especiais"
+   ],
+   "ancora": {
+    "trecho": "a distribuidora deve continuar a arrecadação disposta no caput na fatura que emitir para o consumidor.",
+    "dispositivo": "Art. 627-A, § 11",
+    "conferido": true
+   }
+  },
+  "10e369b8c79f3c68": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar o funcionamento do sistema de medição e comunicação quanto à coleta e envio de dados à CCEE",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar conformidade do sistema com a forma e periodicidade previstas nos Procedimentos de Comercialização da CCEE",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Informar ao consumidor que não se exige adaptação das instalações quando o sistema permitir coleta e envio à CCEE",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Exigir adaptação, regularização ou substituição das instalações quando o sistema já permitir o envio de dados à CCEE",
+    "Recusar migração para o ACL por falta de adaptação quando o sistema já cumpre os requisitos"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais, com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "o sistema de medição e comunicação instalados permitirem a coleta e o envio dos dados de consumo",
+    "dispositivo": "Art. 42, § 2º, inciso I",
+    "conferido": true
+   }
+  },
+  "144816bda2da3a17": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar unidades consumidoras em migração e com alteração de titularidade pendente",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Comunicar à CCEE a alteração de titularidade das unidades em processo de migração",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolo de envio da comunicação com data, hora e número",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não comunicar a CCEE sobre alteração de titularidade de unidade em migração para o ACL",
+    "deixar de registrar protocolo de envio da comunicação"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "a distribuidora deve comunicar a CCEE.",
+    "dispositivo": "Art. 138, § 10",
+    "conferido": true
+   }
+  },
+  "16f2c52f324abe9d": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar se há notificações da CCEE relativas a solicitações de retorno ao ACR",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Consultar o Submódulo 1.8 dos Procedimentos de Comercialização para identificar a exceção do modelo simplificado",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Efetivar retorno ao ACR sem notificação prévia da CCEE",
+    "Efetivar retorno de solicitação ocorrida exclusivamente à distribuidora sem verificar a exceção prevista"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Notificações recebidas da CCEE relativas à efetivação do retorno"
+   ],
+   "ancora": {
+    "trecho": "A efetivação para retorno ao ACR somente será realizada pela distribuidora após notificação pela CCEE,",
+    "dispositivo": "Art. 170, § 5º",
+    "conferido": true
+   }
+  },
+  "17605232023781dd": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear sites, mídias sociais e materiais digitais que exibam a identidade da distribuidora",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Identificar conteúdos sem inclusão visível do termo relativo à atividade de distribuição",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar templates e páginas para inserir visibilidade do termo e registrar alterações",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "ausência da inclusão visível do termo relativo à atividade de distribuição",
+    "manter marcas, logotipos, propostas ou folders sem identificar claramente o segmento de atuação",
+    "publicar páginas na internet ou mídias sociais sem o termo relativo à atividade de distribuição"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Capturas de tela e versões anteriores e atualizadas dos materiais com data e responsável"
+   ],
+   "ancora": {
+    "trecho": "inclusão visível do termo relativo à atividade de distribuição",
+    "dispositivo": "Art. 172-C",
+    "conferido": true
+   }
+  },
+  "1829ab6332d473ce": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear comunicações do grupo que possam gerar ambiguidade entre empresas",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Definir com Comunicação padrões que garantam clareza e distinção nas mensagens e marcas",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Revisar propostas, folders e páginas para eliminar qualquer ambiguidade identificada",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "falha em assegurar clareza e distinção em suas comunicações",
+    "sendo vedados quaisquer tipos de ambiguidade na apresentação de informações",
+    "usar apresentações que confundam o consumidor sobre qual empresa do grupo atua"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registro das revisões, decisões e versões finais das comunicações analisadas"
+   ],
+   "ancora": {
+    "trecho": "sendo vedados quaisquer tipos de ambiguidade na apresentação de informações",
+    "dispositivo": "Art. 3º-A",
+    "conferido": true
+   }
+  },
+  "18bb6a68bf909f20": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar que o critério de faturamento do CCER é a energia medida da unidade consumidora",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Assegurar que o faturamento esteja limitado ao montante de energia elétrica contratado",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar contratos, ordens e comunicações que comprovem o critério de faturamento adotado",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Faturar o CCER por critério diverso da energia medida da unidade consumidora",
+    "Faturar acima do montante de energia elétrica contratada"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "deve ser a energia medida da unidade consumidora, limitada ao montante de energia elétrica contratada.",
+    "dispositivo": "Art. 13, § 5º",
+    "conferido": true
+   }
+  },
+  "22a9bd5d3590bfe1": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar existência de notificação da CCEE ou apresentação dos contratos no ACL",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar e processar a alteração de titularidade somente após notificação ou apresentação válida",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Indeferir solicitações que não observem o procedimento e documentar o motivo",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "registrar ou processar alteração sem notificação pela CCEE ou apresentação dos contratos no ACL",
+    "aceitar solicitações que não observem o procedimento previsto"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada",
+    "Contrato ou instrumento assinado",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "será registrada e processada pela distribuidora após a notificação pela CCEE ou apresentação dos contratos no ACL",
+    "dispositivo": "Art. 138, § 9º, inciso II",
+    "conferido": true
+   }
+  },
+  "25765596a71be59c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar os casos de atraso e as disposições aplicáveis do art. 168 para faturamento",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Faturar o consumidor conforme as disposições aplicáveis do art. 168",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar no processo e em arquivos de faturamento as bases legais usadas para a cobrança",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não faturar o consumidor quando aplicável conforme art. 168",
+    "Faturar sem observar as disposições aplicáveis do art. 168"
+   ],
+   "provas": [
+    "Registros de faturamento demonstrando aplicação das disposições do art. 168",
+    "Documentação interna justificando o enquadramento para cobrança"
+   ],
+   "ancora": {
+    "trecho": "faturar o consumidor conforme as disposições aplicáveis do art. 168",
+    "dispositivo": "Art. 167-B, inciso II",
+    "conferido": true
+   }
+  },
+  "26c6fa3441f9a408": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Listar os montantes de energia contratada e os valores de energia medida para cada CCER",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar os montantes na CCEE conforme Procedimentos de Comercialização",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Tratar esses montantes como carga da distribuidora para contabilização das operações de compra e venda",
+     "area": "Financeiro"
+    },
+    {
+     "n": 4,
+     "acao": "Manter registro em sistema com data e responsável e contratos relacionados",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não registrar os montantes na CCEE conforme Procedimentos de Comercialização",
+    "Deixar de observar os valores de energia medida ao registrar montantes contratados"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "registrados na CCEE conforme Procedimentos de Comercialização, sendo esses montantes tratados como carga da distribuidora",
+    "dispositivo": "Art. 13, § 7º",
+    "conferido": true
+   }
+  },
+  "2ddcf318e58a47bf": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Realizar visita técnica no local e coletar evidências da inviabilidade técnica",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Elaborar relatório técnico da visita técnica detalhando necessidade de adaptação, regularização ou substituição",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Enviar relatório por escrito ao destinatário previsto e registrar protocolo de envio",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Arquivar relatório com data e destinatário para comprovação",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não informar por escrito a eventual inviabilidade técnica prevista no dispositivo",
+    "não elaborar relatório técnico da visita técnica conforme exigido",
+    "deixar de indicar necessidade de adaptação, regularização ou substituição das instalações"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "por meio de relatório técnico da visita técnica, conforme disposto no art. 166-A.",
+    "dispositivo": "Art. 42, § 4º",
+    "conferido": true
+   }
+  },
+  "32bb87c4bbe606c4": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar em migrações aprovadas, o prazo de migração informado pela distribuidora",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Considerar esse prazo como o período previsto para migração para fins de aplicação do artigo",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar a comunicação do prazo e manter protocolos de envio e recebimento com data e hora",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Usar um prazo diverso daquele informado pela distribuidora quando a migração foi aprovada",
+    "Deixar de registrar o prazo informado pela distribuidora para fins de aplicação do artigo"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registro do prazo de migração informado pela distribuidora no processo"
+   ],
+   "ancora": {
+    "trecho": "o prazo de migração informado pela distribuidora",
+    "dispositivo": "Art. 167-C, § 2º, inciso I",
+    "conferido": true
+   }
+  },
+  "33b4a458e340917c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Rever contratos e acordos com comercializadores quanto a cobranças",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Eliminar ou contestar cláusulas que prevejam cobrança entre distribuidora e comercializador",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar evidências financeiras da ausência de cobranças entre as partes",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Estabelecer cobrança entre a distribuidora e o comercializador para operacionalização das opções",
+    "Permitir que cobranças entre as partes constem em faturas ou repasses"
+   ],
+   "provas": [
+    "Contratos, comunicações com comercializadores e faturas sem cobrança operacional"
+   ],
+   "ancora": {
+    "trecho": "É vedada a cobrança entre a distribuidora e o comercializador de energia para operacionalização do oferecimento das opções",
+    "dispositivo": "§ 5º",
+    "conferido": true
+   }
+  },
+  "33f462f47b99eeab": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar consumidores sem manifestação no prazo disposto no caput",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Cessar a aplicação do benefício do art. 186 no sistema para esses consumidores",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Aplicar o benefício do art. 195 aos consumidores que tiverem direito, conforme cadastro",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar relatório de não manifestação e justificativas no histórico do cliente",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Manter aplicação do benefício do art. 186 quando o consumidor não se manifestou no prazo",
+    "Aplicar o benefício do art. 195 sem verificar se o consumidor tem direito",
+    "Deixar de registrar a ausência de manifestação no histórico do cliente"
+   ],
+   "provas": [
+    "Relatório de não manifestação no prazo disposto no caput",
+    "Logs do sistema mostrando cessação do benefício do art. 186",
+    "Registro do direito do consumidor ao benefício do art. 195"
+   ],
+   "ancora": {
+    "trecho": "cessar a aplicação do benefício tarifário do art. 186",
+    "dispositivo": "Art. 14, § 3º",
+    "conferido": true
+   }
+  },
+  "34af6f68128e5133": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir requerimento do consumidor e documentação de recolhimento junto à CCEE",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Validar processo de recontabilização que apurou o erro de medição",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Calcular o ressarcimento com correção monetária e juros conforme apurado",
+     "area": "Financeiro"
+    },
+    {
+     "n": 4,
+     "acao": "Efetuar pagamento ou creditar o consumidor e registrar comprovantes",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Deixar de ressarcir a penalidade paga decorrente de erro de medição apurado por recontabilização",
+    "Não incluir correção monetária e juros no ressarcimento quando apurado"
+   ],
+   "provas": [
+    "Requerimento específico do consumidor",
+    "Documentação comprobatória do recolhimento do valor junto à CCEE",
+    "Comprovante do pagamento/registro do crédito e cálculo da correção e juros"
+   ],
+   "ancora": {
+    "trecho": "deve ressarcir ao consumidor a penalidade paga decorrente de erro de medição",
+    "dispositivo": "Art. 7º, § 3º",
+    "conferido": true
+   }
+  },
+  "3c31e7c6948c4d3e": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar contratos CCER ativos e verificar ausência de cláusula que permita acréscimo de montante",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar não conformidades contratuais e solicitar alteração ou aditivo caso exista previsão de acréscimo",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar modelos de contrato para eliminar qualquer previsão de acréscimo do montante",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Permitir que o CCER tenha acréscimo do montante de energia elétrica",
+    "Celebrar ou manter contrato com previsão de acréscimo do montante"
+   ],
+   "provas": [
+    "Contratos e instrumentos assinados sem previsão de acréscimo do montante de energia elétrica",
+    "Registro de solicitação de aditivo ou alteração contratual, se aplicável"
+   ],
+   "ancora": {
+    "trecho": "o CCER não poderá ter acréscimo do montante de energia elétrica;",
+    "dispositivo": "Art. 13, inciso II",
+    "conferido": true
+   }
+  },
+  "4a15738dfbb6bcee": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se as opções do caput estão oferecidas sem cobrança",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Ajustar sistemas e faturamento para garantir ausência de custos adicionais",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Informar consumidores que as opções são disponibilizadas gratuitamente",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Cobrar do consumidor valores referentes às opções previstas no caput",
+    "Incluir custo adicional no faturamento relativo às opções do caput"
+   ],
+   "provas": [
+    "Faturas, registros de sistema e comunicações aos consumidores demonstrando ausência de cobrança"
+   ],
+   "ancora": {
+    "trecho": "devem ser disponibilizadas gratuitamente ao consumidor, não podendo representar custo adicional no faturamento.",
+    "dispositivo": "§ 3º",
+    "conferido": true
+   }
+  },
+  "542b07c93c1a9898": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Solicitar manifestação voluntária e prévia do consumidor para adoção da opção",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar e arquivar a autorização do consumidor antes de implementar a opção",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Confirmar comprovação da autorização antes de executar alterações operacionais",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Adotar opção sem autorização comprovada e prévia do consumidor",
+    "Não arquivar a manifestação voluntária que autorizou a adoção da opção"
+   ],
+   "provas": [
+    "Registro da manifestação voluntária do consumidor (autorização prévia)"
+   ],
+   "ancora": {
+    "trecho": "deve ser comprovadamente e previamente autorizada, mediante manifestação voluntária do consumidor.",
+    "dispositivo": "§ 2º",
+    "conferido": true
+   }
+  },
+  "5956d4aacad71adf": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar cooperativa regularizada que possua microgeração ou minigeração distribuída",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar o enquadramento simultâneo como unidade consumidora e como central geradora com capacidade reduzida",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar e arquivar comprovação da regularização da cooperativa e justificativa do enquadramento",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de realizar o enquadramento simultâneo conforme exigido",
+    "Enquadrar apenas como unidade consumidora ou apenas como central geradora",
+    "Não observar as disposições aplicáveis previstas neste artigo e nesta Resolução"
+   ],
+   "provas": [
+    "Registro do enquadramento no cadastro do cliente e no cadastro de centrais geradoras",
+    "Cópia do documento que comprove a regularização da cooperativa como autorizada",
+    "Registro que comprove a capacidade instalada reduzida para fins de injeção"
+   ],
+   "ancora": {
+    "trecho": "a distribuidora deve realizar o enquadramento simultâneo como unidade consumidora para fins de consumo e como central geradora",
+    "dispositivo": "Parágrafo único",
+    "conferido": true
+   }
+  },
+  "59c5496d841c8794": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar se a distribuidora reduziu o prazo de retorno ao ACR e registrar o prazo reduzido informado",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Determinar o prazo aplicável: maior entre doze meses da publicação e o prazo reduzido informado",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Aplicar o benefício tarifário até o prazo aplicável e documentar a decisão",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 4,
+     "acao": "Arquivar protocolos de envio e recebimento das comunicações com data, hora e número",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Aplicar o benefício tarifário por prazo inferior ao maior prazo entre doze meses da publicação e o prazo reduzido informado",
+    "Não manter protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "maior prazo entre o prazo de doze meses da publicação desta Resolução e o prazo reduzido informado pela distribuidora",
+    "dispositivo": "Art. 14, § 1º, inciso II",
+    "conferido": true
+   }
+  },
+  "60efb422a7e8e6be": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Localizar aditivos e demais documentos aplicáveis ao interessado",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Entregar ao interessado os aditivos contratuais e documentos a celebrar ou rescindir",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolo de entrega e arquivar comunicações e ordens de serviço",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de entregar ao interessado os aditivos contratuais e demais documentos que devam ser celebrados",
+    "Não entregar, quando necessário, os documentos que devam ser rescindidos"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "entregar ao interessado os aditivos contratuais e demais documentos que devem ser celebrados",
+    "dispositivo": "inciso III, alínea e",
+    "conferido": true
+   }
+  },
+  "62b27f9320f5f56e": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar eventuais descumprimentos ou deficiências técnicas não emergenciais na primeira conexão",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Notificar as deficiências na forma do art. 43 sem impedir ou condicionar o processo de migração ao ACL",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Assegurar que a migração ao ACL não seja interrompida pela distribuidora, observando o § 2º",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Interromper o processo de migração ao ACL devido a descumprimentos ou deficiências não emergenciais",
+    "Deixar de notificar as deficiências na forma do art. 43"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registro das notificações formais enviadas conforme art. 43"
+   ],
+   "ancora": {
+    "trecho": "não sendo impeditivo ou condicionante para o processo de migração ao ACL, que não deve ser interrompido pela distribuidora",
+    "dispositivo": "Art. 42, § 3º",
+    "conferido": true
+   }
+  },
+  "63056f8a9e6c93f5": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir titularidade dos contratos no ACL e no CUSD para cada unidade",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Ajustar contratos que não apresentem a mesma titularidade ou não contemplem matriz/filial",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Guardar contratos assinados e registros que comprovem a titularidade alinhada",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "celebrar contratos no ACL com titularidade diversa da constante no CUSD",
+    "não contemplar matriz e/ou filial quando aplicável"
+   ],
+   "provas": [
+    "Contrato ou instrumento assinado",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "Os contratos no ACL devem ter a mesma titularidade do CUSD para a mesma unidade consumidora",
+    "dispositivo": "Art. 159, Parágrafo único",
+    "conferido": true
+   }
+  },
+  "6a16e3400ab43199": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar os prazos aplicáveis no art. 166-A e Submódulo 1.8",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar calendário interno e destacar prazos relevantes para atendimento",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Comunicar às áreas operacionais e regulatórias os prazos e responsabilidades identificadas",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não observar os prazos dispostos no art. 166-A e no Submódulo 1.8",
+    "deixar de comunicar os prazos às áreas responsáveis"
+   ],
+   "provas": [
+    "Registro de verificação dos prazos, com data e responsável",
+    "Comunicados enviados e protocolos de recebimento relativos aos prazos"
+   ],
+   "ancora": {
+    "trecho": "deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização.",
+    "dispositivo": "Art. 96-A, § 1º",
+    "conferido": true
+   }
+  },
+  "6ac8b71ebc7d780e": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Obter o montante de energia elétrica medido para o consumidor potencialmente livre",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Definir o montante de energia a contratar por meio do CCER conforme o montante medido",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar documentos de medição e justificativa do montante contratado",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "definir montante de CCER sem considerar o montante de energia elétrica medido",
+    "contratar montante divergente do medido sem justificativa"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "O montante de energia elétrica contratado por meio do CCER para consumidor potencialmente livre deve ser definido conforme o montante de energia elétrica medido.",
+    "dispositivo": "Art. 163",
+    "conferido": true
+   }
+  },
+  "6e56e83f4405c837": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar CCER celebrado para confirmar que o montante está discriminado em períodos mensais",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Exigir inclusão ou correção contratual se o montante não estiver discriminado em períodos mensais",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar contratos e comunicações no sistema e informar áreas comerciais responsáveis",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não dispor sobre o montante de energia elétrica contratado discriminado em períodos mensais"
+   ],
+   "provas": [
+    "Contrato ou instrumento assinado",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "discriminado em períodos mensais para todo o período do contrato.",
+    "dispositivo": "Art. 13, § 1º",
+    "conferido": true
+   }
+  },
+  "710f9b643c7508e6": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar casos com atraso atribuível ao consumidor ou agente varejista e identificar clientes afetados",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Notificar o consumidor sobre o atraso e possibilidade de encerramento do processo de migração",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolos de envio e recebimento das comunicações com data, hora e número",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Deixar de notificar o consumidor sobre o atraso e a possibilidade de encerramento do processo de migração",
+    "Deixar de registrar protocolos de envio e recebimento das comunicações"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia da notificação impressa em destaque na fatura quando aplicada"
+   ],
+   "ancora": {
+    "trecho": "notificar o consumidor sobre o atraso e a possibilidade de encerramento do processo de migração",
+    "dispositivo": "Art. 167-B, inciso I",
+    "conferido": true
+   }
+  },
+  "728895c11bbe26d8": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar composição societária atual e se houve transferência acionária recente",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Consolidar informação atualizada sobre participações societárias diretas e indiretas",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Identificar o grupo de controle e preparar documento para envio à SFF da ANEEL",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Enviar comunicação à SFF/ANEEL e arquivar protocolos de envio e recebimento",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "deixar de enviar à SFF informação na concretização da operação de transferência acionária",
+    "não enviar periodicamente no último dia de cada trimestre civil a informação atualizada",
+    "não explicitar todas as participações societárias diretas e indiretas dos controladores"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega",
+    "Documentos societários comprobatórios da composição e das participações societárias"
+   ],
+   "ancora": {
+    "trecho": "na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil",
+    "dispositivo": "Art. 4º",
+    "conferido": true
+   }
+  },
+  "86b151000f2548bd": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Bloquear alterações retroativas nas faturas realizadas até manifestação ou até o prazo do caput",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Assegurar que o sistema registre versão final da fatura e impeça edições posteriores",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Informar áreas responsáveis que o faturamento até manifestação ou prazo não deve ser alterado",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Guardar cópia das faturas originais e logs de bloqueio para auditoria",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Alterar o faturamento realizado até a manifestação do consumidor ou até o prazo disposto no caput",
+    "Editar faturas já emitidas dentro da janela protegida sem base normativa",
+    "Não manter cópias das faturas originais e dos logs de bloqueio"
+   ],
+   "provas": [
+    "Cópias das faturas originais realizadas até manifestação ou prazo",
+    "Logs do sistema mostrando bloqueio de alteração com timestamps",
+    "Registro da manifestação do consumidor ou comprovação do prazo disposto no caput"
+   ],
+   "ancora": {
+    "trecho": "não deve alterar o faturamento realizado até a manifestação do consumidor",
+    "dispositivo": "Art. 14, § 4º",
+    "conferido": true
+   }
+  },
+  "8a0223ac7c168448": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar processos de migração não concluídos por motivo atribuível à distribuidora",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Abster-se de faturar o consumo de energia elétrica previsto no art. 293 pelos ciclos em que o atraso persistir",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar motivo atribuível à distribuidora e os ciclos de faturamento afetados",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Faturar o consumo previsto no art. 293 pelos ciclos de faturamento em que o atraso for atribuível à distribuidora",
+    "Não registrar que o atraso foi atribuível à distribuidora após término do período previsto para migração"
+   ],
+   "provas": [
+    "Registros demonstrando não faturamento dos ciclos afetados",
+    "Registro do motivo atribuível à distribuidora para atraso e relação com o processo de migração"
+   ],
+   "ancora": {
+    "trecho": "não poderá faturar o consumo de energia elétrica previsto no art. 293",
+    "dispositivo": "Art. 167-C",
+    "conferido": true
+   }
+  },
+  "8ca5f1def5e87ce5": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Emitir protocolo ao receber comunicação do consumidor e registrar data, hora e número",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar no sistema o protocolo de envio e de recebimento com data, hora e número",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Fornecer cópia do protocolo ao consumidor quando solicitado e arquivar comprovante",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não fornecer protocolo ao receber a comunicação da opção do consumidor",
+    "Emitir protocolo sem registrar data, hora ou número"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "deve fornecer protocolo quando receber a comunicação da opção do consumidor",
+    "dispositivo": "Art. 166, § 3º",
+    "conferido": true
+   }
+  },
+  "8ceadb0f8fb6a1b2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Realizar visita técnica à unidade consumidora para verificar inviabilidade técnica",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Elaborar relatório técnico detalhado com descritivo e justificativas das inviabilidades técnicas",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Entregar o relatório ao consumidor e arquivar comprovante com data e destinatário",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Reprovar por inviabilidade técnica sem realizar visita técnica à unidade consumidora",
+    "Não apresentar relatório técnico detalhado contendo descritivo e justificativas das inviabilidades"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário"
+   ],
+   "ancora": {
+    "trecho": "descritivo detalhado e justificativas das inviabilidades técnicas",
+    "dispositivo": "Art. 166-A, § 3º, inciso I",
+    "conferido": true
+   }
+  },
+  "91c26ed1a77c413a": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar consumidores que optaram pela permanência no ACL e recebiam o benefício do art.186",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Programar cessação do benefício 186 no sistema para o ciclo de faturamento subsequente",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Validar com Comercial/Faturamento que o próximo ciclo não aplicará o benefício 186",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar evidências e data da cessação no histórico do cliente",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não cessar a aplicação do benefício do art. 186 no ciclo de faturamento subsequente",
+    "Continuar faturando com o benefício 186 após opção de permanência no ACL",
+    "Falhar em registrar data e evidência da cessação"
+   ],
+   "provas": [
+    "Registro da opção do consumidor pela permanência no ACL",
+    "Faturas do ciclo subsequente sem aplicação do benefício do art. 186",
+    "Logs do sistema mostrando a data de cessação do benefício"
+   ],
+   "ancora": {
+    "trecho": "cessar a aplicação do benefício tarifário do art. 186",
+    "dispositivo": "Art. 14, § 2º, inciso I",
+    "conferido": true
+   }
+  },
+  "93230d4b3dad607f": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir comunicações de migração para identificar modalidade regular",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Orientar Comercial/Faturamento a não emitir cobrança em casos de migração na modalidade regular",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar evidência da migração na modalidade regular e da decisão de não cobrar",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Realizar cobrança no caso de migração na modalidade regular"
+   ],
+   "provas": [
+    "Registro da migração indicando modalidade regular",
+    "Fatura ou registro que comprove ausência de cobrança"
+   ],
+   "ancora": {
+    "trecho": "nenhuma cobrança deve ser realizada no caso de migração na modalidade regular",
+    "dispositivo": "Art. 142, inciso IV, alínea a",
+    "conferido": true
+   }
+  },
+  "a0b9d489bb8af5f3": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se a migração está indeferida e registrar o motivo do indeferimento",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Encerrar a solicitação feita pelo consumidor no sistema quando a migração estiver formalmente indeferida",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Manter o CCER ativo (não encerrar o CCER) e registrar essa condição no processo",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 4,
+     "acao": "Comunicar ao consumidor o encerramento da solicitação e arquivar comprovantes",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Encerrar o CCER após indeferimento da migração ('não ocorrendo o encerramento do CCER')",
+    "Não encerrar a solicitação indeferida pelo consumidor conforme art. 166"
+   ],
+   "provas": [
+    "Registro no sistema da solicitação encerrada por indeferimento",
+    "Registro/flag do CCER indicando manutenção ativa",
+    "Comunicação enviada ao consumidor sobre encerramento da solicitação"
+   ],
+   "ancora": {
+    "trecho": "a solicitação feita pelo consumidor conforme art. 166 será encerrada pela distribuidora, não ocorrendo o encerramento do CCER",
+    "dispositivo": "Art. 166-A, § 4º",
+    "conferido": true
+   }
+  },
+  "a18cdd2d9ab0da66": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir comunicações de migração para identificar mês efetivo e prazo regular",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Aplicar cobrança do encerramento antecipado do CCER somente se mês efetivo for inferior ao prazo regular",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar justificativa e base de cálculo quando aplicar a cobrança do encerramento antecipado",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Cobrar encerramento antecipado do CCER quando o mês da efetiva migração não for inferior ao prazo regular",
+    "Aplicar a cobrança fora dos casos exclusivamente previstos"
+   ],
+   "provas": [
+    "Registro da data da migração e comparação com o prazo regular",
+    "Fatura ou registro contendo a cobrança do encerramento antecipado quando aplicável"
+   ],
+   "ancora": {
+    "trecho": "a cobrança pelo encerramento antecipado do CCER deve ser feita exclusivamente",
+    "dispositivo": "Art. 166, § 7º, inciso I",
+    "conferido": true
+   }
+  },
+  "a93cae63c466b658": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Proceder à análise da redução do prazo e definir data solicitada ou data possível",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Encaminhar ao consumidor o CCER com a data definida ou, observado o art.416, informar o indeferimento",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de proceder à análise da redução do prazo em casos não enquadrados",
+    "Enviar CCER com data diversa sem registrar análise ou não informar indeferimento conforme art.416"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registro da análise que justificou a data comunicada ao consumidor"
+   ],
+   "ancora": {
+    "trecho": "proceder a análise da redução do prazo e encaminhar ao consumidor o CCER com a data solicitada",
+    "dispositivo": "Art. 170, § 4º, inciso II",
+    "conferido": true
+   }
+  },
+  "ad1cd6d7bc9bb42b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar manifestações formais ou prazos atingidos para consumidores com benefícios 186 e 195",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Configurar o sistema de faturamento para aplicar exclusivamente o benefício do art. 195 a partir desse marco",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar no histórico do cliente a data de início da aplicação exclusiva do art. 195",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Aplicar o benefício do art. 186 quando deveria ser aplicado exclusivamente o art. 195",
+    "Ignorar a manifestação formal ou o marco do prazo disposto no caput",
+    "Não registrar a alteração para aplicação exclusiva do art. 195"
+   ],
+   "provas": [
+    "Registro da manifestação formal do consumidor ou evidência do prazo disposto no caput",
+    "Logs do faturamento aplicando exclusivamente o benefício do art. 195",
+    "Histórico de alteração no cadastro do cliente"
+   ],
+   "ancora": {
+    "trecho": "aplicar exclusivamente o benefício tarifário do art. 195",
+    "dispositivo": "Art. 14, § 2º, inciso II",
+    "conferido": true
+   }
+  },
+  "b3e3b3d8c696f470": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Registrar recebimento da comunicação e iniciar contagem contínua do prazo de migração",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir se existe previsão expressa na Resolução antes de suspender a contagem do prazo",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar protocolos de envio e de recebimento com data, hora e número como prova",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Suspender a contagem do prazo sem previsão expressa nesta Resolução",
+    "Não iniciar a contagem a partir do recebimento da comunicação pela distribuidora"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "A contagem do prazo de migração deve ser realizada de forma contínua, a partir do recebimento pela distribuidora",
+    "dispositivo": "Art. 166, § 10",
+    "conferido": true
+   }
+  },
+  "b485e47182de1500": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear unidades consumidoras livres ou especiais sujeitas à cobrança",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Programar a emissão de faturas para continuar a cobrança disposta no caput",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar documentação que comprove a continuidade da cobrança nas faturas",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Deixar de continuar a cobrança disposta no caput na fatura emitida ao consumidor livre ou especial",
+    "Emitir fatura sem a cobrança que o caput determina"
+   ],
+   "provas": [
+    "Faturas emitidas contendo a cobrança prevista e registros de decisão"
+   ],
+   "ancora": {
+    "trecho": "a distribuidora deve continuar a cobrança disposta no caput na fatura que emitir para o consumidor.",
+    "dispositivo": "Art. 476, § 5º",
+    "conferido": true
+   }
+  },
+  "c0a868f1dc449059": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Realizar visita técnica à unidade consumidora para verificar instalações de entrada de energia",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Elaborar relatório técnico detalhado com indicação das providências de adaptação, regularização ou substituição",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Entregar o relatório técnico ao consumidor com data e destinatário e obter comprovante de entrega",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Arquivar o relatório e registros da visita técnica para auditoria e eventual verificação regulatória",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de fundamentar a reprovação por meio de visita técnica realizada na unidade consumidora",
+    "Não indicar as providências de adaptação, regularização ou substituição nas instalações de entrada de energia",
+    "Não entregar relatório técnico detalhado ao consumidor conforme exigido"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Registro da visita técnica com data e responsável técnico",
+    "Comprovante de entrega do relatório ao consumidor"
+   ],
+   "ancora": {
+    "trecho": "indicação das providências de adaptação, regularização ou substituição nas instalações de entrada de energia",
+    "dispositivo": "Art. 166-A, § 3º, inciso II",
+    "conferido": true
+   }
+  },
+  "c17096cc06163ed7": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe regulatório para revisar o parágrafo único e definir responsabilidades iniciais.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear todas as situações e processos que serão alcançados pela implementação, identificando diferenças atuais de tratamento.",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Elaborar plano para aplicar medidas com isonomia, padronizando procedimentos para todas as situações.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Documentar evidências de aplicação e data de implementação para comprovar aplicação em todas as situações.",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Aplicar tratamentos distintos entre situações, contrariando isonomia prevista no parágrafo único.",
+    "Não aplicar as mudanças à todas as situações a partir da implementação do dispositivo.",
+    "Manter disposições anteriores após a implementação, não aplicando o novo dispositivo a todas as situações."
+   ],
+   "provas": [
+    "Ata da reunião inicial com decisão de isonomia e atribuições",
+    "Lista documentada de todas as situações e procedimentos padronizados aplicáveis",
+    "Registro de implementação com evidências (documentos, comunicados, logs) demonstrando aplicação em todas as situações"
+   ],
+   "ancora": {
+    "trecho": "A adequação pela distribuidora dentro do período de transição deve ser realizada com isonomia, aplicando-se à todas as situações a partir da implementação do dispositivo.",
+    "dispositivo": "Art. 16, Parágrafo único",
+    "conferido": true
+   }
+  },
+  "dc7870cacd7cc071": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir a titularidade registrada no CUSD para a unidade consumidora",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir titularidade nos contratos no ACL correspondentes à mesma unidade",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Corrigir ou solicitar ajuste quando houver divergência entre CUSD e contratos ACL",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não garantir a mesma titularidade no CUSD e nos contratos no ACL",
+    "processar alteração sem assegurar correspondência entre registros e contratos"
+   ],
+   "provas": [
+    "Contrato ou instrumento assinado",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "deve garantir a mesma titularidade no CUSD e nos contratos no ACL; e",
+    "dispositivo": "Art. 138, § 9º, inciso I",
+    "conferido": true
+   }
+  },
+  "de259c2eb695201e": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar contratos CCER com período maior que 12 meses e listar datas para revisão",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Agendar revisões a cada período de 12 meses conforme Regras e Procedimentos de Comercialização aplicáveis",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar alterações nos valores mensais no sistema com data e responsável",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 4,
+     "acao": "Comunicar resultado das revisões às partes e atualizar contratos ou ordens de serviço",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não permitir a revisão dos valores mensais de energia elétrica contratada a cada período de 12 meses",
+    "Deixar de observar as Regras e Procedimentos de Comercialização aplicáveis ao registro desses valores"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "deve ser permitida a revisão dos valores mensais de energia elétrica contratada a cada período de 12 meses",
+    "dispositivo": "Art. 13, § 3º",
+    "conferido": true
+   }
+  },
+  "de74db97765787be": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Preparar a comunicação formal do atendimento de consumidor para envio à CCEE",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Enviar a comunicação formal à CCEE e guardar protocolos de envio e de recebimento",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Assegurar cumprimento das obrigações atinentes ao agente representante, sem prejuízo do envio à CCEE",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Deixar de formalmente comunicar o atendimento à CCEE",
+    "Não conservar protocolos de envio e de recebimento das comunicações",
+    "Descumprir as obrigações atinentes ao agente representante"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registro do conteúdo comunicado à CCEE"
+   ],
+   "ancora": {
+    "trecho": "O atendimento de consumidor pela distribuidora local deve ser formalmente comunicado por ela à CCEE",
+    "dispositivo": "Art. 19, § 9º",
+    "conferido": true
+   }
+  },
+  "e7bbeed0a84f40bd": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear unidades com faturamento deste artigo",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Informar Operação/Manutenção para não incluir essas unidades no SCEE enquanto faturamento ocorrer",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar em contratos e ordens de serviço a condição de não participação no SCEE",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Manter a unidade consumidora participando do SCEE enquanto ocorrer o faturamento deste artigo",
+    "Não registrar nos contratos ou ordens de serviço a condição de não participação no SCEE"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "enquanto ocorrer o faturamento deste artigo a unidade consumidora não participa do SCEE",
+    "dispositivo": "Art. 168, inciso VII",
+    "conferido": true
+   }
+  },
+  "e9484bb6aff3edc1": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir perfis de carga das unidades consumidoras vinculadas ao CCER e identificar necessidade de modulação",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Realizar a modulação da energia elétrica segundo o perfil de carga, observando Regras e Procedimentos de Comercialização",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar no sistema as modulações, com data e responsável por entrada",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Modular energia sem seguir o perfil de carga da unidade consumidora",
+    "Deixar de observar as Regras e Procedimentos de Comercialização aplicáveis ao registro desses valores"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada"
+   ],
+   "ancora": {
+    "trecho": "A modulação da energia elétrica associada ao CCER deve ser realizada segundo o perfil de carga da unidade consumidora,",
+    "dispositivo": "Art. 13, § 4º",
+    "conferido": true
+   }
+  },
+  "ed224db7755f6815": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar a data de retorno celebrada no CCER e registrar a vigência do benefício tarifário",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Manter o benefício tarifário até a data de retorno celebrada no CCER, observando o inciso II",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Comunicar às áreas de faturamento e contabilidade sobre a data de término do benefício",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Manter o benefício tarifário além da data de retorno celebrada no CCER",
+    "Deixar de observar o inciso II ao aplicar o benefício tarifário"
+   ],
+   "provas": [
+    "Contrato ou instrumento assinado que contenha a data de retorno celebrada no CCER",
+    "Registro de aplicação do benefício tarifário até a data de retorno"
+   ],
+   "ancora": {
+    "trecho": "o benefício tarifário do art. 186 da Resolução Normativa nº 1.000, de 2021, será mantido até a data de retorno celebrada no CCER,",
+    "dispositivo": "Art. 14, § 1º, inciso I",
+    "conferido": true
+   }
+  },
+  "f0fd6378ea9db150": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Registrar a desistência da migração informada pelo consumidor no processo",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Manter o CCER ativo conforme previsto em caso de desistência da migração",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Identificar e consolidar os custos relacionados ao processo de migração para cobrança conforme art. 325",
+     "area": "Financeiro"
+    },
+    {
+     "n": 4,
+     "acao": "Incluir cobrança desses custos no faturamento na forma prevista no art. 325",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Encerrar o CCER após desistência da migração ('o CCER será mantido')",
+    "Deixar de cobrar no faturamento os custos relacionados ao processo de migração quando aplicável"
+   ],
+   "provas": [
+    "Registro da desistência do consumidor no processo",
+    "Registro de cobrança no faturamento referente aos custos relacionados ao processo de migração"
+   ],
+   "ancora": {
+    "trecho": "o CCER será mantido, devendo a distribuidora efetuar a cobrança no faturamento",
+    "dispositivo": "Art. 167-A, Parágrafo único",
+    "conferido": true
+   }
+  },
+  "f1b6ba520d519463": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar registros de manifestação formal sobre benefícios 186 e 195",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir unidades que receberam simultaneamente benefícios 186 e 195 e identificar opção formal",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Aplicar exclusivamente o benefício do art. 186 no faturamento, salvo opção formal pelo art. 195",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar opção formal do consumidor e anexar documento ao cadastro",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de aplicar exclusivamente o benefício do art. 186 após manifestação formal",
+    "Manter aplicação simultânea dos benefícios 186 e 195 quando houver manifestação",
+    "Ignorar opção formal do consumidor pelo recebimento exclusivo do benefício do art. 195"
+   ],
+   "provas": [
+    "Registro da manifestação formal do consumidor",
+    "Logs do faturamento comprovando aplicação exclusiva do benefício do art. 186",
+    "Documento de opção formal do consumidor pelo benefício do art. 195, se houver"
+   ],
+   "ancora": {
+    "trecho": "aplicar exclusivamente o benefício tarifário do art. 186",
+    "dispositivo": "Art. 14, § 1º, inciso III",
+    "conferido": true
+   }
+  },
+  "f2d3efb9e62de56b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar faturas entregues de forma digital e listar consumidores e demais usuários",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Enviar adicionalmente o arquivo da nota fiscal de energia elétrica eletrônica aos consumidores e demais usuários",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolos de envio e confirmação de recebimento dos arquivos das notas fiscais eletrônicas",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de enviar o arquivo da nota fiscal eletrônica quando a entrega for digital",
+    "Não registrar protocolos de envio e recebimento das notas fiscais eletrônicas"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "a distribuidora deve enviar adicionalmente ao consumidor e demais usuários o arquivo da nota fiscal de energia elétrica eletrônica",
+    "dispositivo": "Art. 333, § 4º",
+    "conferido": true
+   }
+  },
+  "f4bb99990831d27a": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar o espaço reservado na internet e confirmar disponibilidade da interface padronizada",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Implementar ou atualizar interface padronizada conforme instruções da ANEEL, quando necessário",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Guardar cópias das comunicações à ANEEL e protocolos de entrega da interface",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar interface padronizada no espaço reservado para atendimento na internet",
+    "Disponibilizar interface que não observe as instruções da ANEEL"
+   ],
+   "provas": [
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "A distribuidora deve disponibilizar no espaço reservado para atendimento na internet",
+    "dispositivo": "Art. 166, § 1º",
+    "conferido": true
+   }
+  },
+  "f77d812ee26acece": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar consumidores que celebraram o CUSD",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Calcular faturamento do uso do sistema multiplicando a TUSD fixada por MWh sobre energia medida",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 3,
+     "acao": "Aplicar postos tarifários quando aplicável ao montante faturado",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Deixar de faturar o uso do sistema para consumidor que celebre o CUSD",
+    "Não multiplicar a TUSD fixada pelo montante total de energia elétrica ativa medida"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "a distribuidora deve faturar o uso do sistema de distribuição para o consumidor que celebre o CUSD",
+    "dispositivo": "Art. 294, § 4º",
+    "conferido": true
+   }
+  },
+  "fd91bb7aa7e0a252": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se já decorreram dois ciclos de faturamento conforme art. 168 para cada processo",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Considerar a desistência tácita do consumidor do processo de migração quando passados dois ciclos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Aplicar o art. 167-A e finalizar o processo, registrando a decisão e notificando o interessado",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não considerar a desistência tácita do consumidor após decorridos dois ciclos de faturamento",
+    "Deixar de aplicar o art. 167-A e finalizar o processo conforme previsto"
+   ],
+   "provas": [
+    "Registros dos dois ciclos de faturamento que evidenciem o prazo decorrido",
+    "Registro da decisão de considerar desistência tácita e arquivamento do processo"
+   ],
+   "ancora": {
+    "trecho": "considerar a desistência tácita do consumidor do processo de migração",
+    "dispositivo": "Art. 167-B, inciso III",
+    "conferido": true
+   }
+  },
+  "feb344531c216efe": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se as condições do caput e do inciso VI continuam presentes no caso",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Solicitar ao Financeiro manter o pagamento do valor do inciso II enquanto condições permanecerem",
+     "area": "Financeiro"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar decisão e comunicações que justifiquem a manutenção ou suspensão do pagamento",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "deixar de pagar o valor do inciso II enquanto estiverem presentes as condições de aplicação",
+    "suspender ou cessar pagamento sem avaliar caput e inciso VI conforme disposto"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI;",
+    "dispositivo": "Art. 168, inciso III",
+    "conferido": true
+   }
+  }
+ }
+}

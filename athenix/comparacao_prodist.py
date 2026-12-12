@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from .normalizacao import espacos
+from .normalizacao import espacos, sem_cabecalho_colado
 
 ROOT = Path(__file__).resolve().parents[1]
 ITEM = re.compile(r"(?m)^\s*(\d+)\.\s+")
@@ -46,7 +46,7 @@ def ler_pdf(raw):
         if n in itens:
             raise ValueError(f"Número de item duplicado: {n}")
         itens[n] = {
-            "trecho": espacos(bloco),
+            "trecho": sem_cabecalho_colado(espacos(bloco)),  # sem o título da subseção seguinte
             "pagina": pagina(m.start(1)),
             "ultima_pagina": pagina(m.start(1) + len(bloco) - 1),
             "comparavel": compacto(re.sub(r"(?m)^\s*[a-z]\)\s*", "", bloco)),

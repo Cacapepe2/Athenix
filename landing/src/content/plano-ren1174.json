@@ -1,7 +1,7 @@
 {
  "gerado_por": "scripts/exportar_plano_demo.py",
- "commit_origem": "b8ea695",
- "gerado_em": "2026-11-23",
+ "commit_origem": "85e2100",
+ "gerado_em": "2026-12-12",
  "aviso": "Estimativa com base nas premissas listadas, não constitui parecer jurídico.",
  "norma": {
   "titulo": "REN ANEEL 1.174/2026",
@@ -210,36 +210,36 @@
     "data": "2026-11-04",
     "demais": true,
     "outro_agente": false,
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "alvos_a_confirmar": []
    }
   ],
   "deveres_por_marco": {
-   "adequacao:2027-05-03": 21,
+   "adequacao:2027-05-03": 18,
    "adequacao:2027-11-04": 2,
-   "em_vigor:2026-11-04": 44,
+   "em_vigor:2026-11-04": 36,
    "vigencia:2027-02-02": 1,
-   "vigencia:2027-05-03": 7
+   "vigencia:2027-05-03": 2
   }
  },
  "resumo": {
   "identificadas": 167,
-  "aplicaveis": 75,
-  "outros_dispositivos": 92,
+  "aplicaveis": 59,
+  "outros_dispositivos": 108,
   "fora_do_perfil": 0,
   "por_situacao": {
    "vencida": 0,
    "90dias": 1,
-   "depois": 30,
+   "depois": 22,
    "recorrente": 1,
    "evento": 1,
-   "sem_prazo": 42
+   "sem_prazo": 34
   },
   "na_fila": 0,
-  "a_confirmar": 75,
+  "a_confirmar": 59,
   "sem_multa": 0,
   "grupo_mais_grave": null,
-  "temas": 5
+  "temas": 4
  },
  "decisoes": {
   "principais": [
@@ -278,8 +278,8 @@
    }
   ],
   "confirmar": {
-   "obrigacoes": 75,
-   "temas_sem_calculo_confirmado": 5
+   "obrigacoes": 59,
+   "temas_sem_calculo_confirmado": 4
   }
  },
  "temas": [
@@ -287,14 +287,14 @@
    "id": "capítulo_ii_1",
    "nome": "Capítulo II: Da abertura de mercado",
    "fontes": [],
-   "n": 56,
+   "n": 42,
    "contagem": {
     "vencida": 0,
     "90dias": 1,
-    "depois": 28,
+    "depois": 20,
     "recorrente": 0,
     "evento": 0,
-    "sem_prazo": 27
+    "sem_prazo": 21
    },
    "prazo_mais_urgente": {
     "obrigacao": "34af6f68128e5133",
@@ -307,7 +307,7 @@
     "situacao": "90dias"
    },
    "na_fila": 0,
-   "a_confirmar": 56,
+   "a_confirmar": 42,
    "grupos": [],
    "grupo_mais_grave": null,
    "infracoes": [],
@@ -345,8 +345,8 @@
    ],
    "ia": {
     "dispositivo": "Art. 9º, III",
-    "n": 11,
-    "de": 50
+    "n": 8,
+    "de": 36
    },
    "evidencias": [
     {
@@ -377,32 +377,29 @@
    "guardar": [
     {
      "id": "protocolos",
-     "n": 21
+     "n": 14
     },
     {
      "id": "terceiros",
-     "n": 10
+     "n": 7
     },
     {
      "id": "indisponibilidade",
-     "n": 7
+     "n": 3
     }
    ],
    "excludentes": [],
    "causa_externa": "argumento a confirmar com advogado",
    "principais": [
     "34af6f68128e5133",
-    "f0cd208483b0ece3",
-    "7df077bdc114900b",
-    "8ca5f1def5e87ce5"
+    "8ca5f1def5e87ce5",
+    "710f9b643c7508e6",
+    "25765596a71be59c"
    ],
    "obrigacoes": [
     "34af6f68128e5133",
     "93230d4b3dad607f",
     "0b3bd6ad5b32c8bd",
-    "d0344387a3350022",
-    "f0cd208483b0ece3",
-    "7df077bdc114900b",
     "8ca5f1def5e87ce5",
     "a18cdd2d9ab0da66",
     "096251809e2f4fba",
@@ -419,11 +416,6 @@
     "0d4598afde5c12e3",
     "a93cae63c466b658",
     "16f2c52f324abe9d",
-    "f958a912777a3264",
-    "f4d8768ac72bd7d3",
-    "dff8615bdeeaf106",
-    "17328d915cd7dc29",
-    "58ea67abc3ec2971",
     "f4bb99990831d27a",
     "f2d3efb9e62de56b",
     "10e369b8c79f3c68",
@@ -435,21 +427,15 @@
     "22a9bd5d3590bfe1",
     "144816bda2da3a17",
     "63056f8a9e6c93f5",
-    "1cc27f2c34dd3d5f",
-    "8174eb909c2b034a",
     "6ac8b71ebc7d780e",
-    "256d3b52eb869bf7",
     "feb344531c216efe",
     "e7bbeed0a84f40bd",
     "f77d812ee26acece",
     "542b07c93c1a9898",
     "4a15738dfbb6bcee",
     "33b4a458e340917c",
-    "92f995ec346e17a6",
     "b485e47182de1500",
     "0ef7999640c79216",
-    "d82397fc3b81b89e",
-    "efb86cc4a7e1b3ee",
     "60efb422a7e8e6be",
     "5956d4aacad71adf",
     "de74db97765787be"
@@ -717,82 +703,13 @@
     "728895c11bbe26d8"
    ],
    "dependencias_no_texto": []
-  },
-  {
-   "id": "capítulo_iv_a_2",
-   "nome": "Capítulo IV-A: Da solução de controvérsias entre representante e representado da comercialização varejista",
-   "fontes": [],
-   "n": 2,
-   "contagem": {
-    "vencida": 0,
-    "90dias": 0,
-    "depois": 0,
-    "recorrente": 0,
-    "evento": 0,
-    "sem_prazo": 2
-   },
-   "prazo_mais_urgente": null,
-   "na_fila": 0,
-   "a_confirmar": 2,
-   "grupos": [],
-   "grupo_mais_grave": null,
-   "infracoes": [],
-   "faixa": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "III"
-    ],
-    "teto_grupo_pct": 0.5,
-    "maximo_pct": {
-     "com_teto": 0.5,
-     "sem_teto": 0.5
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.025000000000000022,
-     "ate_tn": 0.25
-    },
-    "maximo_reais": {
-     "com_teto": 25000000.0,
-     "sem_teto": 25000000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 1250000.0000000012,
-     "ate_tn": 12500000.0
-    }
-   },
-   "grupos_sugeridos": [
-    "I",
-    "III"
-   ],
-   "ia": {
-    "dispositivo": "Art. 9º, XVII",
-    "n": 1,
-    "de": 2
-   },
-   "evidencias": [],
-   "guardar": [],
-   "excludentes": [],
-   "causa_externa": "argumento a confirmar com advogado",
-   "principais": [
-    "5601d7cf3867bf32",
-    "48facbbb1cb1cce4"
-   ],
-   "obrigacoes": [
-    "5601d7cf3867bf32",
-    "48facbbb1cb1cce4"
-   ],
-   "dependencias_no_texto": []
   }
  ],
  "ordem_inicial": [
   "capítulo_ii_1",
   "capítulo_iv_4",
   "capítulo_v_5",
-  "capítulo_iii_3",
-  "capítulo_iv_a_2"
+  "capítulo_iii_3"
  ],
  "obrigacoes": [
   {
@@ -991,7 +908,7 @@
    "id": "0b3bd6ad5b32c8bd",
    "titulo": "O valor correspondente ao faturamento dos meses que faltam para o prazo regular de…",
    "titulo_origem": "regra",
-   "titulo_completo": "O valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+   "titulo_completo": "O valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
    "sujeito_implicito": true,
    "titulo_curto": "Calcular faturamento migração antecipada",
    "evite": null,
@@ -1002,7 +919,7 @@
    "unidade": "u0029",
    "principal": "u0027",
    "detalhe": true,
-   "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+   "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
    "situacao": "depois",
    "marco": {
     "tipo": "adequacao",
@@ -1078,286 +995,6 @@
     "trecho": "deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica"
    },
    "dispositivo": "Art. 142, inciso IV, alínea b",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "d0344387a3350022",
-   "titulo": "A comunicação prevista neste artigo deve ser realizada de forma permanente na página…",
-   "titulo_origem": "regra",
-   "titulo_completo": "A comunicação prevista neste artigo deve ser realizada de forma permanente na página da CCEE na internet e, de forma adicional, nas redes sociais e demais canais de relacionamento, inclusive por meio de vídeos e outras formas de divulgação de caráter educativo",
-   "sujeito_implicito": true,
-   "titulo_curto": "Divulgar plano comunicação contínua",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 159-B. A CCEE deve elaborar e executar, de forma contínua e atualizada, plano de comunicação para conscientização dos consumidores quanto à opção de migração e o funcionamento do Ambiente de Contratação Livre - ACL, contendo, no mínimo:",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0044",
-   "principal": "u0044",
-   "detalhe": false,
-   "trecho": "§ 1º A comunicação prevista neste artigo deve ser realizada de forma permanente na página da CCEE na internet e, de forma adicional, nas redes sociais e demais canais de relacionamento, inclusive por meio de vídeos e outras formas de divulgação de caráter educativo.",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "adequacao",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 16, II, a",
-    "trecho": "a) art. 2º, na parte que inclui o art. 159-B e o inciso II no caput do art. 166 da Resolução Normativa nº 1.000, de 7 de dezembro de 2021;",
-    "nota": "Até a adequação, valem as regras anteriores",
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Adequação até 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 9º, XIII",
-    "grupo": "I",
-    "justificativa": "A obrigação exige comunicação permanente na página da CCEE e em redes e canais de relacionamento para divulgação e educação, o que constitui canais e estrutura que possibilitem acesso dos consumidores; o dispositivo pune quem deixa de disponibilizar estrutura de atendimento adequada que permita fácil acesso ao agente setorial.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "I"
-    ],
-    "teto_grupo_pct": 0.125,
-    "maximo_pct": {
-     "com_teto": 0.125,
-     "sem_teto": 0.125
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.0062500000000000056,
-     "ate_tn": 0.0625
-    },
-    "maximo_reais": {
-     "com_teto": 6250000.0,
-     "sem_teto": 6250000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 312500.0000000003,
-     "ate_tn": 3125000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "indisponibilidade",
-    "protocolos"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Publicar no site",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "TI/Sistemas",
-   "area_origem": "ia",
-   "dispositivo": "Art. 159-B, § 1º",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "f0cd208483b0ece3",
-   "titulo": "Comunicar formalmente à distribuidora a sua opção, por meio dos canais de…",
-   "titulo_origem": "regra",
-   "titulo_completo": "Comunicar formalmente à distribuidora a sua opção, por meio dos canais de atendimento disponibilizados, inclusive da interface padronizada do § 1º; ou",
-   "sujeito_implicito": true,
-   "titulo_curto": "Comunicar opção à distribuidora",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 166. O consumidor potencialmente livre, que satisfaz os requisitos para aquisição de energia no ACL e deseje exercer a opção de adquirir energia elétrica com outro fornecedor para sua unidade consumidora, deve:",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0054",
-   "principal": "u0054",
-   "detalhe": false,
-   "trecho": "I - comunicar formalmente à distribuidora a sua opção, por meio dos canais de atendimento disponibilizados, inclusive da interface padronizada do § 1º; ou",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "adequacao",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 16, II, b",
-    "trecho": "b) art. 2º, na parte que inclui ou altera os arts. 142, 166, 166-A, 167, 167-A, 167-B, 167-C, 170 e o Anexo IV da Resolução Normativa nº 1.000, de 7 de dezembro de 2021; e",
-    "nota": "Até a adequação, valem as regras anteriores",
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Adequação até 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 9º, XIII",
-    "grupo": "I",
-    "justificativa": "A obrigação prevê que o consumidor deve comunicar a opção “por meio dos canais de atendimento disponibilizados”; se o agente setorial deixar de disponibilizar estrutura de atendimento que possibilite fácil acesso aos consumidores, isso caracteriza o descrito no Art. 9º, XIII.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "I"
-    ],
-    "teto_grupo_pct": 0.125,
-    "maximo_pct": {
-     "com_teto": 0.125,
-     "sem_teto": 0.125
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.0062500000000000056,
-     "ate_tn": 0.0625
-    },
-    "maximo_reais": {
-     "com_teto": 6250000.0,
-     "sem_teto": 6250000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 312500.0000000003,
-     "ate_tn": 3125000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "indisponibilidade",
-    "protocolos"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Comunicar Poder Público e terceiros",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "dispositivo": "Art. 166, inciso I",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "7df077bdc114900b",
-   "titulo": "Solicitar a habilitação por meio do sistema da CCEE para que a distribuidora seja…",
-   "titulo_origem": "regra",
-   "titulo_completo": "Solicitar a habilitação por meio do sistema da CCEE para que a distribuidora seja notificada, desde que se enquadre no procedimento de migração no modelo simplificado previsto no Submódulo 1.8 dos Procedimentos de Comercialização",
-   "sujeito_implicito": true,
-   "titulo_curto": "Celebrar contrato comercialização varejista",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 166. O consumidor potencialmente livre, que satisfaz os requisitos para aquisição de energia no ACL e deseje exercer a opção de adquirir energia elétrica com outro fornecedor para sua unidade consumidora, deve:",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0055",
-   "principal": "u0055",
-   "detalhe": false,
-   "trecho": "II - celebrar o Contrato para Comercialização Varejista (CCV) com o agente varejista, que deve solicitar a habilitação por meio do sistema da CCEE para que a distribuidora seja notificada, desde que se enquadre no procedimento de migração no modelo simplificado previsto no Submódulo 1.8 dos Procedimentos de Comercialização.",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "adequacao",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 16, II, a",
-    "trecho": "a) art. 2º, na parte que inclui o art. 159-B e o inciso II no caput do art. 166 da Resolução Normativa nº 1.000, de 7 de dezembro de 2021;",
-    "nota": "Até a adequação, valem as regras anteriores",
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Adequação até 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 11, XIX",
-    "grupo": "III",
-    "justificativa": "A obrigação exige celebrar o Contrato para Comercialização Varejista (CCV) com o agente varejista; o dispositivo Art. 11, XIX pune quem 'deixar de celebrar ... contrato ... exigido na legislação', correspondendo diretamente ao não cumprimento dessa obrigação.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "III"
-    ],
-    "teto_grupo_pct": 0.5,
-    "maximo_pct": {
-     "com_teto": 0.5,
-     "sem_teto": 0.5
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.025000000000000022,
-     "ate_tn": 0.25
-    },
-    "maximo_reais": {
-     "com_teto": 25000000.0,
-     "sem_teto": 25000000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 1250000.0000000012,
-     "ate_tn": 12500000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "indisponibilidade",
-    "protocolos",
-    "versoes"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Adequar contrato ou documento",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Jurídico",
-   "area_origem": "ia",
-   "dispositivo": "Art. 166, inciso II",
    "erro_material": null,
    "esclarecimento": null
   },
@@ -2739,7 +2376,7 @@
    "titulo_curto": null,
    "evite": null,
    "recomendacoes": [],
-   "contexto": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade. ...................",
+   "contexto": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade.",
    "tema": "capítulo_ii_1",
    "motivo_tema": "Capítulo da norma",
    "unidade": "u0129",
@@ -2794,482 +2431,6 @@
     "trecho": "somente será realizada pela distribuidora após notificação pela CCEE"
    },
    "dispositivo": "Art. 170, § 5º",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "f958a912777a3264",
-   "titulo": "O agente de comercialização e o agente de distribuição são pessoas jurídicas distintas",
-   "titulo_origem": "regra",
-   "titulo_completo": "O agente de comercialização e o agente de distribuição são pessoas jurídicas distintas",
-   "sujeito_implicito": true,
-   "titulo_curto": "Informar distinção entre empresas",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 9º-A. O agente comercializador pertencente ao mesmo grupo econômico de agente de distribuição, no caso de compartilhamento de marca ou logotipo, deverá veicular de forma visível e clara avisos factuais padronizados em toda a comunicação institucional, inclusive faturas, sites e mídias, explici",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0201",
-   "principal": "u0201",
-   "detalhe": false,
-   "trecho": "I - o agente de comercialização e o agente de distribuição são pessoas jurídicas distintas;",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "vigencia",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 18, I, a",
-    "trecho": "a) art. 5º, na parte que inclui o art. 9º-A na Resolução Normativa nº 1.011, de 29 de março de 2022;",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Vigência a partir de 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 9º, III",
-    "grupo": "I",
-    "justificativa": "A obrigação exige veicular avisos padronizados e explícitos em toda a comunicação institucional, informando que os agentes são pessoas jurídicas distintas; a infração descreve exatamente a conduta de \"deixar de prestar informações aos consumidores ... conforme determinado nas disposições legais\", o que corresponde ao não veiculação desses avisos.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "I"
-    ],
-    "teto_grupo_pct": 0.125,
-    "maximo_pct": {
-     "com_teto": 0.125,
-     "sem_teto": 0.125
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.0062500000000000056,
-     "ate_tn": 0.0625
-    },
-    "maximo_reais": {
-     "com_teto": 6250000.0,
-     "sem_teto": 6250000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 312500.0000000003,
-     "ate_tn": 3125000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "protocolos"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "sem_tipo",
-     "por": "detalhe do dispositivo-pai (sem sinal próprio)",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Comunicação/Atendimento",
-   "area_origem": "ia",
-   "area_ia": {
-    "rotulo": "área sugerida (IA)",
-    "trecho": "o agente de comercialização e o agente de distribuição são pessoas jurídicas distintas"
-   },
-   "dispositivo": "Art. 9º-A, inciso I",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "f4d8768ac72bd7d3",
-   "titulo": "Os preços praticados pelo agente de comercialização não são tarifas reguladas pela ANEEL",
-   "titulo_origem": "regra",
-   "titulo_completo": "Os preços praticados pelo agente de comercialização não são tarifas reguladas pela ANEEL",
-   "sujeito_implicito": true,
-   "titulo_curto": "Preços não são tarifas reguladas",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 9º-A. O agente comercializador pertencente ao mesmo grupo econômico de agente de distribuição, no caso de compartilhamento de marca ou logotipo, deverá veicular de forma visível e clara avisos factuais padronizados em toda a comunicação institucional, inclusive faturas, sites e mídias, explici",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0202",
-   "principal": "u0202",
-   "detalhe": false,
-   "trecho": "II - os preços praticados pelo agente de comercialização não são tarifas reguladas pela ANEEL;",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "vigencia",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 18, I, a",
-    "trecho": "a) art. 5º, na parte que inclui o art. 9º-A na Resolução Normativa nº 1.011, de 29 de março de 2022;",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Vigência a partir de 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 11, XIV",
-    "grupo": "III",
-    "justificativa": "A obrigação (Art. 9º‑A) impõe, por ato normativo da ANEEL, a veiculação de avisos padronizados nas comunicações institucionais; o não cumprimento dessa exigência é, em essência, deixar de cumprir disposição de resolução da ANEEL. Portanto, a omissão em veicular o aviso requerido enquadra‑se em “deixar de cumprir ao disposto em resoluções da ANEEL”.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "III"
-    ],
-    "teto_grupo_pct": 0.5,
-    "maximo_pct": {
-     "com_teto": 0.5,
-     "sem_teto": 0.5
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.025000000000000022,
-     "ate_tn": 0.25
-    },
-    "maximo_reais": {
-     "com_teto": 25000000.0,
-     "sem_teto": 25000000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 1250000.0000000012,
-     "ate_tn": 12500000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "protocolos",
-    "aneel"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "sem_tipo",
-     "por": "detalhe do dispositivo-pai (sem sinal próprio)",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Comunicação/Atendimento",
-   "area_origem": "ia",
-   "area_ia": {
-    "rotulo": "área sugerida (IA)",
-    "trecho": "os preços praticados pelo agente de comercialização não são tarifas reguladas pela ANEEL;"
-   },
-   "dispositivo": "Art. 9º-A, inciso II",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "dff8615bdeeaf106",
-   "titulo": "O consumidor não é obrigado a comprar energia do agente de comercialização…",
-   "titulo_origem": "regra",
-   "titulo_completo": "O consumidor não é obrigado a comprar energia do agente de comercialização pertencente ao mesmo grupo econômico do agente de distribuição para continuar recebendo os mesmos serviços de rede do agente de distribuição; e",
-   "sujeito_implicito": true,
-   "titulo_curto": "Consumidor não obrigado a comprar",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 9º-A. O agente comercializador pertencente ao mesmo grupo econômico de agente de distribuição, no caso de compartilhamento de marca ou logotipo, deverá veicular de forma visível e clara avisos factuais padronizados em toda a comunicação institucional, inclusive faturas, sites e mídias, explici",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0203",
-   "principal": "u0203",
-   "detalhe": false,
-   "trecho": "III - o consumidor não é obrigado a comprar energia do agente de comercialização pertencente ao mesmo grupo econômico do agente de distribuição para continuar recebendo os mesmos serviços de rede do agente de distribuição; e",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "vigencia",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 18, I, a",
-    "trecho": "a) art. 5º, na parte que inclui o art. 9º-A na Resolução Normativa nº 1.011, de 29 de março de 2022;",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Vigência a partir de 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 9º, III",
-    "grupo": "I",
-    "justificativa": "A obrigação exige veicular avisos factuais padronizados e explícitos aos consumidores em toda a comunicação institucional, declarando que o consumidor não é obrigado a adquirir energia do comercializador do mesmo grupo; assim, a não veiculação desses avisos configura deixar de prestar informações aos consumidores conforme determinado nas disposições legais. O dispositivo da infração prevê exatamen",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "I"
-    ],
-    "teto_grupo_pct": 0.125,
-    "maximo_pct": {
-     "com_teto": 0.125,
-     "sem_teto": 0.125
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.0062500000000000056,
-     "ate_tn": 0.0625
-    },
-    "maximo_reais": {
-     "com_teto": 6250000.0,
-     "sem_teto": 6250000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 312500.0000000003,
-     "ate_tn": 3125000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "protocolos"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "sem_tipo",
-     "por": "detalhe do dispositivo-pai (sem sinal próprio)",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Comunicação/Atendimento",
-   "area_origem": "ia",
-   "area_ia": {
-    "rotulo": "área sugerida (IA)",
-    "trecho": "o consumidor não é obrigado a comprar energia"
-   },
-   "dispositivo": "Art. 9º-A, inciso III",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "17328d915cd7dc29",
-   "titulo": "O consumidor é livre para escolher e contratar qualquer outro agente de…",
-   "titulo_origem": "regra",
-   "titulo_completo": "O consumidor é livre para escolher e contratar qualquer outro agente de comercialização concorrente no mercado",
-   "sujeito_implicito": true,
-   "titulo_curto": "Consumidor livre para escolher",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 9º-A. O agente comercializador pertencente ao mesmo grupo econômico de agente de distribuição, no caso de compartilhamento de marca ou logotipo, deverá veicular de forma visível e clara avisos factuais padronizados em toda a comunicação institucional, inclusive faturas, sites e mídias, explici",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0204",
-   "principal": "u0204",
-   "detalhe": false,
-   "trecho": "IV - o consumidor é livre para escolher e contratar qualquer outro agente de comercialização concorrente no mercado.",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "vigencia",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 18, I, a",
-    "trecho": "a) art. 5º, na parte que inclui o art. 9º-A na Resolução Normativa nº 1.011, de 29 de março de 2022;",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Vigência a partir de 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 9º, III",
-    "grupo": "I",
-    "justificativa": "A obrigação exige veicular, de forma visível e clara, avisos padronizados em toda a comunicação institucional (faturas, sites e mídias) informando que o consumidor é livre para escolher outro agente; deixar de exibir esses avisos configura deixar de prestar informações aos consumidores, conforme o dispositivo.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "I"
-    ],
-    "teto_grupo_pct": 0.125,
-    "maximo_pct": {
-     "com_teto": 0.125,
-     "sem_teto": 0.125
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.0062500000000000056,
-     "ate_tn": 0.0625
-    },
-    "maximo_reais": {
-     "com_teto": 6250000.0,
-     "sem_teto": 6250000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 312500.0000000003,
-     "ate_tn": 3125000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "protocolos",
-    "terceiros"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "sem_tipo",
-     "por": "detalhe do dispositivo-pai (sem sinal próprio)",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Comunicação/Atendimento",
-   "area_origem": "ia",
-   "area_ia": {
-    "rotulo": "área sugerida (IA)",
-    "trecho": "o consumidor é livre para escolher e contratar qualquer outro agente de comercialização"
-   },
-   "dispositivo": "Art. 9º-A, inciso IV",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "58ea67abc3ec2971",
-   "titulo": "Indicar o segmento de atuação que deve ser indicado pela inclusão visível do termo…",
-   "titulo_origem": "regra",
-   "titulo_completo": "Indicar o segmento de atuação que deve ser indicado pela inclusão visível do termo relativo à atividade de comercialização",
-   "sujeito_implicito": true,
-   "titulo_curto": "Indicar atividade na marca reproduzida",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 9º-A. O agente comercializador pertencente ao mesmo grupo econômico de agente de distribuição, no caso de compartilhamento de marca ou logotipo, deverá veicular de forma visível e clara avisos factuais padronizados em toda a comunicação institucional, inclusive faturas, sites e mídias, explici",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0205",
-   "principal": "u0205",
-   "detalhe": false,
-   "trecho": "§ 1º No caso de reprodução ou imitação da marca ou logotipo do agente de distribuição, no todo ou em parte, o agente de comercialização de que trata o caput deverá indicar o segmento de atuação que deve ser indicado pela inclusão visível do termo relativo à atividade de comercialização.",
-   "situacao": "depois",
-   "marco": {
-    "tipo": "vigencia",
-    "data": "2027-05-03",
-    "dispositivo": "Art. 18, I, a",
-    "trecho": "a) art. 5º, na parte que inclui o art. 9º-A na Resolução Normativa nº 1.011, de 29 de março de 2022;",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": "2027-05-03",
-    "texto": "Vigência a partir de 03/05/2027",
-    "dias": 167,
-    "provisorio": true,
-    "condicional": false,
-    "base": "2026-11-04"
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 9º, XVI",
-    "grupo": "I",
-    "justificativa": "A obrigação impõe forma obrigatória de uso da marca/logotipo (incluir visivelmente o termo que identifique a atividade de comercialização) quando houver reprodução ou imitação. O Art. 9º, XVI sanciona o uso de logomarca fora do que determina a legislação (\"deixar de utilizar a logomarca ... de acordo com a legislação\"), aplicando‑se por analogia ao descumprimento da forma exigida.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "I"
-    ],
-    "teto_grupo_pct": 0.125,
-    "maximo_pct": {
-     "com_teto": 0.125,
-     "sem_teto": 0.125
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.0062500000000000056,
-     "ate_tn": 0.0625
-    },
-    "maximo_reais": {
-     "com_teto": 6250000.0,
-     "sem_teto": 6250000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 312500.0000000003,
-     "ate_tn": 3125000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Estabelecer critérios, regras ou responsáveis",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "dispositivo": "Art. 9º-A, § 1º",
    "erro_material": null,
    "esclarecimento": null
   },
@@ -3690,7 +2851,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -3796,7 +2957,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -3888,7 +3049,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -3956,7 +3117,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4024,7 +3185,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4116,7 +3277,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4196,7 +3357,7 @@
    "id": "6a16e3400ab43199",
    "titulo": "Observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de…",
    "titulo_origem": "regra",
-   "titulo_completo": "Observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização. .........................................................................\"(NR)",
+   "titulo_completo": "Observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização.",
    "sujeito_implicito": false,
    "titulo_curto": "Cumprir prazos previstos no procedimento",
    "evite": {
@@ -4215,13 +3376,13 @@
    "unidade": "u0018",
    "principal": "u0018",
    "detalhe": false,
-   "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização. .........................................................................\"(NR)",
+   "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização.",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4319,7 +3480,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4416,7 +3577,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4527,7 +3688,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4623,7 +3784,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4700,198 +3861,6 @@
    "esclarecimento": null
   },
   {
-   "id": "1cc27f2c34dd3d5f",
-   "titulo": "Retornar ao faturamento com aplicação de tarifa do grupo A e contratação de demanda; e",
-   "titulo_origem": "regra",
-   "titulo_completo": "Retornar ao faturamento com aplicação de tarifa do grupo A e contratação de demanda; e",
-   "sujeito_implicito": true,
-   "titulo_curto": "Retornar faturamento para grupo A",
-   "evite": {
-    "acao": "Não formalizar migração sem retornar ao faturamento com tarifa do grupo A e contratar demanda",
-    "trecho_citado": "retornar ao faturamento com aplicação de tarifa do grupo A"
-   },
-   "recomendacoes": [
-    {
-     "acao": "Altere cadastro e emita fatura-teste com aplicação de tarifa do grupo A e registre contratação de demanda no contrato antes da migração.",
-     "trecho_citado": "retornar ao faturamento com aplicação de tarifa do grupo A"
-    }
-   ],
-   "contexto": "",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0049",
-   "principal": "u0049",
-   "detalhe": false,
-   "trecho": "I - com opção de faturamento pelo grupo B, que previamente à formalização da opção de migração para o ACL deve retornar ao faturamento com aplicação de tarifa do grupo A e contratação de demanda; e",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação)",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 10, XVIII",
-    "grupo": "II",
-    "justificativa": "A obrigação exige retornar o faturamento aplicando tarifa do grupo A e contratação de demanda antes da migração ao ACL, ou seja, trata diretamente da forma de faturamento a ser aplicada; a infração descreve a conduta de 'realizar leitura ou faturamento em desacordo com a legislação', aplicável a esse descumprimento.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "II"
-    ],
-    "teto_grupo_pct": 0.25,
-    "maximo_pct": {
-     "com_teto": 0.25,
-     "sem_teto": 0.25
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.012500000000000011,
-     "ate_tn": 0.125
-    },
-    "maximo_reais": {
-     "com_teto": 12500000.0,
-     "sem_teto": 12500000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 625000.0000000006,
-     "ate_tn": 6250000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "terceiros"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Estabelecer critérios, regras ou responsáveis",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "dispositivo": "Art. 160, § 4º, inciso I",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "8174eb909c2b034a",
-   "titulo": "Alterar para o subgrupo AS.\"",
-   "titulo_origem": "regra",
-   "titulo_completo": "Alterar para o subgrupo AS.\"",
-   "sujeito_implicito": true,
-   "titulo_curto": "Alterar para subgrupo AS",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0050",
-   "principal": "u0050",
-   "detalhe": false,
-   "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\" .........................................................................",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação)",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 10, XVII",
-    "grupo": "II",
-    "justificativa": "A obrigação determina que a unidade consumidora do grupo B seja previamente alterada para o subgrupo AS antes de formalizar a migração ao ACL; não efetuar essa alteração corresponde a classificar a unidade consumidora em desacordo com a legislação, conforme descrito no dispositivo.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "II"
-    ],
-    "teto_grupo_pct": 0.25,
-    "maximo_pct": {
-     "com_teto": 0.25,
-     "sem_teto": 0.25
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.012500000000000011,
-     "ate_tn": 0.125
-    },
-    "maximo_reais": {
-     "com_teto": 12500000.0,
-     "sem_teto": 12500000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 625000.0000000006,
-     "ate_tn": 6250000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "indisponibilidade"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Estabelecer critérios, regras ou responsáveis",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "dispositivo": "Art. 160, § 4º, inciso II",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
    "id": "6ac8b71ebc7d780e",
    "titulo": "O montante de energia elétrica contratado por meio do CCER para consumidor…",
    "titulo_origem": "regra",
@@ -4912,7 +3881,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4988,102 +3957,6 @@
    "esclarecimento": null
   },
   {
-   "id": "256d3b52eb869bf7",
-   "titulo": "A distribuidora, em substituição à suspensão do fornecimento, fica autorizada a…",
-   "titulo_origem": "regra",
-   "titulo_completo": "A distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas",
-   "sujeito_implicito": true,
-   "titulo_curto": "Faturamento para ressarcimento financeiro",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "\"Art. 168. Caso o consumidor esteja descontratado no ACR e no ACL, por motivo atribuível ao consumidor e/ou ao agente varejista, ou nos casos de atraso tratados no art. 167-B, devem ser observadas as seguintes disposições:",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0120",
-   "principal": "u0120",
-   "detalhe": false,
-   "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas; .........................................................................",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação)",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 10, XVIII",
-    "grupo": "II",
-    "justificativa": "A obrigação autoriza a distribuidora a ‘efetuar o faturamento e a cobrança mensal ... para ressarcimento das repercussões financeiras incorridas’; se esse faturamento for realizado em desacordo com as regras legais (modo, cálculo ou periodicidade), enquadra‑se em ‘realizar leitura ou faturamento em desacordo com a legislação’.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "II"
-    ],
-    "teto_grupo_pct": 0.25,
-    "maximo_pct": {
-     "com_teto": 0.25,
-     "sem_teto": 0.25
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.012500000000000011,
-     "ate_tn": 0.125
-    },
-    "maximo_reais": {
-     "com_teto": 12500000.0,
-     "sem_teto": 12500000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 625000.0000000006,
-     "ate_tn": 6250000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [
-    "terceiros"
-   ],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "sem_tipo",
-     "por": "detalhe do dispositivo-pai (sem sinal próprio)",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Comunicação/Atendimento",
-   "area_origem": "ia",
-   "area_ia": {
-    "rotulo": "área sugerida (IA)",
-    "trecho": "fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica"
-   },
-   "dispositivo": "Art. 168, inciso I",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
    "id": "feb344531c216efe",
    "titulo": "O pagamento do valor do inciso II é devido enquanto presentes as condições de…",
    "titulo_origem": "regra",
@@ -5098,13 +3971,13 @@
    "unidade": "u0121",
    "principal": "u0121",
    "detalhe": false,
-   "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI; .........................................................................",
+   "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI;",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5200,7 +4073,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5267,7 +4140,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5363,7 +4236,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
     "candidatos": null
    },
@@ -5462,7 +4335,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
     "candidatos": null
    },
@@ -5556,7 +4429,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
     "candidatos": null
    },
@@ -5630,96 +4503,6 @@
    "esclarecimento": null
   },
   {
-   "id": "92f995ec346e17a6",
-   "titulo": "O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser…",
-   "titulo_origem": "regra",
-   "titulo_completo": "O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser feito com isonomia da distribuidora para todos os comercializadores e do comercializador para todas as distribuidoras.\"",
-   "sujeito_implicito": true,
-   "titulo_curto": "Oferta opcional com isonomia",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0158",
-   "principal": "u0158",
-   "detalhe": false,
-   "trecho": "§ 6º O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser feito com isonomia da distribuidora para todos os comercializadores e do comercializador para todas as distribuidoras.\"",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação) · artigo inferido pela posição; a confirmar",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 11, XVIII",
-    "grupo": "III",
-    "justificativa": "A obrigação exige isonomia no oferecimento entre distribuidoras e comercializadoras, o que veda tratamento preferencial; o dispositivo pune a implementação de atos ou negócios jurídicos que não observem os critérios legais entre concessionárias/permissionárias/ autorizadas e suas partes relacionadas, compatível com conduta de favorecer determinados agentes em detrimento da isonomia.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "III"
-    ],
-    "teto_grupo_pct": 0.5,
-    "maximo_pct": {
-     "com_teto": 0.5,
-     "sem_teto": 0.5
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.025000000000000022,
-     "ate_tn": 0.25
-    },
-    "maximo_reais": {
-     "com_teto": 25000000.0,
-     "sem_teto": 25000000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 1250000.0000000012,
-     "ate_tn": 12500000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Estabelecer critérios, regras ou responsáveis",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "dispositivo": "§ 6º",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
    "id": "b485e47182de1500",
    "titulo": "Continuar a cobrança disposta no caput na fatura que emitir para o consumidor.\"",
    "titulo_origem": "regra",
@@ -5740,7 +4523,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5830,7 +4613,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5900,195 +4683,6 @@
    "esclarecimento": null
   },
   {
-   "id": "d82397fc3b81b89e",
-   "titulo": "A atividade de arrecadação de fatura de comercializador de energia na fatura de…",
-   "titulo_origem": "regra",
-   "titulo_completo": "A atividade de arrecadação de fatura de comercializador de energia na fatura de consumidor livre ou especial, caso seja oferecida, deve ser realizada para todos os comercializadores.\"",
-   "sujeito_implicito": true,
-   "titulo_curto": "Arrecadação na fatura sem cobrança",
-   "evite": null,
-   "recomendacoes": [
-    {
-     "acao": "Aceitar arrecadação de todos os comercializadores homologados e incluir seus valores na fatura da distribuidora sem cobrança adicional.",
-     "trecho_citado": "deve ser realizada para todos os comercializadores"
-    }
-   ],
-   "contexto": "",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0174",
-   "principal": "u0174",
-   "detalhe": false,
-   "trecho": "§ 9º A atividade de arrecadação de fatura de comercializador de energia na fatura de consumidor livre ou especial, caso seja oferecida, não pode ser cobrada e deve ser realizada para todos os comercializadores.\"",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação)",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 12, XIV",
-    "grupo": "IV",
-    "justificativa": "O dispositivo do §9º afirma que a atividade de arrecadação “não pode ser cobrada”, o que se enquadra diretamente em Art. 12, XIV que tipifica “cobrar dos consumidores ou usuários serviços não previstos na legislação ou valores diversos dos estabelecidos”.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "IV"
-    ],
-    "teto_grupo_pct": 1.0,
-    "maximo_pct": {
-     "com_teto": 1.0,
-     "sem_teto": 1.0
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.050000000000000044,
-     "ate_tn": 0.5
-    },
-    "maximo_reais": {
-     "com_teto": 50000000.0,
-     "sem_teto": 50000000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 2500000.0000000023,
-     "ate_tn": 25000000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Estabelecer critérios, regras ou responsáveis",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "dispositivo": "Art. 629, § 9º",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "efb86cc4a7e1b3ee",
-   "titulo": "No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou…",
-   "titulo_origem": "regra",
-   "titulo_completo": "No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou minigeração distribuída devem ser observadas as seguintes disposições",
-   "sujeito_implicito": true,
-   "titulo_curto": "Migração ao mercado livre",
-   "evite": null,
-   "recomendacoes": [],
-   "contexto": "",
-   "tema": "capítulo_ii_1",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0182",
-   "principal": "u0182",
-   "detalhe": false,
-   "trecho": "\"Art. 655-Y. No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou minigeração distribuída devem ser observadas as seguintes disposições:",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação)",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 11, XIX",
-    "grupo": "III",
-    "justificativa": "A obrigação (Art. 655‑Y) impõe observar disposições para a migração ao ACL, procedimento que normalmente envolve contratos de conexão/uso/compra e venda; o dispositivo Art. 11, XIX pune quem deixar de celebrar ou celebrar contrato em desacordo com disposições legais ou regulamentares.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "III"
-    ],
-    "teto_grupo_pct": 0.5,
-    "maximo_pct": {
-     "com_teto": 0.5,
-     "sem_teto": 0.5
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.025000000000000022,
-     "ate_tn": 0.25
-    },
-    "maximo_reais": {
-     "com_teto": 25000000.0,
-     "sem_teto": 25000000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 1250000.0000000012,
-     "ate_tn": 12500000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "sem_tipo",
-     "por": "sem sinal suficiente",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "area_ia": {
-    "rotulo": "área sugerida (IA)",
-    "trecho": "No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou minigeração distribuída"
-   },
-   "dispositivo": "Art. 655-Y",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
    "id": "60efb422a7e8e6be",
    "titulo": "Entregar ao interessado os aditivos contratuais e demais documentos que devem ser…",
    "titulo_origem": "regra",
@@ -6109,7 +4703,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (655-Y); a confirmar",
     "candidatos": null
    },
@@ -6201,7 +4795,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (655-Y); a confirmar",
     "candidatos": null
    },
@@ -6291,7 +4885,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6367,214 +4961,10 @@
    "esclarecimento": null
   },
   {
-   "id": "5601d7cf3867bf32",
-   "titulo": "As controvérsias decorrentes da comercialização varejista devem ser inicialmente…",
-   "titulo_origem": "regra",
-   "titulo_completo": "As controvérsias decorrentes da comercialização varejista devem ser inicialmente submetidas ao representante da comercialização varejista",
-   "sujeito_implicito": true,
-   "titulo_curto": "Encaminhar disputas ao representante",
-   "evite": {
-    "acao": "Remeter controvérsias diretamente a outras instâncias sem submetê-las primeiro ao representante.",
-    "trecho_citado": "submetidas ao representante da comercialização varejista"
-   },
-   "recomendacoes": [
-    {
-     "acao": "Submeta a controvérsia inicialmente ao representante da comercialização varejista por petição escrita, anexando documentos comprobatórios e prova de consumo.",
-     "trecho_citado": "inicialmente submetidas ao representante da comercialização varejista"
-    }
-   ],
-   "contexto": "",
-   "tema": "capítulo_iv_a_2",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0210",
-   "principal": "u0210",
-   "detalhe": false,
-   "trecho": "Art. 21-A. As controvérsias decorrentes da comercialização varejista deverão ser inicialmente submetidas ao representante da comercialização varejista.",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação)",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 11, XI",
-    "grupo": "III",
-    "justificativa": "A obrigação exige que as controvérsias de comercialização varejista sejam inicialmente submetidas ao representante da comercialização varejista. O Art. 11, XI caracteriza como infração o deixar de cumprir a Convenção, as Regras ou os Procedimentos de Comercialização (incluindo a Convenção Arbitral), que é onde estaria prevista essa obrigação processual.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "III"
-    ],
-    "teto_grupo_pct": 0.5,
-    "maximo_pct": {
-     "com_teto": 0.5,
-     "sem_teto": 0.5
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.025000000000000022,
-     "ate_tn": 0.25
-    },
-    "maximo_reais": {
-     "com_teto": 25000000.0,
-     "sem_teto": 25000000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 1250000.0000000012,
-     "ate_tn": 12500000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: sem tipo próprio; IA: Estabelecer critérios, regras ou responsáveis",
-     "regra_id": null
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Regulatório",
-   "area_origem": "ia",
-   "dispositivo": "Art. 21-A",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
-   "id": "48facbbb1cb1cce4",
-   "titulo": "A resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis e indicar…",
-   "titulo_origem": "regra",
-   "titulo_completo": "A resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis e indicar os fundamentos da decisão adotada",
-   "sujeito_implicito": true,
-   "titulo_curto": "Responder reclamações em 5 dias",
-   "evite": {
-    "acao": "Responder reclamações sem indicar os fundamentos da decisão adotada.",
-    "trecho_citado": "indicar os fundamentos da decisão adotada"
-   },
-   "recomendacoes": [
-    {
-     "acao": "Responder ao consumidor por escrito em até 5 dias úteis, informando a decisão e seus fundamentos legais e técnicos.",
-     "trecho_citado": "indicar os fundamentos da decisão adotada"
-    },
-    {
-     "acao": "Incluir na resposta referência a documentos, medições e cálculos que suportem os fundamentos da decisão adotada.",
-     "trecho_citado": "indicar os fundamentos da decisão adotada"
-    }
-   ],
-   "contexto": "Art. 21-B. O representante da comercialização varejista deve disponibilizar aos consumidores por ele representados:",
-   "tema": "capítulo_iv_a_2",
-   "motivo_tema": "Capítulo da norma",
-   "unidade": "u0219",
-   "principal": "u0219",
-   "detalhe": false,
-   "trecho": "§ 1º A resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis e indicar os fundamentos da decisão adotada.",
-   "situacao": "sem_prazo",
-   "marco": {
-    "tipo": "em_vigor",
-    "data": "2026-11-04",
-    "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
-    "nota": null,
-    "candidatos": null
-   },
-   "prazo": {
-    "data": null,
-    "texto": "Em vigor desde 04/11/2026 (sem período de adequação)",
-    "dias": null,
-    "provisorio": false,
-    "condicional": false,
-    "base": null
-   },
-   "calculo": "verificar",
-   "posicao_fila": null,
-   "enquadramento": [],
-   "ia": {
-    "dispositivo": "Art. 9º, XVII",
-    "grupo": "I",
-    "justificativa": "A obrigação determina que \"a resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis e indicar os fundamentos da decisão adotada\"; o dispositivo Art. 9º, XVII pune quem \"deixar de atender às disposições legais, regulamentares ou contratuais relativas ao tratamento das reclamações dos consumidores\", o que abrange não responder no prazo ou sem a devida fundamentação.",
-    "duvida": null
-   },
-   "grupo": null,
-   "faixa_preliminar": {
-    "grupos": [
-     "I"
-    ],
-    "teto_grupo_pct": 0.125,
-    "maximo_pct": {
-     "com_teto": 0.125,
-     "sem_teto": 0.125
-    },
-    "teto_legal_pct": 3.0,
-    "teto_legal_lei_pct": 3.0,
-    "teto_legal_subestimado": true,
-    "com_atenuante_pct": {
-     "espontanea": 0.0062500000000000056,
-     "ate_tn": 0.0625
-    },
-    "maximo_reais": {
-     "com_teto": 6250000.0,
-     "sem_teto": 6250000.0
-    },
-    "com_atenuante_reais": {
-     "espontanea": 312500.0000000003,
-     "ate_tn": 3125000.0
-    }
-   },
-   "faixa": null,
-   "premissas": [],
-   "motivo_sem_calculo": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludente": null,
-   "analise": {
-    "tipo": {
-     "id": null,
-     "nome": null,
-     "situacao": "a_revisar",
-     "por": "regra: Responder em prazo a solicitação; IA: sem resposta válida",
-     "regra_id": "responder_prazo_solicitacao"
-    },
-    "dependencias_no_texto": []
-   },
-   "area": "Comunicação/Atendimento",
-   "area_origem": "ia",
-   "area_ia": {
-    "rotulo": "área sugerida (IA)",
-    "trecho": "A resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis"
-   },
-   "dispositivo": "Art. 21-B, § 1º",
-   "erro_material": null,
-   "esclarecimento": null
-  },
-  {
    "id": "728895c11bbe26d8",
    "titulo": "Enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF,…",
    "titulo_origem": "regra",
-   "titulo_completo": "Enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores. .........................................................................\" (NR)",
+   "titulo_completo": "Enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores.",
    "sujeito_implicito": false,
    "titulo_curto": "Comunicar composição societária trimestralmente",
    "evite": {
@@ -6588,13 +4978,13 @@
    "unidade": "u0258",
    "principal": "u0258",
    "detalhe": false,
-   "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores. .........................................................................\" (NR)",
+   "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores.",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6699,7 +5089,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6789,7 +5179,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6886,7 +5276,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6981,7 +5371,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7073,7 +5463,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7174,7 +5564,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7264,7 +5654,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7366,7 +5756,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7468,7 +5858,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7570,7 +5960,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7660,7 +6050,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7750,7 +6140,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7829,7 +6219,7 @@
    "id": "805bfd4d9ab593d1",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0035",
    "trecho": "I - informação ao consumidor, aos demais usuários e ao público em geral sobre o funcionamento do Ambiente de Contratação Livre - ACL;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7839,7 +6229,7 @@
    "id": "30595aee96a8224c",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0036",
    "trecho": "II - divulgação dos direitos e deveres do consumidor e demais usuários no ACL;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7849,7 +6239,7 @@
    "id": "a026338968e83004",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0037",
    "trecho": "III - explicação detalhada sobre a não aplicação dos benefícios tarifários do ACR após a migração para o ACL, observado o art. 175-A;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7859,7 +6249,7 @@
    "id": "ae7d91a9f2bb0ff7",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0038",
    "trecho": "IV - cartilha digital sobre o processo de migração ao ACL;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7869,7 +6259,7 @@
    "id": "31632d9105a6feb5",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0039",
    "trecho": "V - esclarecimento sobre dúvidas frequentes no ACL;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7879,7 +6269,7 @@
    "id": "ec75017cea3abc85",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0040",
    "trecho": "VI - divulgação da relação dos agentes de comercialização autorizados, contemplando, no mínimo:",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7889,17 +6279,27 @@
    "id": "f442d359511eed91",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0043",
    "trecho": "VII - outras informações por determinação da ANEEL.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 159-B, inciso VII"
   },
   {
+   "id": "d0344387a3350022",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "A CCEE (herdado)",
+   "unidade": "u0044",
+   "trecho": "§ 1º A comunicação prevista neste artigo deve ser realizada de forma permanente na página da CCEE na internet e, de forma adicional, nas redes sociais e demais canais de relacionamento, inclusive por meio de vídeos e outras formas de divulgação de caráter educativo.",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 159-B, § 1º"
+  },
+  {
    "id": "42c2669452884e04",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0045",
    "trecho": "§ 2º A CCEE deve disponibilizar canal para o esclarecimento de dúvidas sobre o processo de migração.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7909,17 +6309,57 @@
    "id": "d5ee785f1ed65f1f",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A CCEE",
+   "sujeito": "A CCEE (herdado)",
    "unidade": "u0046",
    "trecho": "§ 3º A CCEE deverá realizar pesquisas de opinião frequentes a respeito da separação dos segmentos de distribuição e comercialização e outras que julgar pertinentes.\"",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 159-B, § 3º"
   },
   {
+   "id": "1cc27f2c34dd3d5f",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "unidade consumidora (do dispositivo pai) (herdado)",
+   "unidade": "u0049",
+   "trecho": "I - com opção de faturamento pelo grupo B, que previamente à formalização da opção de migração para o ACL deve retornar ao faturamento com aplicação de tarifa do grupo A e contratação de demanda; e",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 160, § 4º, inciso I"
+  },
+  {
+   "id": "8174eb909c2b034a",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "unidade consumidora (do dispositivo pai) (herdado)",
+   "unidade": "u0050",
+   "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\"",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 160, § 4º, inciso II"
+  },
+  {
+   "id": "f0cd208483b0ece3",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O consumidor potencialmente livre, que satisfaz os requisitos (herdado)",
+   "unidade": "u0054",
+   "trecho": "I - comunicar formalmente à distribuidora a sua opção, por meio dos canais de atendimento disponibilizados, inclusive da interface padronizada do § 1º; ou",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 166, inciso I"
+  },
+  {
+   "id": "7df077bdc114900b",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O consumidor potencialmente livre, que satisfaz os requisitos (herdado)",
+   "unidade": "u0055",
+   "trecho": "II - celebrar o Contrato para Comercialização Varejista (CCV) com o agente varejista, que deve solicitar a habilitação por meio do sistema da CCEE para que a distribuidora seja notificada, desde que se enquadre no procedimento de migração no modelo simplificado previsto no Submódulo 1.8 dos Procedimentos de Comercialização.",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 166, inciso II"
+  },
+  {
    "id": "dc832b3cd43f13dd",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o consumidor potencialmente livre",
+   "sujeito": "o consumidor potencialmente livre (herdado)",
    "unidade": "u0060",
    "trecho": "I - informar a modalidade pretendida para migração, dentre as seguintes opções: regular ou antecipada;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7929,7 +6369,7 @@
    "id": "e1dee08c55cf3f27",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o consumidor potencialmente livre",
+   "sujeito": "o consumidor potencialmente livre (herdado)",
    "unidade": "u0061",
    "trecho": "II - informar o mês pretendido para migração, no caso de opção pela modalidade antecipada; e",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -7939,7 +6379,7 @@
    "id": "08ab204457b0f3cd",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o consumidor potencialmente livre",
+   "sujeito": "o consumidor potencialmente livre (herdado)",
    "unidade": "u0062",
    "trecho": "III - no caso de unidade consumidora com demanda contratada maior ou igual a 500 kW, informar à distribuidora:",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8062,6 +6502,16 @@
    "dispositivo": "Art. 167-C, § 2º, inciso II"
   },
   {
+   "id": "256d3b52eb869bf7",
+   "natureza": "faculdade",
+   "rotulo": "Faculdade (pode, não deve)",
+   "sujeito": "Caso o consumidor esteja descontratado no ACR e no ACL, por motivo atribuível ao consumidor e/ou ao agente varejista, ou nos casos de atraso tratados no art. 167-B,",
+   "unidade": "u0120",
+   "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas;",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 168, inciso I"
+  },
+  {
    "id": "d680801349c97d8f",
    "natureza": "faculdade",
    "rotulo": "Faculdade (pode, não deve)",
@@ -8077,7 +6527,7 @@
    "rotulo": "Dever de outro agente (não é da distribuidora)",
    "sujeito": "O consumidor livre ou especial",
    "unidade": "u0124",
-   "trecho": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade. .........................................................................",
+   "trecho": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 170"
   },
@@ -8142,6 +6592,38 @@
    "dispositivo": "§ 4º"
   },
   {
+   "id": "92f995ec346e17a6",
+   "natureza": "dever_condicional",
+   "rotulo": "Dever condicional: se oferecer o serviço",
+   "sujeito": "O oferecimento das opções de que trata o caput é opcional e, se realizado,",
+   "unidade": "u0158",
+   "trecho": "§ 6º O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser feito com isonomia da distribuidora para todos os comercializadores e do comercializador para todas as distribuidoras.\"",
+   "motivo": "Dever da distribuidora apenas se exercer a faculdade do caput; fora da exposição principal.",
+   "condicao": {
+    "unidade": "u0158",
+    "trecho": "§ 6º O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser feito com isonomia da distribuidora para todos os comercializadores e do comercializador para todas as distribuidoras.\"",
+    "texto": "Dever condicional: se oferecer o serviço",
+    "dispositivo": "§ 6º"
+   },
+   "dispositivo": "§ 6º"
+  },
+  {
+   "id": "d82397fc3b81b89e",
+   "natureza": "dever_condicional",
+   "rotulo": "Dever condicional: se oferecer o serviço",
+   "sujeito": "A atividade de arrecadação de fatura de comercializador de energia na fatura de consumidor livre ou especial, caso seja oferecida,",
+   "unidade": "u0174",
+   "trecho": "§ 9º A atividade de arrecadação de fatura de comercializador de energia na fatura de consumidor livre ou especial, caso seja oferecida, não pode ser cobrada e deve ser realizada para todos os comercializadores.\"",
+   "motivo": "Dever da distribuidora apenas se exercer a faculdade do caput; fora da exposição principal.",
+   "condicao": {
+    "unidade": "u0174",
+    "trecho": "§ 9º A atividade de arrecadação de fatura de comercializador de energia na fatura de consumidor livre ou especial, caso seja oferecida, não pode ser cobrada e deve ser realizada para todos os comercializadores.\"",
+    "texto": "Dever condicional: se oferecer o serviço",
+    "dispositivo": "Art. 629, § 9º"
+   },
+   "dispositivo": "Art. 629, § 9º"
+  },
+  {
    "id": "93eaa63c81af4dec",
    "natureza": "faculdade",
    "rotulo": "Faculdade (pode, não deve)",
@@ -8167,9 +6649,19 @@
    "rotulo": "Faculdade (pode, não deve)",
    "sujeito": "Os créditos de energia",
    "unidade": "u0180",
-   "trecho": "III - migração para o Ambiente de Contratação Livre - ACL. .........................................................................\" (NR)",
+   "trecho": "III - migração para o Ambiente de Contratação Livre - ACL.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 655-M, inciso III"
+  },
+  {
+   "id": "efb86cc4a7e1b3ee",
+   "natureza": "sem_dever_identificado",
+   "rotulo": "Sem dever identificado: o sujeito não é a distribuidora",
+   "sujeito": "No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou minigeração distribuída",
+   "unidade": "u0182",
+   "trecho": "\"Art. 655-Y. No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou minigeração distribuída devem ser observadas as seguintes disposições:",
+   "motivo": "sem dever identificado: cabeçalho que só introduz as disposições seguintes",
+   "dispositivo": "Art. 655-Y"
   },
   {
    "id": "f1f941ebce402ba0",
@@ -8202,6 +6694,66 @@
    "dispositivo": "inciso IV"
   },
   {
+   "id": "f958a912777a3264",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O agente comercializador pertencente ao mesmo grupo econômico (herdado)",
+   "unidade": "u0201",
+   "trecho": "I - o agente de comercialização e o agente de distribuição são pessoas jurídicas distintas;",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 9º-A, inciso I"
+  },
+  {
+   "id": "f4d8768ac72bd7d3",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O agente comercializador pertencente ao mesmo grupo econômico (herdado)",
+   "unidade": "u0202",
+   "trecho": "II - os preços praticados pelo agente de comercialização não são tarifas reguladas pela ANEEL;",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 9º-A, inciso II"
+  },
+  {
+   "id": "dff8615bdeeaf106",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O agente comercializador pertencente ao mesmo grupo econômico (herdado)",
+   "unidade": "u0203",
+   "trecho": "III - o consumidor não é obrigado a comprar energia do agente de comercialização pertencente ao mesmo grupo econômico do agente de distribuição para continuar recebendo os mesmos serviços de rede do agente de distribuição; e",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 9º-A, inciso III"
+  },
+  {
+   "id": "17328d915cd7dc29",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O agente comercializador pertencente ao mesmo grupo econômico (herdado)",
+   "unidade": "u0204",
+   "trecho": "IV - o consumidor é livre para escolher e contratar qualquer outro agente de comercialização concorrente no mercado.",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 9º-A, inciso IV"
+  },
+  {
+   "id": "58ea67abc3ec2971",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O agente comercializador pertencente ao mesmo grupo econômico (herdado)",
+   "unidade": "u0205",
+   "trecho": "§ 1º No caso de reprodução ou imitação da marca ou logotipo do agente de distribuição, no todo ou em parte, o agente de comercialização de que trata o caput deverá indicar o segmento de atuação que deve ser indicado pela inclusão visível do termo relativo à atividade de comercialização.",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 9º-A, § 1º"
+  },
+  {
+   "id": "5601d7cf3867bf32",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "As controvérsias decorrentes da comercialização varejista",
+   "unidade": "u0210",
+   "trecho": "Art. 21-A. As controvérsias decorrentes da comercialização varejista deverão ser inicialmente submetidas ao representante da comercialização varejista.",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 21-A"
+  },
+  {
    "id": "8a51782b83f7298f",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
@@ -8225,7 +6777,7 @@
    "id": "e895d084bc065404",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "O representante da comercialização varejista",
+   "sujeito": "O representante da comercialização varejista (herdado)",
    "unidade": "u0215",
    "trecho": "I - canal de atendimento eletrônico, similar aos meios por ele disponibilizados para sua contratação, para registro de solicitações, reclamações e contestações;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8235,7 +6787,7 @@
    "id": "4b92af7314587fcc",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "O representante da comercialização varejista",
+   "sujeito": "O representante da comercialização varejista (herdado)",
    "unidade": "u0216",
    "trecho": "II - número de protocolo para acompanhamento das demandas registradas;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8245,7 +6797,7 @@
    "id": "ac693f97cc212eb1",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "O representante da comercialização varejista",
+   "sujeito": "O representante da comercialização varejista (herdado)",
    "unidade": "u0217",
    "trecho": "III - ambiente eletrônico para disponibilização dos contratos, documentos e histórico das demandas dos consumidores representados;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8255,17 +6807,27 @@
    "id": "1979d50059ad5461",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "O representante da comercialização varejista",
+   "sujeito": "O representante da comercialização varejista (herdado)",
    "unidade": "u0218",
    "trecho": "IV - relação dos canais de atendimento e procedimentos para tratamento de reclamações e contestações, divulgados em seu sítio eletrônico.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 21-B, inciso IV"
   },
   {
+   "id": "48facbbb1cb1cce4",
+   "natureza": "dever_de_outro_agente",
+   "rotulo": "Dever de outro agente (não é da distribuidora)",
+   "sujeito": "O representante da comercialização varejista (herdado)",
+   "unidade": "u0219",
+   "trecho": "§ 1º A resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis e indicar os fundamentos da decisão adotada.",
+   "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
+   "dispositivo": "Art. 21-B, § 1º"
+  },
+  {
    "id": "5de918b12b411c02",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "O representante da comercialização varejista",
+   "sujeito": "O representante da comercialização varejista (herdado)",
    "unidade": "u0221",
    "trecho": "I - aderir e manter cadastro ativo na plataforma Consumidor.gov.br, observadas as regras de funcionamento da referida plataforma;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8275,7 +6837,7 @@
    "id": "dc94af98ea07b8da",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "O representante da comercialização varejista",
+   "sujeito": "O representante da comercialização varejista (herdado)",
    "unidade": "u0222",
    "trecho": "II - informar aos consumidores representados o endereço eletrônico da plataforma de que trata o inciso I e sua utilização para tratamento de reclamações não solucionadas pelo atendimento do comercializador;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8285,7 +6847,7 @@
    "id": "0394c79c3a9093ea",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "O representante da comercialização varejista",
+   "sujeito": "O representante da comercialização varejista (herdado)",
    "unidade": "u0223",
    "trecho": "III - responder às manifestações de consumidores registradas e encaminhadas por meio da plataforma de que trata o inciso I ou pela ANEEL.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8305,7 +6867,7 @@
    "id": "1d177cb6c2eebf9a",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "A parcela controversa",
+   "sujeito": "O consumidor (herdado)",
    "unidade": "u0225",
    "trecho": "§ 1º A parcela controversa não poderá constituir fundamento exclusivo para a adoção das medidas, pelo representante, decorrentes de inadimplência do consumidor, previstas contratualmente, antes da apresentação de resposta fundamentada à reclamação.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8315,7 +6877,7 @@
    "id": "99481e5c29880121",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o representante da comercialização varejista",
+   "sujeito": "O consumidor (herdado)",
    "unidade": "u0227",
    "trecho": "§ 3º Em caso de improcedência da contestação, o representante da comercialização varejista deverá apresentar fundamentação adequada e memória de cálculo, quando aplicável.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8337,7 +6899,7 @@
    "rotulo": "Faculdade (pode, não deve)",
    "sujeito": "o contrato original",
    "unidade": "u0264",
-   "trecho": "§ 1º Desde que anuído previamente pela ANEEL e não envolva compartilhamento entre distribuidora e comercializadora, inclusive outro agente que atue no varejo, o contrato original poderá ser prorrogado mediante requerimento protocolado pelas interessadas em data anterior ao término de sua vigência, no qual demonstrem inequivocamente a vantagem operacional, econômica e financeira da prorrogação para os Agentes contratantes, sendo que a ANEEL poderá condicionar a prorrogação à aceitação de novas regras acerca da matéria. .........................................................................\" (NR)",
+   "trecho": "§ 1º Desde que anuído previamente pela ANEEL e não envolva compartilhamento entre distribuidora e comercializadora, inclusive outro agente que atue no varejo, o contrato original poderá ser prorrogado mediante requerimento protocolado pelas interessadas em data anterior ao término de sua vigência, no qual demonstrem inequivocamente a vantagem operacional, econômica e financeira da prorrogação para os Agentes contratantes, sendo que a ANEEL poderá condicionar a prorrogação à aceitação de novas regras acerca da matéria.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 16, § 1º"
   },
@@ -8493,7 +7055,7 @@
    "id": "4107c8b12924fce8",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0282",
    "trecho": "a) calendário de faturamento, inclusive o da CCEE;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8503,7 +7065,7 @@
    "id": "68c515c760624240",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0283",
    "trecho": "b) compartilhamento de informações;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8513,7 +7075,7 @@
    "id": "975257cfaedef357",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0284",
    "trecho": "c) fluxo automático de informações;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8523,7 +7085,7 @@
    "id": "6cb07d6acb617de3",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0285",
    "trecho": "d) fluxo financeiro;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8533,7 +7095,7 @@
    "id": "4b74218b2cba39cf",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0286",
    "trecho": "e) cobrança de tributos e encargos;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8543,7 +7105,7 @@
    "id": "7a6647e4e7fc0e35",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0287",
    "trecho": "f) tratamento de erros de medição;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8553,7 +7115,7 @@
    "id": "1e4c7c5d5fd71322",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0288",
    "trecho": "g) tratamento de erros de faturamento e de situações especiais;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8563,7 +7125,7 @@
    "id": "74f607e2b1fc97f3",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0289",
    "trecho": "h) impactos na nota fiscal de energia elétrica eletrônica (NF3e);",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8573,7 +7135,7 @@
    "id": "1e4f3bc1367620cc",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0290",
    "trecho": "i) padronização do layout e das informações da fatura;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8583,7 +7145,7 @@
    "id": "dd61ba2a9240214a",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0291",
    "trecho": "j) inadimplência, cobrança e suspensão;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8593,7 +7155,7 @@
    "id": "8ab495f0e3685d73",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0292",
    "trecho": "k) mecanismos para solução de controvérsias entre distribuidora e comercializador;",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8603,7 +7165,7 @@
    "id": "29bfe1edbbe3b42a",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0293",
    "trecho": "l) mapeamento de riscos; e",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8613,7 +7175,7 @@
    "id": "d1a5c44006476b6a",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o Sandbox",
+   "sujeito": "o Sandbox (herdado)",
    "unidade": "u0294",
    "trecho": "m) incentivos e penalidades aplicáveis na operacionalização do faturamento.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8769,7 +7331,7 @@
    "id": "d594152d5e7d4164",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o consumidor",
+   "sujeito": "o consumidor (herdado)",
    "unidade": "u0336",
    "trecho": "I - retornar ao ACR, nos termos do art. 170 da Resolução Normativa nº 1.000, de 2021; ou",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8779,7 +7341,7 @@
    "id": "cc98e5c14e07e64f",
    "natureza": "dever_de_outro_agente",
    "rotulo": "Dever de outro agente (não é da distribuidora)",
-   "sujeito": "o consumidor",
+   "sujeito": "o consumidor (herdado)",
    "unidade": "u0337",
    "trecho": "II - permanecer no ACL.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -8833,7 +7395,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0005",
-   "trecho": "\"Art. 1º.............................................................. .........................................................................",
+   "trecho": "\"Art. 1º.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 1º"
   },
@@ -8863,7 +7425,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0009",
-   "trecho": "\"Art. 42.............................................................. .........................................................................",
+   "trecho": "\"Art. 42.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 42"
   },
@@ -8873,7 +7435,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0015",
-   "trecho": "\"Art. 90.............................................................. .........................................................................",
+   "trecho": "\"Art. 90.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 90"
   },
@@ -8893,7 +7455,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0017",
-   "trecho": "\"Art. 96-A. No caso de migração para o ACL pelo modelo simplificado para comercialização varejista, a distribuidora é responsável por realizar as seguintes ações, a partir da notificação eletrônica feita pelo sistema da CCEE: .........................................................................",
+   "trecho": "\"Art. 96-A. No caso de migração para o ACL pelo modelo simplificado para comercialização varejista, a distribuidora é responsável por realizar as seguintes ações, a partir da notificação eletrônica feita pelo sistema da CCEE:",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 96-A"
   },
@@ -8903,7 +7465,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0019",
-   "trecho": "\"Art. 138............................................................... .........................................................................",
+   "trecho": "\"Art. 138.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 138"
   },
@@ -8913,7 +7475,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0024",
-   "trecho": "\"Art. 140............................................................... .........................................................................",
+   "trecho": "\"Art. 140.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 140"
   },
@@ -8923,7 +7485,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0025",
-   "trecho": "V - demais situações em que houver previsão expressa de encerramento contratual. .........................................................................\"",
+   "trecho": "V - demais situações em que houver previsão expressa de encerramento contratual.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 140, inciso V"
   },
@@ -8933,7 +7495,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0026",
-   "trecho": "\"Art. 142. .............................................................. .........................................................................",
+   "trecho": "\"Art. 142.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 142"
   },
@@ -8943,7 +7505,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0030",
-   "trecho": "\"Art. 159.............................................................. .........................................................................",
+   "trecho": "\"Art. 159.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 159"
   },
@@ -8953,7 +7515,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0031",
-   "trecho": "II - grupo A e demais usuários: por meio de opção de compra da energia em um dos seguintes ambientes: .........................................................................",
+   "trecho": "II - grupo A e demais usuários: por meio de opção de compra da energia em um dos seguintes ambientes:",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 159, inciso II"
   },
@@ -8993,7 +7555,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0047",
-   "trecho": "\"Art. 160.............................................................. .........................................................................",
+   "trecho": "\"Art. 160.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 160"
   },
@@ -9263,7 +7825,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0131",
-   "trecho": "\"Art. 175.............................................................. .........................................................................",
+   "trecho": "\"Art. 175.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 175"
   },
@@ -9293,7 +7855,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0136",
-   "trecho": "\"Art. 179.............................................................. .........................................................................",
+   "trecho": "\"Art. 179.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 179"
   },
@@ -9313,7 +7875,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0138",
-   "trecho": "\"Art. 186.............................................................. .........................................................................",
+   "trecho": "\"Art. 186.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 186"
   },
@@ -9333,7 +7895,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0140",
-   "trecho": "\"Art. 294.............................................................. .........................................................................",
+   "trecho": "\"Art. 294.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 294"
   },
@@ -9343,7 +7905,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0142",
-   "trecho": "\"Art. 323.............................................................. .........................................................................",
+   "trecho": "\"Art. 323.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 323"
   },
@@ -9353,7 +7915,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0143",
-   "trecho": "§ 3º......................................................................... .........................................................................",
+   "trecho": "§ 3º.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 323, § 3º"
   },
@@ -9363,7 +7925,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0144",
-   "trecho": "III - ao comercializador, nos casos dispostos no inciso I do § 1º do art. 342-A. .........................................................................\"",
+   "trecho": "III - ao comercializador, nos casos dispostos no inciso I do § 1º do art. 342-A.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 323, § 3º, inciso III"
   },
@@ -9373,7 +7935,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0145",
-   "trecho": "\"Art. 325.............................................................. .........................................................................",
+   "trecho": "\"Art. 325.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 325"
   },
@@ -9383,7 +7945,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0146",
-   "trecho": "V - desistência da opção de migração ao ACL, de que trata o art. 167-A. .........................................................................\"",
+   "trecho": "V - desistência da opção de migração ao ACL, de que trata o art. 167-A.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 325, inciso V"
   },
@@ -9393,7 +7955,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0147",
-   "trecho": "\"Art. 333.............................................................. .........................................................................",
+   "trecho": "\"Art. 333.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 333"
   },
@@ -9403,7 +7965,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0159",
-   "trecho": "\"Art. 346.............................................................. .........................................................................",
+   "trecho": "\"Art. 346.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 346"
   },
@@ -9453,7 +8015,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0165",
-   "trecho": "V - utilização do Open Energy. .........................................................................\" (NR)",
+   "trecho": "V - utilização do Open Energy.",
    "motivo": "sem dever identificado",
    "dispositivo": "§ 4º, inciso V"
   },
@@ -9463,7 +8025,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0166",
-   "trecho": "\"Art. 396.............................................................. .........................................................................",
+   "trecho": "\"Art. 396.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 396"
   },
@@ -9483,7 +8045,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0168",
-   "trecho": "XIX - acessar o Open Energy, observadas as instruções da ANEEL. .........................................................................\"",
+   "trecho": "XIX - acessar o Open Energy, observadas as instruções da ANEEL.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 396, inciso XIX"
   },
@@ -9493,7 +8055,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0169",
-   "trecho": "\"Art. 476.............................................................. .........................................................................",
+   "trecho": "\"Art. 476.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 476"
   },
@@ -9503,7 +8065,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0171",
-   "trecho": "\"Art. 627-A.............................................................. .........................................................................",
+   "trecho": "\"Art. 627-A.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 627-A"
   },
@@ -9513,7 +8075,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0173",
-   "trecho": "\"Art. 629.............................................................. .........................................................................",
+   "trecho": "\"Art. 629.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 629"
   },
@@ -9523,7 +8085,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0175",
-   "trecho": "\"Art. 655-D............................................................. .........................................................................",
+   "trecho": "\"Art. 655-D.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 655-D"
   },
@@ -9533,7 +8095,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0176",
-   "trecho": "§ 2º A adesão ao SCEE não se aplica a unidade consumidora livre ou especial. .........................................................................\" (NR)",
+   "trecho": "§ 2º A adesão ao SCEE não se aplica a unidade consumidora livre ou especial.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 655-D, § 2º"
   },
@@ -9603,7 +8165,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0196",
-   "trecho": "\"Art. 7º.............................................................. .........................................................................",
+   "trecho": "\"Art. 7º.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 7º"
   },
@@ -9643,7 +8205,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0207",
-   "trecho": "\"Art. 19. .............................................................. .........................................................................",
+   "trecho": "\"Art. 19.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 19"
   },
@@ -9903,7 +8465,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0260",
-   "trecho": "\"Art. 12...............................................................",
+   "trecho": "\"Art. 12.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 12"
   },
@@ -9913,7 +8475,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0262",
-   "trecho": "II - ......................................................................... C: comercializadora, observado o inciso I; ...........................................................................\" (NR)",
+   "trecho": "II - ......................................................................... C: comercializadora, observado o inciso I;",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 12, inciso II"
   },
@@ -9923,7 +8485,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0263",
-   "trecho": "\"Art. 16...............................................................",
+   "trecho": "\"Art. 16.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 16"
   },
@@ -9943,7 +8505,7 @@
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0266",
-   "trecho": "\"Art. 11............................................................... .........................................................................",
+   "trecho": "\"Art. 11.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 11"
   },
@@ -10208,12 +8770,12 @@
    "dispositivo": "Art. 18, inciso II"
   },
   {
-   "id": "sd-cdd15fb36d78",
+   "id": "sd-1942c4f42e75",
    "natureza": "sem_dever_identificado",
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0366",
-   "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+   "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 18, inciso III"
   }
@@ -10318,17 +8880,6 @@
    },
    "conferido_na_fonte": true
   },
-  "Art. 10, XVII": {
-   "grupo": "II",
-   "trecho": "XVII - classificar unidade consumidora em desacordo com a legislação;",
-   "origem_da_redacao": "redação original",
-   "fonte": {
-    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
-    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
-    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
-   },
-   "conferido_na_fonte": true
-  },
   "Art. 11, XIV": {
    "grupo": "III",
    "trecho": "XIV - deixar de cumprir ao disposto em resoluções da ANEEL;",
@@ -10384,28 +8935,6 @@
    },
    "conferido_na_fonte": true
   },
-  "Art. 9º, XVI": {
-   "grupo": "I",
-   "trecho": "XVI - deixar de utilizar a logomarca do Programa de Eficiência Energética ou do Programa de Pesquisa e Desenvolvimento Tecnológico do Setor de Energia Elétrica, de acordo com a legislação; e",
-   "origem_da_redacao": "redação original",
-   "fonte": {
-    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
-    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
-    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
-   },
-   "conferido_na_fonte": true
-  },
-  "Art. 9º, XVII": {
-   "grupo": "I",
-   "trecho": "XVII - deixar de atender às disposições legais, regulamentares ou contratuais relativas ao tratamento das reclamações dos consumidores.",
-   "origem_da_redacao": "redação original",
-   "fonte": {
-    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
-    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
-    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
-   },
-   "conferido_na_fonte": true
-  },
   "Art. 12, VI": {
    "grupo": "IV",
    "trecho": "VI - deixar de realizar a contabilização em conformidade com as normas, procedimentos ou instruções legais ou regulamentares;",
@@ -10448,9 +8977,6 @@
   "depois": [
    "93230d4b3dad607f",
    "0b3bd6ad5b32c8bd",
-   "d0344387a3350022",
-   "f0cd208483b0ece3",
-   "7df077bdc114900b",
    "8ca5f1def5e87ce5",
    "a18cdd2d9ab0da66",
    "096251809e2f4fba",
@@ -10467,11 +8993,6 @@
    "0d4598afde5c12e3",
    "a93cae63c466b658",
    "16f2c52f324abe9d",
-   "f958a912777a3264",
-   "f4d8768ac72bd7d3",
-   "dff8615bdeeaf106",
-   "17328d915cd7dc29",
-   "58ea67abc3ec2971",
    "17605232023781dd",
    "1829ab6332d473ce",
    "f4bb99990831d27a",
@@ -10493,26 +9014,18 @@
    "22a9bd5d3590bfe1",
    "144816bda2da3a17",
    "63056f8a9e6c93f5",
-   "1cc27f2c34dd3d5f",
-   "8174eb909c2b034a",
    "6ac8b71ebc7d780e",
-   "256d3b52eb869bf7",
    "feb344531c216efe",
    "e7bbeed0a84f40bd",
    "f77d812ee26acece",
    "542b07c93c1a9898",
    "4a15738dfbb6bcee",
    "33b4a458e340917c",
-   "92f995ec346e17a6",
    "b485e47182de1500",
    "0ef7999640c79216",
-   "d82397fc3b81b89e",
-   "efb86cc4a7e1b3ee",
    "60efb422a7e8e6be",
    "5956d4aacad71adf",
    "de74db97765787be",
-   "5601d7cf3867bf32",
-   "48facbbb1cb1cce4",
    "728895c11bbe26d8",
    "3c31e7c6948c4d3e",
    "6e56e83f4405c837",
@@ -10817,21 +9330,6 @@
      "Registro de indisponibilidade do sistema, se houver (captura de tela com data e hora)."
     ],
     "status": "rascunho — revisar"
-   },
-   "responder_prazo_solicitacao": {
-    "nome": "Responder em prazo a solicitação",
-    "ideias_cumprimento": [
-     "Registrar a data de recebimento de cada solicitação e o prazo calculado.",
-     "Criar alerta antes do vencimento e fila com responsável.",
-     "Padronizar respostas para os casos mais comuns.",
-     "Guardar a resposta e a prova de envio."
-    ],
-    "evidencias": [
-     "Registro de recebimento com data e hora.",
-     "Resposta enviada e comprovante.",
-     "Relatório de prazos cumpridos e vencidos."
-    ],
-    "status": "rascunho — revisar"
    }
   },
   "dependencias": {
@@ -10927,11 +9425,11 @@
  ],
  "erros_materiais": [],
  "a_confirmar": {
-  "total": 118,
+  "total": 85,
   "por_tipo": {
-   "artigo inferido pela posição": 6,
-   "enquadramento sem texto": 75,
-   "sujeito incerto": 37
+   "artigo inferido pela posição": 5,
+   "enquadramento sem texto": 59,
+   "sujeito incerto": 21
   },
   "com_possivel_esclarecimento": 0,
   "aviso": "Possível esclarecimento encontrado nos documentos oficiais salvos: continua a confirmar; só uma entrada confirmada em athenix/data/esclarecimentos_oficiais.json muda o cálculo.",
@@ -10990,48 +9488,9 @@
     },
     {
      "dispositivo": "Art. 142, inciso IV, alínea b",
-     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
      "itens": [
       "0b3bd6ad5b32c8bd"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 159-B, § 1º",
-     "trecho": "§ 1º A comunicação prevista neste artigo deve ser realizada de forma permanente na página da CCEE na internet e, de forma adicional, nas redes sociais e demais canais de relacionamento, inclusive por meio de vídeos e outras formas de divulgação de caráter educativo.",
-     "itens": [
-      "d0344387a3350022"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 166, inciso I",
-     "trecho": "I - comunicar formalmente à distribuidora a sua opção, por meio dos canais de atendimento disponibilizados, inclusive da interface padronizada do § 1º; ou",
-     "itens": [
-      "f0cd208483b0ece3"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 166, inciso II",
-     "trecho": "II - celebrar o Contrato para Comercialização Varejista (CCV) com o agente varejista, que deve solicitar a habilitação por meio do sistema da CCEE para que a distribuidora seja notificada, desde que se enquadre no procedimento de migração no modelo simplificado previsto no Submódulo 1.8 dos Procedimentos de Comercialização.",
-     "itens": [
-      "7df077bdc114900b"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",
@@ -11093,71 +9552,6 @@
      "possiveis_esclarecimentos": []
     },
     {
-     "dispositivo": "Art. 9º-A, inciso I",
-     "trecho": "I - o agente de comercialização e o agente de distribuição são pessoas jurídicas distintas;",
-     "itens": [
-      "f958a912777a3264"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 9º-A, inciso II",
-     "trecho": "II - os preços praticados pelo agente de comercialização não são tarifas reguladas pela ANEEL;",
-     "itens": [
-      "f4d8768ac72bd7d3"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 9º-A, inciso III",
-     "trecho": "III - o consumidor não é obrigado a comprar energia do agente de comercialização pertencente ao mesmo grupo econômico do agente de distribuição para continuar recebendo os mesmos serviços de rede do agente de distribuição; e",
-     "itens": [
-      "dff8615bdeeaf106"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 9º-A, inciso IV",
-     "trecho": "IV - o consumidor é livre para escolher e contratar qualquer outro agente de comercialização concorrente no mercado.",
-     "itens": [
-      "17328d915cd7dc29"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 9º-A, § 1º",
-     "trecho": "§ 1º No caso de reprodução ou imitação da marca ou logotipo do agente de distribuição, no todo ou em parte, o agente de comercialização de que trata o caput deverá indicar o segmento de atuação que deve ser indicado pela inclusão visível do termo relativo à atividade de comercialização.",
-     "itens": [
-      "58ea67abc3ec2971"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
      "dispositivo": "Art. 13, § 3º",
      "trecho": "§ 3º No caso de período do CCER ser maior que 12 meses, deve ser permitida a revisão dos valores mensais de energia elétrica contratada a cada período de 12 meses, observadas as Regras e Procedimentos de Comercialização aplicáveis ao registro desses valores.",
      "itens": [
@@ -11197,32 +9591,6 @@
      "possiveis_esclarecimentos": []
     },
     {
-     "dispositivo": "Art. 160, § 4º, inciso I",
-     "trecho": "I - com opção de faturamento pelo grupo B, que previamente à formalização da opção de migração para o ACL deve retornar ao faturamento com aplicação de tarifa do grupo A e contratação de demanda; e",
-     "itens": [
-      "1cc27f2c34dd3d5f"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 160, § 4º, inciso II",
-     "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\" .........................................................................",
-     "itens": [
-      "8174eb909c2b034a"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
      "dispositivo": "Art. 163",
      "trecho": "\"Art. 163. O montante de energia elétrica contratado por meio do CCER para consumidor potencialmente livre deve ser definido conforme o montante de energia elétrica medido.\" (NR)",
      "itens": [
@@ -11236,21 +9604,8 @@
      "possiveis_esclarecimentos": []
     },
     {
-     "dispositivo": "Art. 168, inciso I",
-     "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas; .........................................................................",
-     "itens": [
-      "256d3b52eb869bf7"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
      "dispositivo": "Art. 168, inciso III",
-     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI; .........................................................................",
+     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI;",
      "itens": [
       "feb344531c216efe"
      ],
@@ -11314,75 +9669,10 @@
      "possiveis_esclarecimentos": []
     },
     {
-     "dispositivo": "§ 6º",
-     "trecho": "§ 6º O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser feito com isonomia da distribuidora para todos os comercializadores e do comercializador para todas as distribuidoras.\"",
-     "itens": [
-      "92f995ec346e17a6"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 629, § 9º",
-     "trecho": "§ 9º A atividade de arrecadação de fatura de comercializador de energia na fatura de consumidor livre ou especial, caso seja oferecida, não pode ser cobrada e deve ser realizada para todos os comercializadores.\"",
-     "itens": [
-      "d82397fc3b81b89e"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 655-Y",
-     "trecho": "\"Art. 655-Y. No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou minigeração distribuída devem ser observadas as seguintes disposições:",
-     "itens": [
-      "efb86cc4a7e1b3ee"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
      "dispositivo": "inciso III, alínea e",
      "trecho": "e) entregar ao interessado os aditivos contratuais e demais documentos que devem ser celebrados e, caso necessário, os que devem ser rescindidos.",
      "itens": [
       "60efb422a7e8e6be"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 21-A",
-     "trecho": "Art. 21-A. As controvérsias decorrentes da comercialização varejista deverão ser inicialmente submetidas ao representante da comercialização varejista.",
-     "itens": [
-      "5601d7cf3867bf32"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 21-B, § 1º",
-     "trecho": "§ 1º A resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis e indicar os fundamentos da decisão adotada.",
-     "itens": [
-      "48facbbb1cb1cce4"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",
@@ -11507,19 +9797,6 @@
       "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
      },
      "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 629, § 9º",
-     "trecho": "§ 9º A atividade de arrecadação de fatura de comercializador de energia na fatura de consumidor livre ou especial, caso seja oferecida, não pode ser cobrada e deve ser realizada para todos os comercializadores.\"",
-     "itens": [
-      "d82397fc3b81b89e"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
     }
    ]
   },
@@ -11536,7 +9813,7 @@
    "referencias": [
     {
      "dispositivo": "Art. 142, inciso IV, alínea b",
-     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
      "itens": [
       "0b3bd6ad5b32c8bd"
      ],
@@ -11587,34 +9864,8 @@
      "possiveis_esclarecimentos": []
     },
     {
-     "dispositivo": "Art. 160, § 4º, inciso I",
-     "trecho": "I - com opção de faturamento pelo grupo B, que previamente à formalização da opção de migração para o ACL deve retornar ao faturamento com aplicação de tarifa do grupo A e contratação de demanda; e",
-     "itens": [
-      "1cc27f2c34dd3d5f"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 168, inciso I",
-     "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas; .........................................................................",
-     "itens": [
-      "256d3b52eb869bf7"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
      "dispositivo": "Art. 168, inciso III",
-     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI; .........................................................................",
+     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI;",
      "itens": [
       "feb344531c216efe"
      ],
@@ -11682,149 +9933,6 @@
      "trecho": "§ 4º A distribuidora não deve alterar o faturamento realizado até a manifestação do consumidor ou até o prazo disposto no caput para manifestação, o que ocorrer primeiro.",
      "itens": [
       "86b151000f2548bd"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    }
-   ]
-  },
-  {
-   "id": "aneel-8c750be144eb4c65",
-   "rotulo": "rascunho — revisar antes de enviar",
-   "tipo": "enquadramento sem texto",
-   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
-   "leituras_possiveis": [
-    "Sugestão já registrada pela IA: Art. 9º, XIII (Grupo I); aguarda revisão humana.",
-    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
-   ],
-   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
-   "referencias": [
-    {
-     "dispositivo": "Art. 159-B, § 1º",
-     "trecho": "§ 1º A comunicação prevista neste artigo deve ser realizada de forma permanente na página da CCEE na internet e, de forma adicional, nas redes sociais e demais canais de relacionamento, inclusive por meio de vídeos e outras formas de divulgação de caráter educativo.",
-     "itens": [
-      "d0344387a3350022"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 166, inciso I",
-     "trecho": "I - comunicar formalmente à distribuidora a sua opção, por meio dos canais de atendimento disponibilizados, inclusive da interface padronizada do § 1º; ou",
-     "itens": [
-      "f0cd208483b0ece3"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 166, § 1º",
-     "trecho": "§ 1º A distribuidora deve disponibilizar no espaço reservado para atendimento na internet, conforme instruções da ANEEL, interface padronizada para o consumidor exercer a opção prevista no inciso I do caput.",
-     "itens": [
-      "f4bb99990831d27a"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    }
-   ]
-  },
-  {
-   "id": "aneel-89a94de915f039ab",
-   "rotulo": "rascunho — revisar antes de enviar",
-   "tipo": "enquadramento sem texto",
-   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
-   "leituras_possiveis": [
-    "Sugestão já registrada pela IA: Art. 11, XIX (Grupo III); aguarda revisão humana.",
-    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
-   ],
-   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
-   "referencias": [
-    {
-     "dispositivo": "Art. 166, inciso II",
-     "trecho": "II - celebrar o Contrato para Comercialização Varejista (CCV) com o agente varejista, que deve solicitar a habilitação por meio do sistema da CCEE para que a distribuidora seja notificada, desde que se enquadre no procedimento de migração no modelo simplificado previsto no Submódulo 1.8 dos Procedimentos de Comercialização.",
-     "itens": [
-      "7df077bdc114900b"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 159, Parágrafo único",
-     "trecho": "Parágrafo único. Os contratos no ACL devem ter a mesma titularidade do CUSD para a mesma unidade consumidora, contemplando, quando aplicável, a matriz e/ou filial.\" (NR)",
-     "itens": [
-      "63056f8a9e6c93f5"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 163",
-     "trecho": "\"Art. 163. O montante de energia elétrica contratado por meio do CCER para consumidor potencialmente livre deve ser definido conforme o montante de energia elétrica medido.\" (NR)",
-     "itens": [
-      "6ac8b71ebc7d780e"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "§ 2º",
-     "trecho": "§ 2º A adoção de uma das opções do caput deve ser comprovadamente e previamente autorizada, mediante manifestação voluntária do consumidor.",
-     "itens": [
-      "542b07c93c1a9898"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 655-Y",
-     "trecho": "\"Art. 655-Y. No caso de interesse de migração ao ACL de unidade consumidora com microgeração ou minigeração distribuída devem ser observadas as seguintes disposições:",
-     "itens": [
-      "efb86cc4a7e1b3ee"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 13, § 1º",
-     "trecho": "§ 1º O CCER celebrado entre o consumidor parcialmente livre e a distribuidora deve dispor sobre o montante de energia elétrica contratado, discriminado em períodos mensais para todo o período do contrato.",
-     "itens": [
-      "6e56e83f4405c837"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",
@@ -11925,45 +10033,6 @@
      "possiveis_esclarecimentos": []
     },
     {
-     "dispositivo": "Art. 9º-A, inciso I",
-     "trecho": "I - o agente de comercialização e o agente de distribuição são pessoas jurídicas distintas;",
-     "itens": [
-      "f958a912777a3264"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 9º-A, inciso III",
-     "trecho": "III - o consumidor não é obrigado a comprar energia do agente de comercialização pertencente ao mesmo grupo econômico do agente de distribuição para continuar recebendo os mesmos serviços de rede do agente de distribuição; e",
-     "itens": [
-      "dff8615bdeeaf106"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 9º-A, inciso IV",
-     "trecho": "IV - o consumidor é livre para escolher e contratar qualquer outro agente de comercialização concorrente no mercado.",
-     "itens": [
-      "17328d915cd7dc29"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
      "dispositivo": "Art. 3º-A",
      "trecho": "\"Art. 3º-A. As distribuidoras e comercializadoras de energia elétrica, inclusive outros agentes que atuem no varejo, que fazem parte do mesmo grupo econômico devem assegurar clareza e distinção em suas comunicações, sendo vedados quaisquer tipos de ambiguidade na apresentação de informações, tais como propostas comerciais, institucionais, folders, materiais de marketing e páginas na internet, em toda e qualquer plataforma, em especial sítios e mídias sociais.",
      "itens": [
@@ -12020,19 +10089,6 @@
      "trecho": "§ 10. A contagem do prazo de migração deve ser realizada de forma contínua, a partir do recebimento pela distribuidora da comunicação da opção de que trata o caput, somente se suspendendo em caso de previsão expressa nesta Resolução.",
      "itens": [
       "b3e3b3d8c696f470"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 9º-A, inciso II",
-     "trecho": "II - os preços praticados pelo agente de comercialização não são tarifas reguladas pela ANEEL;",
-     "itens": [
-      "f4d8768ac72bd7d3"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",
@@ -12249,19 +10305,6 @@
      "possiveis_esclarecimentos": []
     },
     {
-     "dispositivo": "Art. 21-A",
-     "trecho": "Art. 21-A. As controvérsias decorrentes da comercialização varejista deverão ser inicialmente submetidas ao representante da comercialização varejista.",
-     "itens": [
-      "5601d7cf3867bf32"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
      "dispositivo": "Art. 13, § 4º",
      "trecho": "§ 4º A modulação da energia elétrica associada ao CCER deve ser realizada segundo o perfil de carga da unidade consumidora, observadas as Regras e Procedimentos de Comercialização aplicáveis ao registro desses valores.",
      "itens": [
@@ -12316,21 +10359,21 @@
    ]
   },
   {
-   "id": "aneel-de706f13c2c2a2e5",
+   "id": "aneel-8c750be144eb4c65",
    "rotulo": "rascunho — revisar antes de enviar",
    "tipo": "enquadramento sem texto",
    "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
    "leituras_possiveis": [
-    "Sugestão já registrada pela IA: Art. 9º, XVI (Grupo I); aguarda revisão humana.",
+    "Sugestão já registrada pela IA: Art. 9º, XIII (Grupo I); aguarda revisão humana.",
     "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
    ],
    "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
    "referencias": [
     {
-     "dispositivo": "Art. 9º-A, § 1º",
-     "trecho": "§ 1º No caso de reprodução ou imitação da marca ou logotipo do agente de distribuição, no todo ou em parte, o agente de comercialização de que trata o caput deverá indicar o segmento de atuação que deve ser indicado pela inclusão visível do termo relativo à atividade de comercialização.",
+     "dispositivo": "Art. 166, § 1º",
+     "trecho": "§ 1º A distribuidora deve disponibilizar no espaço reservado para atendimento na internet, conforme instruções da ANEEL, interface padronizada para o consumidor exercer a opção prevista no inciso I do caput.",
      "itens": [
-      "58ea67abc3ec2971"
+      "f4bb99990831d27a"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",
@@ -12367,7 +10410,7 @@
     },
     {
      "dispositivo": "Art. 96-A, § 1º",
-     "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização. .........................................................................\"(NR)",
+     "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização.",
      "itens": [
       "6a16e3400ab43199"
      ],
@@ -12380,7 +10423,7 @@
     },
     {
      "dispositivo": "Art. 4º",
-     "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores. .........................................................................\" (NR)",
+     "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores.",
      "itens": [
       "728895c11bbe26d8"
      ],
@@ -12459,21 +10502,60 @@
    ]
   },
   {
-   "id": "aneel-a2a3d40f091e3645",
+   "id": "aneel-89a94de915f039ab",
    "rotulo": "rascunho — revisar antes de enviar",
    "tipo": "enquadramento sem texto",
    "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
    "leituras_possiveis": [
-    "Sugestão já registrada pela IA: Art. 10, XVII (Grupo II); aguarda revisão humana.",
+    "Sugestão já registrada pela IA: Art. 11, XIX (Grupo III); aguarda revisão humana.",
     "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
    ],
    "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
    "referencias": [
     {
-     "dispositivo": "Art. 160, § 4º, inciso II",
-     "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\" .........................................................................",
+     "dispositivo": "Art. 159, Parágrafo único",
+     "trecho": "Parágrafo único. Os contratos no ACL devem ter a mesma titularidade do CUSD para a mesma unidade consumidora, contemplando, quando aplicável, a matriz e/ou filial.\" (NR)",
      "itens": [
-      "8174eb909c2b034a"
+      "63056f8a9e6c93f5"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.174/2026",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
+      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
+     },
+     "possiveis_esclarecimentos": []
+    },
+    {
+     "dispositivo": "Art. 163",
+     "trecho": "\"Art. 163. O montante de energia elétrica contratado por meio do CCER para consumidor potencialmente livre deve ser definido conforme o montante de energia elétrica medido.\" (NR)",
+     "itens": [
+      "6ac8b71ebc7d780e"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.174/2026",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
+      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
+     },
+     "possiveis_esclarecimentos": []
+    },
+    {
+     "dispositivo": "§ 2º",
+     "trecho": "§ 2º A adoção de uma das opções do caput deve ser comprovadamente e previamente autorizada, mediante manifestação voluntária do consumidor.",
+     "itens": [
+      "542b07c93c1a9898"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.174/2026",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
+      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
+     },
+     "possiveis_esclarecimentos": []
+    },
+    {
+     "dispositivo": "Art. 13, § 1º",
+     "trecho": "§ 1º O CCER celebrado entre o consumidor parcialmente livre e a distribuidora deve dispor sobre o montante de energia elétrica contratado, discriminado em períodos mensais para todo o período do contrato.",
+     "itens": [
+      "6e56e83f4405c837"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",
@@ -12533,19 +10615,6 @@
       "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
      },
      "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "§ 6º",
-     "trecho": "§ 6º O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser feito com isonomia da distribuidora para todos os comercializadores e do comercializador para todas as distribuidoras.\"",
-     "itens": [
-      "92f995ec346e17a6"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
     }
    ]
   },
@@ -12565,19 +10634,6 @@
      "trecho": "§ 5º É vedada a cobrança entre a distribuidora e o comercializador de energia para operacionalização do oferecimento das opções de que trata o § 1º .",
      "itens": [
       "33b4a458e340917c"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "§ 6º",
-     "trecho": "§ 6º O oferecimento das opções de que trata o caput é opcional e, se realizado, deve ser feito com isonomia da distribuidora para todos os comercializadores e do comercializador para todas as distribuidoras.\"",
-     "itens": [
-      "92f995ec346e17a6"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",
@@ -12643,32 +10699,6 @@
      "trecho": "e) entregar ao interessado os aditivos contratuais e demais documentos que devem ser celebrados e, caso necessário, os que devem ser rescindidos.",
      "itens": [
       "60efb422a7e8e6be"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.174/2026",
-      "url": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957",
-      "sha256": "fe1f0608ff63945912f5a37de9ffa612cbdc714cf77c231dc7df2fb4d6361507"
-     },
-     "possiveis_esclarecimentos": []
-    }
-   ]
-  },
-  {
-   "id": "aneel-3b3fb5125bf7bb09",
-   "rotulo": "rascunho — revisar antes de enviar",
-   "tipo": "enquadramento sem texto",
-   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
-   "leituras_possiveis": [
-    "Sugestão já registrada pela IA: Art. 9º, XVII (Grupo I); aguarda revisão humana.",
-    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
-   ],
-   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
-   "referencias": [
-    {
-     "dispositivo": "Art. 21-B, § 1º",
-     "trecho": "§ 1º A resposta às reclamações deve ser apresentada em até 5 (cinco) dias úteis e indicar os fundamentos da decisão adotada.",
-     "itens": [
-      "48facbbb1cb1cce4"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.174/2026",

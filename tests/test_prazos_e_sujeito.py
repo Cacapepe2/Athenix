@@ -302,8 +302,8 @@ def test_futuro_so_vira_dever_quando_a_distribuidora_age_explicitamente(texto, v
 
 def test_nada_some_em_silencio_com_marcos_e_condicionais_separados():
     assert P1137["resumo"]["aplicaveis"] == 147
-    # 85 - 9 registros condicionais do sandbox - 1 condição de prazos opcionais.
-    assert P1174["resumo"]["aplicaveis"] == 75
+    # 85 - 9 registros condicionais do sandbox - 1 condição de prazos opcionais - 16 da revisão do sujeito.
+    assert P1174["resumo"]["aplicaveis"] == 59
     s10 = [
         o
         for o in P1174["sem_dever_identificado"]
@@ -385,7 +385,7 @@ def test_sujeito_implicito_quando_a_distribuidora_nao_esta_escrita_no_texto_nem_
         "",
     )
     # RN: saem 5 marcos explícitos e a vigência impessoal (64 -> 63 implícitos).
-    # REN: saem 10 condicionais explícitos; os 37 implícitos permanecem.
-    for p, total, implicitos in ((P1137, 147, 63), (P1174, 75, 37)):
+    # REN: saem 10 condicionais explícitos; dos 37 implícitos, 16 saem pela revisão do sujeito (21 ficam).
+    for p, total, implicitos in ((P1137, 147, 63), (P1174, 59, 21)):
         assert len(p["obrigacoes"]) == total
         assert sum(1 for o in p["obrigacoes"] if o["sujeito_implicito"]) == implicitos

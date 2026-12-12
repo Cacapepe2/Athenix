@@ -214,7 +214,7 @@ def act_dates(text):
                 {"kind": kind, "date": parsed, "start": start, "end": end, "quote": text[start:end]}
             )
     publication = {d["date"] for d in found if d["kind"] == "publication"}
-    vigor = r"entra(?:rá)?\s+em\s+vigor\s+na\s+data\s+de\s+sua\s+publicação"
+    vigor = r"entra(?:rá)?\s+em\s+vigor\s+na\s+data\s+d[ae]\s+sua\s+publicação"
     for match in re.finditer(vigor, text, re.I):
         if len(publication) != 1:  # sem data única de publicação, a vigência fica sem data
             break
@@ -244,8 +244,23 @@ def is_title(line):
     )
 
 
+ASSINATURA = re.compile(r"^[A-ZÀ-Ý][A-ZÀ-Ý'’.\-]*(?:\s+[A-ZÀ-Ý'’.\-]+)+$")
+
+
+def assinatura(linhas, i):
+    """Nome de quem assina o ato (ex.: "SANDOVAL DE ARAÚJO FEITOSA NETO" no DOU): linha só em
+    maiúsculas, depois de uma frase terminada em ponto e antes de um anexo ou do fim do texto."""
+    linha = linhas[i].strip()
+    if len(linha) > 80 or not ASSINATURA.match(linha):
+        return False
+    antes = next((x.strip() for x in reversed(linhas[:i]) if x.strip()), "")
+    depois = next((x for x in linhas[i + 1 :] if x.strip()), None)
+    return antes.endswith(".") and (depois is None or ANNEX.match(depois) is not None)
+
+
 def segment(text, pages, faq=False):
     markers = []
+    linhas = text.splitlines(keepends=True)
     quoted, nesting, straight = False, 0, False
     heading_title = False
     target = None
@@ -254,7 +269,7 @@ def segment(text, pages, faq=False):
     offset = 0
     in_table = False
     warnings = []
-    for line in text.splitlines(keepends=True):
+    for numero_linha, line in enumerate(linhas):
         stripped = line.lstrip()
         article = ARTICLE.match(line)
         if (
@@ -318,6 +333,9 @@ def segment(text, pages, faq=False):
                 break
         if not kind and re.search(r"[=∑∫]|\b[fF]\s*\([^)]*\)\s*=", line):
             kind, label, depth = "formula", str(len(markers) + 1), 5
+        if not kind and not quoted and assinatura(linhas, numero_linha):
+            # Fecha o último dispositivo: a assinatura não é parte do texto citado.
+            kind, label, depth = "unstructured", "Assinatura", 0
         # O título guarda só o próprio nome; o texto seguinte sem marcador (ex.: artigo que o HTML
         # quebrou) abre unidade própria, para não sumir da detecção de obrigações.
         if kind:
@@ -357,7 +375,7 @@ def segment(text, pages, faq=False):
                 "start": offset,
             }
             markers.append(marker)
-            if kind != "heading":  # título fecha o anterior, mas não vira pai
+            if kind != "heading" and label != "Assinatura":  # fecham o anterior, mas não viram pai
                 stack.append(marker)
             if owner is None:
                 warnings.append("Bloco citado com norma-alvo não resolvida: " + identifier)
