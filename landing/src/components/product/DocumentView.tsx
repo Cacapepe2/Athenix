@@ -1,6 +1,6 @@
-import { LinkFonte } from '../ui/LinkFonte'
+import { LinkHref } from '../ui/LinkHref'
 import { motion } from 'motion/react'
-import { demoNorm, type Article } from '../../content/demo'
+import { demoNorm, fonteDemo, type Article } from '../../content/demo'
 import { splitAnchor } from '../../lib/text'
 
 interface Props {
@@ -63,7 +63,7 @@ export function DocumentView({ marks = {}, markLabels = {}, focusId, animateMark
               ) : (
                 a.text
               )}
-              <span className="ml-2 text-xs"><LinkFonte sha256={demoNorm.sha256} trecho={a.text}>{a.label} ↗</LinkFonte></span>
+              <span className="ml-2 text-xs"><LinkHref href={fonteDemo(demoNorm.sha256, a.text)}>{a.label} ↗</LinkHref></span>
             </p>
           )
         })}

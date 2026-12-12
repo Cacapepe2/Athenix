@@ -2,10 +2,13 @@ import { LinkFonte } from '../ui/LinkFonte'
 import { SeloPreliminar, ValorInfracao } from '../ui/ValorInfracao'
 import { useEffect, useRef, useState } from 'react'
 import { MousePointerClick } from 'lucide-react'
-import { NORMA_PADRAO, NORMAS, norma as dadosDa, prazos, queda, textoContagem, top5, urlPlanoCompleto, urlRelatorio, valorGeral, type LinhaTop5 } from '../../content/executivo'
+import { NORMA_PADRAO, NORMAS, norma as dadosDa, prazoCurto, tituloCurto, prazos, queda, textoContagem, top5, urlPlanoCompleto, urlRelatorio, valorGeral, type LinhaTop5 } from '../../content/executivo'
 import { RespostasProvider, useRespostas } from '../plano/Respostas'
+import { LayoutDemo } from '../demo/LayoutDemo'
 import { prontidao } from '../../content/prontidao'
 import { useHoje } from '../../hooks/useHoje'
+import { useFeitas } from '../plano/Caminho'
+import { ondeEstou, ordenarRota } from '../../content/rota'
 import { textoDeveresCriados } from '../../content/comparacao'
 import { brlCurto, dataBR, normaDaUrl, pct, textoVencidas, type NormaId, type Simulacao } from '../../content/plano'
 
@@ -24,7 +27,7 @@ const valorDoBloco = (l: LinhaTop5) => (l.valor?.reais != null ? brlCurto(l.valo
 
 export function ExecutivoPage() {
   const [normaId, setNormaId] = useState<NormaId>(normaDaUrl)
-  return <RespostasProvider norma={normaId}><Executiva normaId={normaId} setNormaId={setNormaId} /></RespostasProvider>
+  return <LayoutDemo atual="executivo"><RespostasProvider norma={normaId}><Executiva normaId={normaId} setNormaId={setNormaId} /></RespostasProvider></LayoutDemo>
 }
 
 function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id: NormaId) => void }) {
@@ -68,9 +71,12 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
     setUltimo(id)
   }
 
-  return <main id="executivo" className="mx-auto flex max-w-[1200px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
+  return <main id="executivo" className="mx-auto flex max-w-[1440px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
     <header className="flex flex-wrap items-center justify-between gap-4 border-b-[length:var(--borda-titulo)] border-obsidian pb-4">
-      <a href="/" aria-label="Athenix, voltar ao início" className="text-[28px] font-bold ">Athenix</a>
+      <div className="flex min-w-0 flex-col gap-1">
+        <h1 className="text-[28px] leading-tight font-bold">Visão executiva · {n.rotulo}</h1>
+        <p className="text-sm">Plano de ação gerado pelo Athenix a partir do texto oficial da norma, para uma <strong>distribuidora ilustrativa (não é empresa real)</strong>: valores ilustrativos, em validação.</p>
+      </div>
       <div className="flex flex-wrap items-center gap-3.5">
         <div role="group" aria-label="Norma" className="flex">
           {NORMAS.map((x) => <button key={x.id} type="button" className="seg" aria-pressed={normaId === x.id} onClick={() => trocarNorma(x.id)}>{x.rotulo.replace('/2025', '').replace('/2026', '')}</button>)}
@@ -90,8 +96,8 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
       </div>
       <div className={COLUNA_NUMERO}>
         <span className={grande}>{q ? `−${Math.round(q.reducaoPct)}%` : '—'}</span>
-        <span className={LEGENDA}>se agir antes da fiscalização</span>
-        <span className={DETALHE} />
+        <span className={LEGENDA}>se corrigir antes da fiscalização</span>
+        <span className={DETALHE}>cessar a infração e reparar o dano antes da fiscalização · art. 24, I, REN 846</span>
       </div>
       <div className={COLUNA_NUMERO}>
         {!pz
@@ -111,6 +117,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
       </div>
       {pr.algumaMarcada && <div className={COLUNA_NUMERO}><span className={grande}>{pr.geral.x} de {pr.geral.y}</span><span className={LEGENDA}>provas em mãos</span><span className={DETALHE}>checklist sugerido</span></div>}
     </section>
+    <SeuCaminho normaId={normaId} hoje={hoje} />
 
     <section aria-labelledby="comece-por" className="flex flex-col gap-3.5">
       <div className="flex items-start gap-3">
@@ -121,7 +128,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
         </div>
         <span aria-hidden="true" className="mt-3.5 hidden flex-1 border-t border-line sm:block" />
       </div>
-      <div className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(190px,1fr))]">
+      <div className="grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(190px,1fr))]">
         {linhas.map((l) => {
           const aberta = aberto === l.id
           const vencida = hoje != null && l.situacao === 'vencida'
@@ -129,7 +136,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
             <span className={`inline-flex items-center gap-1.5 text-xs font-bold ${vencida && !aberta ? 'text-bronze-deep' : ''}`}>
               <span aria-hidden="true" className={`inline-block h-2 w-2 rounded-full ${vencida ? 'bg-acento' : aberta ? 'bg-white' : 'bg-obsidian'}`} />{hoje ? l.prazoCurto : 'prazo contado com a data de hoje'}
             </span>
-            <span className="text-base leading-tight font-semibold">{l.titulo}</span>
+            <span className="text-base leading-tight font-semibold" title={l.titulo.endsWith('…') ? l.frase : undefined}>{l.titulo}</span>
             <span className="mt-auto"><ValorInfracao texto={valorDoBloco(l)} enquadrado={l.valor?.reais != null} preliminar={!!l.preliminar} className="text-[30px]" /></span>
             <span className="flex items-center justify-between border-t border-current pt-2.5 text-[13px] font-semibold">
               <span>{aberta ? 'Fechar' : 'Ver o que fazer'}</span><span aria-hidden="true" className="seta text-lg">{aberta ? '↑' : '↓'}</span>
@@ -160,7 +167,7 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
   return <div className="painel-in">
     <div className="flex flex-wrap items-start justify-between gap-4 border-b-[length:var(--borda-forte)] border-obsidian px-6 py-5">
       <div className="flex min-w-0 flex-[1_1_280px] flex-col gap-1">
-        <span className="text-[13px] font-semibold"><LinkFonte sha256={dadosDa(l.normaId).dados.norma.sha256} trecho={l.trecho}>{l.dispositivo ?? 'dispositivo a confirmar'}</LinkFonte></span>
+        <span className="text-[13px] font-semibold"><LinkFonte alvo sha256={dadosDa(l.normaId).dados.norma.sha256} trecho={l.trecho}>{l.dispositivo ?? 'dispositivo a confirmar'}</LinkFonte></span>
         <span className="text-[22px] leading-tight font-bold">{l.frase}</span>
       </div>
       <div className="flex flex-wrap gap-3">
@@ -179,7 +186,7 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
         <span className="text-[15px]">{l.valor ? `${l.gravidadeRotulo} · ${l.preliminar ? 'sugerida pela IA, aguarda revisão humana' : 'identificada no texto'}` : 'gravidade a enquadrar'}</span>
         {l.barras.length > 0 && <span className="text-xs">Atenuantes do art. 24: valem se a infração cessar e o dano for reparado antes da fiscalização.</span>}
         {l.barras.map((b) => { const m = p.reducao.medidas.find((m) => m.dispositivo.toLowerCase() === b.rotulo.toLowerCase()); return <div key={b.rotulo} className="grid grid-cols-[70px_minmax(0,1fr)_72px] items-center gap-2 text-xs">
-          <span>{m ? <LinkFonte sha256={m.sha256} trecho={m.trecho}>{b.rotulo}</LinkFonte> : b.rotulo}</span>
+          <span>{m ? <LinkFonte alvo sha256={m.sha256} trecho={m.trecho}>{b.rotulo}</LinkFonte> : b.rotulo}</span>
           <span className="block h-2 bg-trilho"><span className="barra" style={{ width: `${Math.max(b.fracao * 100, 2)}%`, background: b.cor === 'teto' ? 'var(--cor-barra-teto)' : b.cor === 'media' ? 'var(--cor-barra-media)' : 'var(--cor-barra-reducao)' }} /></span>
           <span className="text-right font-bold">{b.reais != null ? brlCurto(b.reais) : '—'}</span>
         </div> })}
@@ -190,11 +197,26 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
         {l.evite && <span className="text-[15px] leading-snug text-evite">✕ {l.evite} <span className="text-xs font-semibold">Sugestão</span></span>}
         {l.proveCom && <span className="mt-1 text-[13px] leading-snug"><strong>Prove com:</strong> {l.proveCom}</span>}
       </div>
-      <div className={COLUNA}>
+      {l.defesa.origem && <div className={COLUNA}>
         <span className={TITULO_COLUNA}>Defesa possível</span>
         <span className="text-[15px] leading-snug">{l.defesa.texto}</span>
-        {l.defesa.origem && <span className="self-start border border-obsidian px-2 py-0.5 text-xs font-semibold">{l.defesa.origem}</span>}
-      </div>
+        <span className="self-start border border-obsidian px-2 py-0.5 text-xs font-semibold">{l.defesa.origem}</span>
+      </div>}
     </div>
   </div>
+}
+
+/** "Você está aqui" e o próximo passo da rota (content/rota.ts), só depois de montar: dependem da data e do navegador. */
+function SeuCaminho({ normaId, hoje }: { normaId: NormaId; hoje: string | null }) {
+  const { feitas, pronto } = useFeitas(normaId)
+  const obs = dadosDa(normaId).dados.obrigacoes
+  const c = ondeEstou(obs, feitas)
+  const proximo = ordenarRota(obs, feitas)[0]
+  return <section aria-label="Seu caminho nesta norma" aria-live="polite" className="flex flex-wrap items-center gap-x-4 gap-y-1 border-[length:var(--borda-forte)] border-obsidian px-4 py-2 text-sm">
+    {hoje && pronto ? <>
+      <span><strong>Você está aqui:</strong> {c.vencidas} vencidas · {c.emDia} em dia · {c.feitas} marcadas como feitas</span>
+      <span className="min-w-0 [overflow-wrap:anywhere]"><strong>Próximo passo:</strong> {proximo ? `${tituloCurto(proximo)} (${prazoCurto(proximo)})` : 'nada na rota'}</span>
+    </> : <span>Seu caminho: contando com a data de hoje…</span>}
+    <a href={`${urlPlanoCompleto(normaId)}#caminho`} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver seu caminho →</a>
+  </section>
 }

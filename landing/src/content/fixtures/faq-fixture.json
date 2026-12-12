@@ -1,0 +1,24 @@
+{
+  "norma": "rn1137",
+  "rotulo": "Respostas geradas por IA a partir do texto da norma; confira a citação",
+  "perguntas": [
+    {
+      "pergunta": "[fixture de teste] Pergunta com citação conferida",
+      "resposta": "[fixture de teste] Resposta <b>com</b> sinal de menor.",
+      "citacoes": [{ "dever_id": "4bc7805026308769", "dispositivo": "item 103", "trecho": "[fixture de teste] trecho", "conferido": true }]
+    },
+    {
+      "pergunta": "[fixture de teste] Pergunta com dever inexistente",
+      "resposta": "[fixture de teste] Resposta.",
+      "citacoes": [
+        { "dever_id": "nao-existe", "dispositivo": "item 148", "trecho": "[fixture de teste] trecho", "conferido": true },
+        { "dever_id": "09960ed39dc51125", "dispositivo": "item 148", "trecho": "[fixture de teste] trecho", "conferido": false }
+      ]
+    },
+    {
+      "pergunta": "[fixture de teste] Pergunta sem trecho citado",
+      "resposta": "[fixture de teste] Resposta.",
+      "citacoes": [{ "dever_id": "d0d9b13f247409a5", "dispositivo": "item 108", "trecho": "  ", "conferido": true }]
+    }
+  ]
+}

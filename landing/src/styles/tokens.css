@@ -1,6 +1,16 @@
 /* ÚNICO lugar com cor, fonte, raio, borda, sombra e tempo de animação do site.
    Mudou a identidade? Mude só aqui. Guia: docs/IDENTIDADE_VISUAL.md.
    Tema alternativo para teste: acrescente ?tema=alternativo à URL (bloco [data-tema] no fim). */
+
+/* Só o subconjunto latin da Inter Tight (o português cabe nele); o pacote inteiro declara 7.
+   O prerender (scripts/prerender.mjs) pré-carrega este arquivo. */
+@font-face {
+  font-family: "Inter Tight Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../../node_modules/@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2") format("woff2-variations");
+}
 :root {
   --cor-fundo: #ffffff;
   --cor-texto: #111111;
@@ -17,6 +27,13 @@
   --cor-barra-media: #555555;
   --cor-barra-reducao: #c8261a;
   --cor-trilho: #eeeeee;
+  /* Status (sistemas da demo): fundo pastel + texto escuro, sempre com o rótulo escrito ao lado. */
+  --cor-status-ativo-fundo: #e3f4e6;
+  --cor-status-ativo-texto: #14532d;
+  --cor-status-pendente-fundo: #fdf3c4;
+  --cor-status-pendente-texto: #5c4400;
+  --cor-status-desativado-fundo: #fde4e1;
+  --cor-status-desativado-texto: #8a1c12;
 
   --fonte-base: "Inter Tight Variable", "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --tamanho-numero: clamp(51px, 6.4vw, 77px);
@@ -24,6 +41,7 @@
   --tamanho-data-executiva: 38px;
 
   --raio: 6px;
+  --raio-card: 5px; /* cards, quadros e contêineres da executiva e do plano (Tailwind: rounded-card) */
   --raio-ponto: 50%;
   --borda-forte: 2px;
   --borda-titulo: 3px;

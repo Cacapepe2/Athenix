@@ -11,9 +11,9 @@ export const contact = {
 export const nav = {
   tagline: 'Inteligência regulatória',
   links: [
-    { href: '#negocio', label: 'O negócio' },
+    { href: '#como-funciona', label: 'Como funciona' },
     { href: '#desafio', label: 'O desafio' },
-    { href: '#da-norma-a-acao', label: 'Como funciona' },
+    { href: '#da-norma-a-acao', label: 'Na prática' },
     { href: '#demonstracao', label: 'Demonstração' },
     { href: '#abordagem', label: 'Abordagem' },
     { href: '#para-quem', label: 'Para quem' },
@@ -22,66 +22,53 @@ export const nav = {
 }
 
 export const hero = {
-  eyebrow: 'Inteligência regulatória para o setor elétrico',
-  // Frase curta do posicionamento (docs/POSICIONAMENTO.md), em três linhas.
-  titleLines: ['Quanto cada mudança regulatória', 'pode custar à sua empresa,', 'e o que priorizar.'],
+  eyebrow: 'Plano de ação regulatório para distribuidoras de energia',
+  titleLines: ['Da norma da ANEEL', 'ao plano de ação', 'da sua distribuidora.'],
+  // O que faz, numa frase (texto direto para quem lê e para buscadores).
   subtitle:
-    'A Athenix estima, para cada obrigação de uma norma da ANEEL, a faixa de impacto em reais e o prazo, com premissas visíveis, nível de confiança e o trecho exato da fonte. Assim, quem decide sabe o que fazer primeiro.',
-  primary: { href: '/demo/executivo', label: 'Ver demonstração' },
-  secondary: { href: '#contato', label: 'Conversar sobre um piloto' },
+    'Lê uma norma da ANEEL e devolve o plano de ação: o que a distribuidora deve fazer, qual área, até quando e quanto pode custar não fazer, com o trecho exato da norma.',
+  audience: 'Para distribuidoras de energia: equipes de Regulação e Compliance.',
+  primary: { href: '/demo/inicio', label: 'Ver demonstração' },
+  secondary: { href: '/demo', label: 'Abrir o plano completo' },
   status: 'Iniciativa em validação · MVP em desenvolvimento',
-  principles: [
-    'Cada número com premissa, confiança e fonte',
-    'Rastreável até o trecho da norma',
-    'Revisão humana antes de qualquer conclusão',
+  // Números do README (seção Qualidade): 15,5 s medidos na RN 1.137; 608 testes do motor + 127 do site.
+  proof: [
+    '147 obrigações da RN 1.137 em menos de 20 s (15,5 s medidos)',
+    '536 de 536 citações conferidas no arquivo oficial',
+    'Mais de 700 testes automáticos',
   ],
 }
 
-// Resumo de negócio (apresentação de empreendedorismo). Cada item aponta para a seção que o aprofunda.
+// Logo depois do topo: como funciona, por que não é só um chat de IA e quem já ouvimos.
 export const business = {
-  eyebrow: 'O negócio em resumo',
-  title: 'A Athenix em seis respostas.',
-  intro: 'A tese do negócio, de forma direta. Cada resposta é aprofundada ao longo da página.',
-  note: 'Iniciativa em validação: as respostas descrevem hipóteses e direção, não resultados comprovados.',
-  more: 'Ver detalhes',
-  items: [
+  eyebrow: 'Como funciona',
+  title: 'Da norma ao plano, em 3 passos.',
+  intro: 'Do arquivo oficial às tarefas de cada área, sem perder a ligação com o texto da norma.',
+  steps: [
     {
-      question: 'Qual o problema e a oportunidade?',
-      answer:
-        'Normas da ANEEL mudam com frequência e cada mudança pode gerar obrigações, prazos e multas. Saber o que cada uma pode custar exige leitura especializada e cálculo manual.',
-      href: '#desafio',
+      title: 'A norma oficial entra',
+      text: 'O PDF ou a página oficial da ANEEL ou do Diário Oficial, guardado sem alteração e com a origem registrada.',
     },
     {
-      question: 'Qual necessidade queremos resolver?',
-      answer:
-        'Saber quanto cada mudança regulatória pode custar à empresa e o que priorizar, com cada estimativa ligada ao trecho da fonte.',
-      href: '#da-norma-a-acao',
+      title: 'Saem os deveres, com prazo, área e trecho',
+      text: 'Cada dever da distribuidora vem com o prazo, a área responsável e o trecho exato da norma que o sustenta.',
     },
     {
-      question: 'Quem é o público-alvo?',
-      answer:
-        'Quem usa: Assuntos Regulatórios. Quem decide e compra: gerência ou diretoria de Regulação, Compliance ou Riscos.',
-      href: '#para-quem',
-    },
-    {
-      question: 'Quem são os potenciais clientes?',
-      answer:
-        'Distribuidoras e transmissoras de energia no Brasil. Outros setores regulados são possibilidade futura, condicionada à validação.',
-      href: '#potenciais-clientes',
-    },
-    {
-      question: 'Por que o problema importa?',
-      answer:
-        'Uma obrigação não percebida pode virar multa, retrabalho e atraso. Sem estimativa, a priorização depende de intuição.',
-      href: '#por-que-importa',
-    },
-    {
-      question: 'Qual é a oportunidade de negócio?',
-      answer:
-        'Uma plataforma B2B de uso recorrente, começando pelo setor elétrico. A disposição a pagar ainda está em validação: não há piloto pago até agora.',
-      href: '#oportunidade',
+      title: 'Vira plano e tarefas por área',
+      text: 'O que vence primeiro, quanto pode custar não fazer pela tabela de multas da ANEEL (REN 846) e o que guardar como prova, com tarefas por área.',
     },
   ],
+  whyTitle: 'Por que não é só jogar no ChatGPT',
+  why: [
+    { title: 'Mesma resposta sempre', text: 'Regras determinísticas fazem a leitura, os prazos e o cálculo: a mesma norma dá o mesmo plano.' },
+    { title: 'Citação conferida', text: 'Cada trecho citado é conferido no texto do arquivo oficial da norma.' },
+    { title: 'IA sempre marcada', text: 'Onde a regra não alcança, a sugestão da IA aparece identificada e aguarda revisão humana.' },
+  ],
+  proofTitle: 'Quem já ouvimos',
+  proof: 'Ouvimos 9 profissionais do setor elétrico e entrevistamos gestores de regulação.',
+  quote: 'Acompanhar as normas é fácil. O difícil é implementar na rotina gerencial da empresa.',
+  quoteBy: 'gestor de regulação de uma grande distribuidora',
+  note: 'Iniciativa em validação: ainda sem piloto pago nem revisão jurídica humana. Não constitui parecer jurídico.',
 }
 
 export const challenge = {
@@ -143,7 +130,7 @@ export const story = {
     },
     {
       title: 'Impacto e prioridade',
-      text: 'Faixa de impacto em reais por obrigação, com premissas, confiança e fonte (REN 846 e Lei 9.427), e a ordem do que fazer primeiro.',
+      text: 'Faixa de impacto em reais por obrigação, com premissas, confiança e fonte (tabela de multas da ANEEL, REN 846, e Lei 9.427), e a ordem do que fazer primeiro.',
     },
   ],
 }

@@ -1,0 +1,5 @@
+# Todo rastreador é bem-vindo, inclusive os de IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://athenix-two.vercel.app/sitemap.xml

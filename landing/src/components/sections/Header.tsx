@@ -42,7 +42,7 @@ export function Header() {
         Pular para o conteúdo
       </a>
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
-        <a href="#topo" className="flex items-center gap-4" aria-label="Athenix, voltar ao início">
+        <a href="#topo" className="flex min-h-11 items-center gap-4" aria-label="Athenix, voltar ao início">
           <Logo tone={dark ? 'light' : 'dark'} />
           <span aria-hidden="true" className={`hidden h-6 w-px xl:block ${dark ? 'bg-ivory/20' : 'bg-obsidian/15'}`} />
           <span className={`hidden text-[0.8rem] xl:block ${dark ? 'text-ivory/60' : 'text-ink-soft'}`}>{nav.tagline}</span>
