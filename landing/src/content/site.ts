@@ -31,11 +31,11 @@ export const hero = {
   primary: { href: '/demo/inicio', label: 'Ver demonstração' },
   secondary: { href: '/demo', label: 'Abrir o plano completo' },
   status: 'Iniciativa em validação · MVP em desenvolvimento',
-  // Números do README (seção Qualidade): 15,5 s medidos na RN 1.137; 608 testes do motor + 127 do site.
+  // Mesmos escopos do README e llms.txt; tempo do motor local, não do upload na nuvem.
   proof: [
-    '147 obrigações da distribuidora na RN 1.137 em menos de 20 s (15,5 s medidos)',
-    '536 de 536 citações conferidas no arquivo oficial',
-    'Mais de 700 testes automáticos',
+    '147 obrigações da RN 1.137 no motor local (15,5 s medidos)',
+    '588 de 588 citações conferidas nas três normas',
+    '655 testes Python coletados e 152 testes do site',
   ],
 }
 
