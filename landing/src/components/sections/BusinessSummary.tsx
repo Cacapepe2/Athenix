@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { FileText, ListChecks, UsersRound } from 'lucide-react'
+import { ExternalLink, FileText, ListChecks, UsersRound } from 'lucide-react'
 import { business } from '../../content/site'
 import { Eyebrow, MaskedTitle, Reveal } from '../ui/Reveal'
 
@@ -62,6 +62,9 @@ export function BusinessSummary() {
           <figure>
             <h3 className="font-display text-[1.6rem] leading-tight text-obsidian">{business.proofTitle}</h3>
             <p className="mt-5 text-[0.95rem] leading-relaxed text-ink-soft">{business.proof}</p>
+            <a href={business.proofForm} target="_blank" rel="noopener noreferrer" className="botao mt-3 max-w-full whitespace-normal text-left">
+              Ver formulário da pesquisa <ExternalLink aria-hidden="true" className="h-4 w-4 shrink-0" />
+            </a>
             <blockquote className="font-display mt-5 border-l-2 border-slate-blue pl-4 text-[1.3rem] leading-snug text-obsidian">
               “{business.quote}”
             </blockquote>

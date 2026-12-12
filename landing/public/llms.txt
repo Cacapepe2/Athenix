@@ -18,7 +18,7 @@ Regras determinísticas fazem a extração, os prazos e o cálculo: a mesma norm
 
 ## Números
 
-- 147 obrigações da RN 1.137 em menos de 20 s (15,5 s medidos, mediana de 3).
+- 147 obrigações da distribuidora na RN 1.137 em menos de 20 s (15,5 s medidos, mediana de 3).
 - REN 1.174: 59 deveres da distribuidora e mais 12 condicionais (só valem se a condição ocorrer).
 - REN 1.176 (Encargo Complementar de Recursos), publicada no Diário Oficial em 23/11/2026, processada pelo modo palco: 21 deveres; 616 s com as sugestões da IA a frio e 20,8 s com cache, sem nova chamada.
 - 588 de 588 citações conferidas no arquivo oficial (RN 1.137: 228; REN 1.174: 308; REN 1.176: 52).
@@ -28,11 +28,13 @@ Regras determinísticas fazem a extração, os prazos e o cálculo: a mesma norm
 
 - Seu caminho nesta norma: passo a passo por dever, com área e prova a guardar, ancorado num trecho literal (sugestão da IA, aguarda revisão humana).
 - Perguntas frequentes por norma, cada resposta com a citação literal conferida.
-- Radar das Resoluções Normativas da ANEEL no Diário Oficial (Seção 1, via INLABS), com as já processadas marcadas.
+- Radar das Resoluções Normativas da ANEEL no Diário Oficial (Seção 1, via INLABS), com as já processadas marcadas. A equipe seleciona as normas para análise.
 
 ## Quem já ouvimos
 
-Ouvimos profissionais do setor elétrico e entrevistamos gestores de regulação. "Acompanhar as normas é fácil. O difícil é implementar na rotina gerencial da empresa." (gestor de regulação de uma grande distribuidora)
+Ouvimos 10 profissionais do setor elétrico por formulário e entrevistamos gestores de regulação. [Ver formulário da pesquisa sobre gestão regulatória](https://docs.google.com/forms/d/e/1FAIpQLScG1jqMfHOvkywLxEeJWpl1QgDZzzQ5foNU1cn6xrNDLKr2lw/viewform)
+
+"Acompanhar as normas é fácil. O difícil é implementar na rotina gerencial da empresa." (gestor de regulação de uma grande distribuidora)
 
 ## Links
 
