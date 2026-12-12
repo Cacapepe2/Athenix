@@ -232,6 +232,14 @@
   border-color: var(--cor-destaque-texto);
   color: var(--cor-texto-invertido);
 }
+.botao-remover {
+  color: var(--cor-destaque-texto);
+  border-color: currentColor;
+  background: color-mix(in srgb, var(--cor-destaque) 8%, white);
+}
+.botao-remover:hover {
+  background: color-mix(in srgb, var(--cor-destaque) 15%, white);
+}
 .botao-limpar {
   display: inline-flex;
   min-height: 32px;
