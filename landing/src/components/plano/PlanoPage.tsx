@@ -178,9 +178,9 @@ export function PlanoPage() {
   ]
 
   return <LayoutDemo atual="plano"><RespostasProvider norma={normaDaUrl()}><Cenario.Provider value={{ sim, modo, relatorio: () => setImprimindo(true) }}>
-    {itemUnico ? <ItemUnico o={itemUnico} /> : <div className="mx-auto max-w-[1440px] px-4 pt-6 sm:px-8 sm:pt-10 xl:grid xl:grid-cols-[256px_minmax(0,1fr)] xl:items-start xl:gap-10 print:block">
+    {itemUnico ? <ItemUnico o={itemUnico} /> : <div className="mx-auto max-w-[1440px] px-4 sm:px-8">
     <MenuLateral grupos={menu} />
-    <main id="plano" className={`min-w-0 space-y-14 pt-6 pb-8 md:pb-28 xl:pt-0 print:pb-10 ${soDiagnostico ? 'so-diagnostico' : ''} ${imprimindo ? 'so-relatorio' : ''}`}>
+    <main id="plano" className={`min-w-0 space-y-14 pt-6 pb-8 md:pb-28 print:pb-10 ${soDiagnostico ? 'so-diagnostico' : ''} ${imprimindo ? 'so-relatorio' : ''}`}>
       <section id="visao-geral" aria-labelledby="titulo-plano" className="space-y-6">
         <p className={kicker}>Plano de ação gerado pelo Athenix a partir do texto oficial da {ROTULO_NORMA} · {plano.perfil.rotulo.toLowerCase()} (não é empresa real) · valores ilustrativos</p>
         <Porte setSim={setSim} />
