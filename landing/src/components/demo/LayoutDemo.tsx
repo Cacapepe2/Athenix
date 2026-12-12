@@ -4,6 +4,7 @@ import { LogoMark } from '../ui/Logo'
 import { armazemDoNavegador } from '../../content/respostas'
 import { normaDaUrl, planos, type NormaId } from '../../content/plano'
 import { NORMAS, tituloCurto, urlDetalhe } from '../../content/executivo'
+import { useCarregarPlanos } from '../../content/carregar-planos'
 import { buscarNaNorma } from '../../content/busca'
 
 export type PaginaDemo = 'inicio' | 'executivo' | 'plano'
@@ -96,14 +97,16 @@ function BuscarNaNorma() {
   const [norma, setNorma] = useState<NormaId>(normaDaUrl)
   const [termo, setTermo] = useState('')
   const achados = useMemo(() => buscarNaNorma(planos[norma].obrigacoes, termo), [norma, termo])
+  const { aviso, depois } = useCarregarPlanos()
   return <div className="flex flex-col gap-3 text-[15px]">
     <p className="text-sm font-semibold text-bronze-deep">Busca no texto, sem IA</p>
     <label className="flex flex-col gap-1 font-semibold">Norma
-      <select value={norma} onChange={(e) => setNorma(e.target.value as NormaId)} className="cartao min-h-11 bg-white px-3 font-normal">
+      <select value={norma} onChange={(e) => { const n = e.target.value as NormaId; depois([n], () => setNorma(n)) }} className="cartao min-h-11 bg-white px-3 font-normal">
         {NORMAS.map((n) => <option key={n.id} value={n.id}>{n.rotulo}</option>)}
       </select>
     </label>
     <label className="flex flex-col gap-1 font-semibold">Palavras<input type="search" value={termo} onChange={(e) => setTermo(e.target.value)} className="cartao min-h-11 px-3 font-normal" /></label>
+    <p role="status" className={aviso ? 'text-sm font-semibold' : 'sr-only'}>{aviso}</p>
     <p role="status" className="text-sm">{termo.trim() && !achados.length ? 'Nenhum dever com essas palavras.' : achados.length ? `${achados.length} ${achados.length === 1 ? 'dever mais próximo' : 'deveres mais próximos'}` : ''}</p>
     {!!achados.length && <ol className="flex flex-col gap-3">
       {achados.map((o) => <li key={o.id} className="border-t border-line pt-3">

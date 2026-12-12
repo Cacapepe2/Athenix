@@ -10,6 +10,7 @@ import { useHoje } from '../../hooks/useHoje'
 import { useFeitas } from '../plano/Caminho'
 import { ondeEstou, ordenarRota } from '../../content/rota'
 import { textoDeveresCriados } from '../../content/comparacao'
+import { useCarregarPlanos } from '../../content/carregar-planos'
 import { brlCurto, dataBR, normaDaUrl, pct, textoVencidas, type NormaId, type Simulacao } from '../../content/plano'
 
 // Visão executiva (/demo/executivo): três números e até cinco blocos clicáveis. Muito pouco texto; o resto
@@ -57,7 +58,9 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
   const pr = prontidao(p, respostas, sim, MODO) // o quarto número só aparece depois de marcar provas no plano
   const grande = pr.algumaMarcada ? GRANDE_4 : GRANDE
 
-  const trocarNorma = (id: NormaId) => {
+  const { aviso, depois } = useCarregarPlanos()
+  // O plano da outra norma chega sob demanda: a tela só troca depois de carregado.
+  const trocarNorma = (id: NormaId) => depois([id], () => {
     setNormaId(id)
     setAberto(null)
     setUltimo(null)
@@ -65,7 +68,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
     if (id === NORMA_PADRAO) q.delete('norma')
     else q.set('norma', id)
     history.replaceState(history.state, '', `${location.pathname}${q.size ? `?${q}` : ''}${location.hash}`)
-  }
+  })
   const alternar = (id: string) => {
     setAberto(aberto === id ? null : id)
     setUltimo(id)
@@ -81,6 +84,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
         <div role="group" aria-label="Norma" className="flex">
           {NORMAS.map((x) => <button key={x.id} type="button" className="seg" aria-pressed={normaId === x.id} onClick={() => trocarNorma(x.id)}>{x.rotulo.replace('/2025', '').replace('/2026', '')}</button>)}
         </div>
+        <span role="status" className={aviso ? 'text-sm font-semibold' : 'sr-only'}>{aviso}</span>
         <div role="group" aria-label="Porte da distribuidora (receita operacional líquida anual)" className="flex">
           {p.simulador.faixas.map((x) => <button key={x.id} type="button" className="seg" aria-pressed={faixa.id === x.id} onClick={() => setPorteId(x.id)}>R$ {x.base / 1e9} bi</button>)}
         </div>

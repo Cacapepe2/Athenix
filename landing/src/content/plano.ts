@@ -1,9 +1,8 @@
 // Plano de ação da RN ANEEL 1.137/2025 para uma distribuidora ilustrativa. Dados gerados por
 // scripts/exportar_plano_demo.py a partir do produto (athenix/plano.py): nenhum número é digitado aqui.
 // Interpretações da IA vêm de um cache revisável, aparecem marcadas e nunca entram no cálculo.
-import dados1137 from './plano-rn1137.json' with { type: 'json' }
 import type { RascunhoAneel } from './rascunhos-aneel.ts'
-import dados1174 from './plano-ren1174.json' with { type: 'json' }
+import { aoRegistrar, brutos, detalhes, NORMA_IDS } from './planos-dados.ts'
 import { hojeISO } from './datas.ts'
 import { planoEm } from './referencia.ts'
 
@@ -254,11 +253,20 @@ export interface PlanoDados {
   }
 }
 
-/** Os dois planos, gerados pelo mesmo comando (python -m athenix processar). */
 /** A data de referência desta renderização (uma só): situação, dias e textos de prazo são recalculados a partir dela. */
 export const HOJE = hojeISO()
-export const planos = { rn1137: planoEm(dados1137 as unknown as PlanoDados, HOJE), ren1174: planoEm(dados1174 as unknown as PlanoDados, HOJE) }
-export type NormaId = keyof typeof planos
+export type NormaId = (typeof NORMA_IDS)[number]
+/** Os planos, gerados pelo mesmo comando (python -m athenix processar). Só os já carregados (planos-dados.ts):
+ *  no navegador, a norma da página antes do render e as outras quando a tela pede (carregar-planos.ts). */
+export const planos = {} as Record<NormaId, PlanoDados>
+const preparar = () => {
+  for (const id of NORMA_IDS) {
+    if (brutos[id] && !planos[id]) planos[id] = planoEm(brutos[id] as PlanoDados, HOJE)
+    if (detalhes[id] && planos[id]) Object.assign(planos[id], detalhes[id])
+  }
+}
+preparar()
+aoRegistrar(preparar)
 /** Norma da página completa: ?norma=ren1174 na URL do navegador; sem parâmetro (e no build), a RN 1.137. */
 export function normaDaUrl(): NormaId {
   try {

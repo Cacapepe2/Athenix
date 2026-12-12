@@ -4,6 +4,7 @@ import { LinkFonte } from '../ui/LinkFonte'
 import { NORMAS, idDaObrigacao, prazoCurto, tituloCurto } from '../../content/executivo'
 import { normaDaUrl, plano, planos, type NormaId, type Obrigacao } from '../../content/plano'
 import { armazemDoNavegador } from '../../content/respostas'
+import { carregarPlanos } from '../../content/carregar-planos'
 import { carregarFeitas, conteudoDoPasso, diferencaRota, ondeEstou, ordenarRota, REGRA_ROTA, salvarFeitas, TAMANHO_ROTA, type Gps } from '../../content/rota'
 
 // GPS da norma (gps-<slug>.json): opcional; o build não quebra sem ele e o conteúdo aparece quando for publicado.
@@ -39,7 +40,8 @@ export function Caminho() {
       // Trocou de norma: a rota inteira é outra (quem saiu é da norma anterior, com o nome dela).
       const d = antes.norma === norma ? diferencaRota(antes.ids, agora.ids) : { entraram: agora.ids, sairam: antes.ids }
       const titulos = (n: NormaId, xs: string[]) => xs.flatMap((id) => { const o = planos[n]?.obrigacoes.find((x) => x.id === id); return o ? [`${tituloCurto(o)}${n === norma ? '' : ` (${rotuloCurto(n)})`}`] : [] })
-      if (d.entraram.length || d.sairam.length) setMudanca({ entraram: titulos(norma, d.entraram), sairam: titulos(antes.norma, d.sairam) })
+      // Os nomes de quem saiu podem ser de uma norma ainda não carregada nesta página.
+      if (d.entraram.length || d.sairam.length) void carregarPlanos([antes.norma]).catch(() => {}).then(() => setMudanca({ entraram: titulos(norma, d.entraram), sairam: titulos(antes.norma, d.sairam) }))
     }
     anterior.current = agora
     try { sessionStorage.setItem(CHAVE_ULTIMA, JSON.stringify(agora)) } catch { /* idem */ }

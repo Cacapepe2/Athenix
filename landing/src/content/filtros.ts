@@ -1,7 +1,7 @@
 // Filtros do plano completo (/demo): norma, situação, gravidade e enquadramento. Ficam na URL
 // (?norma=…&situacao=…) para o link ser compartilhável. Lógica pura, testada em filtros.test.ts.
 import { NORMAS, NORMA_PADRAO, top5, type LinhaTop5 } from './executivo.ts'
-import { HOJE, SIM_INICIAL, planos, type Modo, type NormaId, type Simulacao } from './plano.ts'
+import { HOJE, SIM_INICIAL, plano, type Modo, type NormaId, type Simulacao } from './plano.ts'
 
 export type FiltroNorma = 'todas' | NormaId
 export type FiltroSituacao = 'todas' | 'vencida' | 'a-vencer' | 'recorrente' | 'sem-prazo'
@@ -28,7 +28,8 @@ export const OPCOES: { chave: keyof Filtros; titulo: string; opcoes: { valor: st
   { chave: 'situacao', titulo: 'Situação', opcoes: [{ valor: 'vencida', rotulo: 'Vencida' }, { valor: 'a-vencer', rotulo: 'A vencer' }, { valor: 'recorrente', rotulo: 'Recorrente' }, { valor: 'sem-prazo', rotulo: 'Sem prazo fixo' }, { valor: 'todas', rotulo: 'Todas' }] },
   { chave: 'gravidade', titulo: 'Gravidade', opcoes: [{ valor: 'grave', rotulo: 'Grave' }, { valor: 'seria', rotulo: 'Séria' }, { valor: 'media', rotulo: 'Média' }, { valor: 'leve', rotulo: 'Leve' }, { valor: 'gravissima', rotulo: 'Gravíssima' }, { valor: 'a-enquadrar', rotulo: 'A enquadrar' }, { valor: 'todas', rotulo: 'Todas' }] },
   { chave: 'enquadramento', titulo: 'Enquadramento', opcoes: [{ valor: 'identificado', rotulo: 'Identificado no texto' }, { valor: 'sugerido', rotulo: 'Sugerido' }, { valor: 'todas', rotulo: 'Todas' }] },
-  { chave: 'area', titulo: 'Área (sugestão)', opcoes: [...planos.rn1137.analise.areas.lista.map((x) => ({ valor: x, rotulo: x })), { valor: 'todas', rotulo: 'Todas' }] },
+  // Mesma lista nas duas normas: vem do plano da página (o único sempre carregado).
+  { chave: 'area', titulo: 'Área (sugestão)', opcoes: [...plano.analise.areas.lista.map((x) => ({ valor: x, rotulo: x })), { valor: 'todas', rotulo: 'Todas' }] },
 ]
 
 const permitido = (chave: keyof Filtros, valor: string | null) => (valor && OPCOES.find((o) => o.chave === chave)!.opcoes.some((x) => x.valor === valor) ? valor : 'todas')
@@ -63,9 +64,9 @@ const GRAVIDADE: Record<string, FiltroGravidade> = { V: 'gravissima', IV: 'grave
 export const situacaoDoBloco = (b: LinhaTop5): FiltroSituacao => SITUACAO[b.situacaoPrazo]
 export const gravidadeDoBloco = (b: LinhaTop5): FiltroGravidade | 'outra' => (b.valor ? GRAVIDADE[b.valor.grupo] ?? 'outra' : 'a-enquadrar')
 
-/** Todas as obrigações das duas normas, já na ordem da executiva (vencidas, a vencer, maior valor). */
+/** Todas as obrigações das normas carregadas (no navegador, as que a tela pediu), já na ordem da executiva (vencidas, a vencer, maior valor). */
 export function blocosDoPlano(s: Simulacao | null, modo: Modo, hoje?: string): BlocoPlano[] {
-  return NORMAS.flatMap((n) => top5(n.id, s, modo, n.dados.obrigacoes.length, hoje).map((l) => ({ ...l, norma: n.id, normaRotulo: n.rotulo })))
+  return NORMAS.filter((n) => n.dados).flatMap((n) => top5(n.id, s, modo, n.dados.obrigacoes.length, hoje).map((l) => ({ ...l, norma: n.id, normaRotulo: n.rotulo })))
 }
 
 /** Denominador do "Mostrando N de M": as obrigações da norma escolhida no filtro (todas, se "Todas"). */

@@ -20,7 +20,7 @@ function baixar(nome: string, conteudo: string, tipo: string) {
 }
 const slug = (t: string) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
-export function BlocosObrigacoes({ todos, filtros, mudar }: { todos: BlocoPlano[]; filtros: Filtros; mudar: (f: Filtros) => void }) {
+export function BlocosObrigacoes({ todos, filtros, mudar, aviso = '' }: { todos: BlocoPlano[]; filtros: Filtros; mudar: (f: Filtros) => void; aviso?: string }) {
   const [aberto, setAberto] = useState<string | null>(null)
   const visiveis = useMemo(() => filtrar(todos, filtros), [todos, filtros])
   const naPagina = normaDaUrl()
@@ -30,6 +30,7 @@ export function BlocosObrigacoes({ todos, filtros, mudar }: { todos: BlocoPlano[
     <h2 id="titulo-obrigacoes" className="border-b-[length:var(--borda-titulo)] border-obsidian pb-3 text-[32px] leading-none font-bold ">Obrigações</h2>
       <div className="flex min-w-0 flex-col gap-3.5">
         {outra && <p className="border-[length:var(--borda-forte)] border-obsidian px-4 py-2.5 text-sm font-semibold">Mostrando obrigações da {dadosDa(outra).rotulo.replace('/2025', '').replace('/2026', '')}. O resto da página é da {dadosDa(naPagina).rotulo.replace('/2025', '').replace('/2026', '')} · <a href={urlPlanoCompleto(outra)} className="underline underline-offset-4 hover:text-acento">Ver a página da {dadosDa(outra).rotulo.replace('/2025', '').replace('/2026', '')} →</a></p>}
+        <p role="status" className={aviso ? 'text-sm font-semibold' : 'sr-only'}>{aviso}</p>
         <p className="text-sm" aria-live="polite">Mostrando <strong>{visiveis.length}</strong> de {totalDaNorma(todos, filtros)} obrigações · clique num bloco para abrir · dias contados até {dataBR(HOJE)}</p>
         <div className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
           {visiveis.map((b) => <Bloco key={`${b.norma}-${b.id}`} b={b} aberta={aberto === `${b.norma}-${b.id}`} alternar={() => setAberto(aberto === `${b.norma}-${b.id}` ? null : `${b.norma}-${b.id}`)} />)}
@@ -39,7 +40,7 @@ export function BlocosObrigacoes({ todos, filtros, mudar }: { todos: BlocoPlano[
           <span className="text-[13px] font-bold">Quem faz o quê</span>
           <div className="flex flex-wrap gap-2">
             <button type="button" className="botao" onClick={() => baixar(`tarefas-${filtros.area === 'todas' ? 'todas-as-areas' : slug(filtros.area)}.csv`, `﻿${tarefasCsv(visiveis, filtros.area === 'todas' ? null : filtros.area)}`, 'text/csv;charset=utf-8')}>Baixar tarefas da área (CSV)</button>
-            <button type="button" className="botao" onClick={() => baixar('prazos-athenix.ics', calendarioIcs(NORMAS.map((n) => ({ norma: n.id, vigencia: n.dados.norma.vigencia, blocos: visiveis.filter((b) => b.norma === n.id), trechos: Object.fromEntries(n.dados.obrigacoes.map((o) => [o.id, o.trecho ?? ''])) })), filtros.area === 'todas' ? null : filtros.area), 'text/calendar;charset=utf-8')}>Adicionar prazos ao calendário (.ics)</button>
+            <button type="button" className="botao" onClick={() => baixar('prazos-athenix.ics', calendarioIcs(NORMAS.filter((n) => n.dados).map((n) => ({ norma: n.id, vigencia: n.dados.norma.vigencia, blocos: visiveis.filter((b) => b.norma === n.id), trechos: Object.fromEntries(n.dados.obrigacoes.map((o) => [o.id, o.trecho ?? ''])) })), filtros.area === 'todas' ? null : filtros.area), 'text/calendar;charset=utf-8')}>Adicionar prazos ao calendário (.ics)</button>
           </div>
           <span className="text-xs">A área é sugestão: pela regra do tipo da obrigação ou, quando a regra não acha, “área sugerida (IA)”, marcada no CSV e no relatório. O arquivo sai só no seu navegador. Respeita os filtros do menu.</span>
         </div>

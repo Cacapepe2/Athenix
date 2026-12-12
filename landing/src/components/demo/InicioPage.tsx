@@ -5,6 +5,7 @@ import { FAQS, urlPerguntas } from '../plano/FaqNorma'
 import { useHoje } from '../../hooks/useHoje'
 import { dataBR, HOJE, SIM_INICIAL, type NormaId, type PlanoDados } from '../../content/plano'
 import { urlPlanoCompleto } from '../../content/executivo'
+import { brutos } from '../../content/planos-dados'
 import { blocosDoPlano } from '../../content/filtros'
 import { tarefasCsv } from '../../content/tarefas'
 import { armazemDoNavegador } from '../../content/respostas'
@@ -14,7 +15,8 @@ import { areasPendentes, classeDoStatus, filtrarRadar, iniciais, normasDaDemo, s
 // Os arquivos do gerador podem ainda não existir: o glob devolve {} e a página segue com o que há.
 const indice = Object.values(import.meta.glob<IndiceNormas>('../../content/normas-index.json', { eager: true, import: 'default' }))[0]
 const radar = Object.values(import.meta.glob<RadarInlabs>('../../content/radar-inlabs.json', { eager: true, import: 'default' }))[0]
-const NORMAS_DEMO = normasDaDemo(indice, import.meta.glob<PlanoDados>('../../content/plano-*.json', { eager: true, import: 'default' }))
+// Os plano-*.json chegam antes do render (main.tsx carrega todos nesta rota; no build, entry-server.tsx); ordem do glob.
+const NORMAS_DEMO = normasDaDemo(indice, Object.fromEntries(Object.entries(brutos as Record<string, PlanoDados>).sort(([a], [b]) => a.localeCompare(b))))
 
 const BOAS_VINDAS = 'Bem-vindo. Aqui você confere a conexão da Athenix com seus sistemas, as normas que acompanhamos para você, as que recomendamos, seu time e quem responde por cada área, e o que está em execução ou atrasado. A Visão executiva e o Plano completo estão no menu ao lado.'
 const mailto = `mailto:${contact.email}?subject=${encodeURIComponent(contact.subject)}`

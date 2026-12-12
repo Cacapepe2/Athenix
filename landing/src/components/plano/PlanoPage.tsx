@@ -14,6 +14,7 @@ import { FaqDaNorma } from './FaqNorma'
 import { FiltrosMenu } from './FiltrosMenu'
 import { blocosDoPlano, filtrar, filtrosDaUrl, filtrosIniciais, totalDaNorma, urlComFiltros, type Filtros } from '../../content/filtros'
 import { resumoComparacao } from '../../content/comparacao'
+import { normasDoFiltro, useCarregarPlanos, useDetalhe } from '../../content/carregar-planos'
 import { RespostasProvider, useRespostas } from './Respostas'
 import { Relatorio } from './Relatorio'
 import { ComparacaoAnterior } from './ComparacaoAnterior'
@@ -27,7 +28,7 @@ import { contagemDeEnquadramentos, destaqueDaNorma, idDaObrigacao, NORMAS, tabel
 import { rotuloDoGrupo } from '../../content/gravidade'
 import {
   brl, brlCurto, comAtenuantePct, csvPlano, dataBR, decisoesDaSemana, exposicaoTema, lacuna, lerReais, manchete, NOTA_ADVERTENCIA, HOJE, textoVencidas, textoVencidasComDetalhe, nomeDiag,
-  normaDaUrl, obrigacao, ordenarTemas, pct, plano, reaisDe, resumoDiagnostico, situacaoPrazo, SIM_INICIAL, textoFaixa,
+  normaDaUrl, obrigacao, ordenarTemas, pct, plano, planos, reaisDe, resumoDiagnostico, situacaoPrazo, SIM_INICIAL, textoFaixa,
   type Citacao, type OutroDispositivo, type Diagnostico, type Diagnosticos, type Exposicao, type Manchete, type Medida, type Modo, type Obrigacao, type Simulacao, type Situacao, type Tema,
 } from '../../content/plano'
 
@@ -106,13 +107,17 @@ export function PlanoPage() {
   const [itemUnico] = useState(() => { const id = typeof location !== 'undefined' ? new URLSearchParams(location.search).get('item') : null; return id ? plano.obrigacoes.find((o) => o.id === id) ?? null : null })
   const [geracao, setGeracao] = useState(0)
   const [filtros, setFiltros] = useState<Filtros>(() => (typeof location === 'undefined' ? filtrosIniciais(normaDaUrl()) : filtrosDaUrl(location.search)))
-  const blocos = useMemo(() => blocosDoPlano(sim, modo, HOJE), [sim, modo])
-  const mudarFiltros = (novo: Filtros) => {
+  const carregadas = Object.keys(planos).length
+  // `carregadas`: refaz quando chega o plano de outra norma.
+  const blocos = useMemo(() => blocosDoPlano(sim, modo, HOJE), [sim, modo, carregadas])
+  const { aviso, depois } = useCarregarPlanos()
+  // "Todas" ou outra norma no filtro: carrega o plano dela antes de trocar (main.tsx só trouxe o da página).
+  const mudarFiltros = (novo: Filtros) => depois(normasDoFiltro(novo.norma), () => {
     setFiltros(novo)
     history.replaceState(history.state, '', `${location.pathname}${urlComFiltros(location.search, novo)}${location.hash}`)
     // A lista muda de tamanho: volta ao começo da seção para o resultado ficar à vista.
     requestAnimationFrame(() => document.getElementById('obrigacoes')?.scrollIntoView({ block: 'start', behavior: 'instant' }))
-  }
+  })
   const [soDiagnostico, setSoDiagnostico] = useState(false)
   const [imprimindo, setImprimindo] = useState(() => typeof location !== 'undefined' && new URLSearchParams(location.search).has('relatorio'))
   const fimRelatorio = useCallback(() => {
@@ -237,7 +242,7 @@ export function PlanoPage() {
 
       <Caminho />
 
-      <BlocosObrigacoes todos={blocos} filtros={filtros} mudar={mudarFiltros} />
+      <BlocosObrigacoes todos={blocos} filtros={filtros} mudar={mudarFiltros} aviso={aviso} />
 
       <Prontidao sim={sim} modo={modo} />
 
@@ -701,6 +706,7 @@ function ItemObrigacao({ o, nivel = 5 }: { o: Obrigacao; nivel?: 2 | 5 }) {
 
 function PorQue({ o, nivel }: { o: Obrigacao; nivel: 2 | 3 | 4 | 5 }) {
   const H = `h${nivel}` as const
+  const espera = useDetalhe() // rascunhos à ANEEL: pedaço de detalhe do plano, pedido ao abrir o dever
   const rascunhos = rascunhosDoItem(plano.rascunhos_aneel, o.id)
   return <div className="mt-4 space-y-4 text-sm leading-relaxed">
       <ComparacaoAnterior o={o} />
@@ -722,7 +728,7 @@ function PorQue({ o, nivel }: { o: Obrigacao; nivel: 2 | 3 | 4 | 5 }) {
         {o.marco?.trecho && <blockquote className="mt-2 border-l-2 border-bronze bg-ivory p-3"><strong><LinkFonte sha256={plano.norma.sha256} trecho={o.marco.trecho}>{o.marco.dispositivo}</LinkFonte></strong> · “{o.marco.trecho}”</blockquote>}</div>
       {o.premissas.length > 0 && <div><H className="font-semibold">Premissas da faixa</H><ul className="list-disc space-y-1 pl-5">{o.premissas.map((p) => <li key={p}>{p}</li>)}</ul></div>}
       {o.evidencias.length > 0 && <div><H className="font-semibold">Como provar <Tag kind="review" label="Sugestão" /></H><ul className="list-disc space-y-1 pl-5">{o.evidencias.map((e) => <li key={e.id}>{plano.evidencias[e.id]}: <span className="text-ink-soft">“…{e.trecho}…”</span></li>)}</ul></div>}
-      {rascunhos.length > 0 && <details className="border border-line p-3"><summary className="flex min-h-11 cursor-pointer items-center font-semibold">Rascunho de pergunta à ANEEL ({rascunhos.length})</summary><div className="mt-3"><RascunhosAneel rascunhos={rascunhos} /></div></details>}
+      {espera ? <p role="status" className="text-xs text-ink-soft">{espera}</p> : rascunhos.length > 0 && <details className="border border-line p-3"><summary className="flex min-h-11 cursor-pointer items-center font-semibold">Rascunho de pergunta à ANEEL ({rascunhos.length})</summary><div className="mt-3"><RascunhosAneel rascunhos={rascunhos} /></div></details>}
       <p className="text-xs text-ink-soft">Tema: {o.motivo_tema}.</p>
     </div>
 }

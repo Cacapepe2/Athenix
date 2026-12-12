@@ -6,18 +6,21 @@ import { ABERTURA_PERGUNTAS } from '../../content/perguntas'
 import type { Diagnosticos, Modo, Simulacao } from '../../content/plano'
 import { useRespostas } from './Respostas'
 import { RascunhosAneel } from './RascunhosAneel'
+import { useDetalhe } from '../../content/carregar-planos'
 
 // Relatório de trabalho para imprimir ou salvar em PDF (A4). Fica fora da tela e só existe enquanto imprime:
 // o botão "Baixar meu relatório" monta, abre a impressão e desmonta. Nada sai do navegador.
 export function Relatorio({ ativo, fim, diag, sim, modo }: { ativo: boolean; fim: () => void; diag: Diagnosticos; sim: Simulacao | null; modo: Modo }) {
   const { respostas, revisoes } = useRespostas()
+  const carregando = useDetalhe(ativo) // rascunhos à ANEEL: pedaço de detalhe do plano
   useEffect(() => {
-    if (!ativo) return
+    if (!ativo || carregando) return // imprime só depois do detalhe carregado
     const espera = setTimeout(() => window.print(), 300) // dá tempo de as respostas do navegador carregarem
     window.addEventListener('afterprint', fim)
     return () => { clearTimeout(espera); window.removeEventListener('afterprint', fim) }
-  }, [ativo, fim])
+  }, [ativo, carregando, fim])
   if (!ativo) return null
+  if (carregando) return <p role="status" className="px-4 text-sm print:hidden">{carregando}</p>
   const r = montarRelatorio({ sim, modo, diag, respostas, revisoes })
   const vazio = !Object.values(respostas.jaFazemos).some(Boolean) && !Object.values(respostas.provas).some((p) => p.length) && !Object.keys(diag).length
   return <section id="relatorio" aria-label="Relatório de trabalho" className="relatorio">

@@ -11,6 +11,7 @@ import p1137 from '../../content/plano-rn1137.json' with { type: 'json' }
 test('FaqDaNorma renderiza a fixture: títulos, rótulo, citação, link do dever e JSON-LD', async () => {
   const vite = await createServer({ configFile: false, appType: 'custom', logLevel: 'silent', server: { middlewareMode: true, hmr: false } })
   try {
+    await vite.ssrLoadModule('/src/content/planos-ssr.ts') // registra os planos, como o entry-server.tsx
     const { FaqDaNorma } = await vite.ssrLoadModule('/src/components/plano/FaqNorma.tsx')
     const perguntas = perguntasExibiveis(fixture as FaqNorma, new Set(p1137.obrigacoes.map((o) => o.id)))
     const html = renderToString(createElement(FaqDaNorma, { norma: 'rn1137', dados: { rotulo: fixture.rotulo, perguntas } }))

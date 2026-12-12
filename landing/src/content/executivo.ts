@@ -9,12 +9,14 @@ import {
 } from './plano.ts'
 import { GRUPOS, rotuloDoGrupo, nomeDaGravidade, type Grupo } from './gravidade.ts'
 import { atualizar } from './datas.ts'
+import { NORMA_PADRAO as NORMA_PADRAO_DADOS } from './planos-dados.ts'
 
+// `dados` lido na hora: no navegador o plano de uma norma só existe depois de carregado (carregar-planos.ts).
 export const NORMAS: { id: NormaId; rotulo: string; resumo: string; dados: PlanoDados }[] = [
-  { id: 'rn1137', rotulo: 'RN 1.137/2025', resumo: 'eventos climáticos extremos', dados: planos.rn1137 },
-  { id: 'ren1174', rotulo: 'REN 1.174/2026', resumo: 'abertura do mercado livre de energia', dados: planos.ren1174 },
-]
-export const NORMA_PADRAO: NormaId = 'rn1137'
+  { id: 'rn1137' as const, rotulo: 'RN 1.137/2025', resumo: 'eventos climáticos extremos' },
+  { id: 'ren1174' as const, rotulo: 'REN 1.174/2026', resumo: 'abertura do mercado livre de energia' },
+].map((n) => ({ ...n, get dados() { return planos[n.id] } }))
+export const NORMA_PADRAO: NormaId = NORMA_PADRAO_DADOS
 export const norma = (id: NormaId) => NORMAS.find((n) => n.id === id)!
 
 /** Menos autos que isto e a referência por infração grave não é usada (cai para a referência geral). */

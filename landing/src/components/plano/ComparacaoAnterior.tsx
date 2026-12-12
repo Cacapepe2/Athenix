@@ -1,12 +1,15 @@
 import { plano, type Obrigacao } from '../../content/plano'
 import { fraseComparacao } from '../../content/comparacao'
 import { LinkFonte } from '../ui/LinkFonte'
+import { useDetalhe } from '../../content/carregar-planos'
 
 /** Uma frase sobre a origem da obrigação no PRODIST. Sem histórico: nada. A divergência entre fontes atuais continua à mostra. */
 export function ComparacaoAnterior({ o }: { o: Obrigacao }) {
   const c = plano.comparacao_anterior
   const r = c?.registros[o.id]
+  const espera = useDetalhe(!!r) // os trechos (c.itens) vêm no pedaço de detalhe do plano
   if (!c || !r) return null
+  if (espera) return <p role="status" className="text-sm text-ink-soft">{espera}</p>
   const item = c.itens[r.item]
   return <section aria-label="Comparação histórica" className="space-y-3 text-sm text-ink-soft">
     <p>{fraseComparacao(r.classe)}</p>
