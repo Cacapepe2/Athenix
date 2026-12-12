@@ -160,7 +160,7 @@ test('referência do setor: infração grave (Grupo IV, n = 10) quando o valor �
 test('destaque da norma: data, deveres identificados e quantos têm prazo, tudo dos dados', () => {
   const d = destaqueDaNorma(planos.ren1174)
   // 32 -> 31 com data: Art. 166, § 6º, I passa a condicional; a data de adequação permanece nos outros deveres.
-  assert.equal(d.texto, 'publicada em 04/11/2026 · 75 deveres identificados · 31 com prazo · 1 recorrente')
+  assert.equal(d.texto, 'publicada em 04/11/2026 · 59 deveres identificados · 23 com prazo · 1 recorrente')
   assert.equal(d.deveres, planos.ren1174.resumo.aplicaveis)
   assert.equal(d.comPrazo, planos.ren1174.obrigacoes.filter((o) => o.prazo.data).length)
   assert.match(destaqueDaNorma(planos.rn1137).texto, /^em vigor desde 30\/10\/2025 · 147 deveres identificados · \d+ com prazo · \d+ recorrentes?$/)
@@ -224,7 +224,7 @@ test('REN 1.174: a primeira reunião do grupo de trabalho (art. 12, § 11) não 
   assert.ok(!l.some((x) => /primeira reunião/i.test(x.frase)))
   // o próximo prazo é a vigência diferida do art. 18, II (02/02/2027); o art. 14, § 1º, II segue condicional
   assert.equal(prazos(p, DIA).proxima?.data, '2027-02-02')
-  assert.equal(p.resumo.aplicaveis, 75)  // 85 - 9 condicionais do sandbox - 1 condição de prazos opcionais.
+  assert.equal(p.resumo.aplicaveis, 59)  // 85 - 9 do sandbox - 1 de prazos opcionais - 16 da revisão do sujeito.
 })
 
 test('títulos com contexto: nada de título que comece por "Ser ", "Até " ou "Em até " no top 5', () => {
@@ -295,8 +295,8 @@ test('terceiro número: sem vencidas e sem prazo com data, "nenhum prazo a vence
   assert.equal(pz.vencidas, 0)
   // sem vencidas: o próximo marco da transição (art. 18, II) e a contagem por situação
   assert.deepEqual(pz.proximoMarco, { data: '2027-02-02', tipo: 'vigência' })
-  // 44: saíram 9 deveres condicionais em vigor; 6 artigos continuam inferidos (a confirmar).
-  assert.equal(textoContagem(pz.contagem!), '44 em vigor desde 04/11/2026 · 1 condicional · 1 recorrente')
+  // 36: saíram 9 deveres condicionais em vigor; 5 artigos continuam inferidos (a confirmar).
+  assert.equal(textoContagem(pz.contagem!), '36 em vigor desde 04/11/2026 · 1 condicional · 1 recorrente')
   // 14 -> 8 principais: cinco incisos de prazo e Art. 18 (vigência) não são deveres próprios; 11 detalhes permanecem.
   assert.deepEqual([prazos(planos.rn1137, DIA).vencidas, prazos(planos.rn1137, DIA).detalhes], [8, 11])
 })
@@ -320,13 +320,13 @@ test('REN 1.174, Art. 12 (grupo de trabalho): fora dos deveres, com nota; Art. 1
   for (const d of ['Art. 12, § 1º', 'Art. 12, § 5º', 'Art. 12, § 11']) assert.ok(p.outros_dispositivos.some((o) => o.dispositivo === d), d)
   assert.equal(p.notas_outros['Art. 12'], 'Grupo de trabalho sobre faturas, coordenado provisoriamente pela Abradee; primeira reunião até 03/01/2027 (§ 11).')
   assert.ok(p.obrigacoes.some((o) => o.dispositivo === 'Art. 13, § 1º' && /celebrado entre o consumidor parcialmente livre e a distribuidora/.test(o.trecho ?? '')))
-  assert.equal(p.resumo.aplicaveis, 75)
+  assert.equal(p.resumo.aplicaveis, 59)
 })
 
 test('deveres condicionais ficam visíveis com o caput, fora do top 5 e da exposição principal', () => {
   const p = planos.ren1174
   const condicionais = p.outros_dispositivos.filter((o) => o.natureza === 'dever_condicional')
-  assert.equal(condicionais.length, 10) // 9 do sandbox e 1 de prazos menores opcionais (Art. 166, § 6º, I).
+  assert.equal(condicionais.length, 12) // 9 do sandbox, 1 de prazos menores opcionais (Art. 166, § 6º, I) e 2 "se oferecer o serviço".
   const sandbox = condicionais.filter((o) => o.condicao?.dispositivo === 'Art. 11')
   assert.equal(sandbox.length, 9)
   assert.ok(sandbox.some((o) => o.dispositivo === 'Art. 11, inciso I'))
