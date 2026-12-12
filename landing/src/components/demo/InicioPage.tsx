@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
-import { Download, Paperclip, Search } from 'lucide-react'
+import { Download, Search } from 'lucide-react'
 import { LayoutDemo } from './LayoutDemo'
 import { FAQS, urlPerguntas } from '../plano/FaqNorma'
 import { useHoje } from '../../hooks/useHoje'
@@ -8,15 +8,13 @@ import { urlPlanoCompleto } from '../../content/executivo'
 import { blocosDoPlano } from '../../content/filtros'
 import { tarefasCsv } from '../../content/tarefas'
 import { armazemDoNavegador } from '../../content/respostas'
-import { contact } from '../../content/site'
+import { UploadNorma } from './UploadNorma'
 import { areasPendentes, classeDoStatus, filtrarRadar, iniciais, normasDaDemo, situacaoDaArea, SISTEMAS, statusGeral, TIME, type IndiceNormas, type RadarInlabs, type StatusGeral } from '../../content/inicio'
 
 // Os arquivos do gerador podem ainda não existir: o glob devolve {} e a página segue com o que há.
 const indice = Object.values(import.meta.glob<IndiceNormas>('../../content/normas-index.json', { eager: true, import: 'default' }))[0]
 const radar = Object.values(import.meta.glob<RadarInlabs>('../../content/radar-inlabs.json', { eager: true, import: 'default' }))[0]
 const NORMAS_DEMO = normasDaDemo(indice, import.meta.glob<PlanoDados>('../../content/plano-*.json', { eager: true, import: 'default' }))
-
-const mailto = `mailto:${contact.email}?subject=${encodeURIComponent(contact.subject)}`
 
 /** Estado guardado só no navegador (lido depois da montagem, para não quebrar a hidratação). */
 function useLocal<T>(chave: string, inicial: T): [T, (v: T) => void] {
@@ -33,7 +31,7 @@ function baixar(nome: string, conteudo: string, tipo: string) {
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 
-const AVISO_FICTICIO = 'Sistemas acoplados, datas de conexão, status e o time são exemplos para mostrar a interface: não há clientes nem integrações reais. Normas, deveres, prazos e áreas vêm do texto oficial das normas da ANEEL processado pelo Athenix. Nada do que você faz aqui é enviado.'
+const AVISO_FICTICIO = 'Sistemas acoplados, datas de conexão, status e o time são exemplos para mostrar a interface: não há clientes nem integrações reais. Normas, deveres, prazos e áreas vêm do texto oficial das normas da ANEEL processado pelo Athenix. O PDF anexado é enviado para processamento temporário; as demais marcações ficam no navegador.'
 const DADOS_REAIS = 'Dados reais do plano gerado a partir da norma oficial.'
 
 const Demonstracao = () => <span className="cartao px-2 py-0.5 text-sm font-semibold text-bronze-deep">Demonstração · dados fictícios</span>
@@ -142,18 +140,13 @@ export function InicioPage() {
 }
 
 function Acoes() {
-  const [anexo, setAnexo] = useState(false)
   const [lupa, setLupa] = useState(false)
   const [termo, setTermo] = useState('')
   return <div className="flex flex-col gap-3">
     <div className="flex flex-wrap gap-2">
-      <label className="botao focus-within:outline-3 focus-within:outline-offset-3 focus-within:outline-acento">
-        <Paperclip aria-hidden="true" className="h-4 w-4" />Anexar norma (PDF)
-        <input type="file" accept="application/pdf,.pdf" className="sr-only" onChange={(e) => setAnexo(!!e.currentTarget.files?.length)} />
-      </label>
+      <UploadNorma />
       {radar && <button type="button" className="botao" aria-expanded={lupa} aria-controls="radar" onClick={() => setLupa(!lupa)}><Search aria-hidden="true" className="h-4 w-4" />Buscar normas recentes</button>}
     </div>
-    {anexo && <p role="status" className="cartao p-3 text-sm">Processamento disponível na versão local. Envie a norma e devolvemos o plano. <a href={mailto} className="font-semibold underline underline-offset-4">Falar com o time ({contact.email})</a></p>}
     {radar && lupa && <div id="radar" className="cartao flex flex-col gap-3 p-4">
       <h3 className="text-base font-bold">Normas recentes da ANEEL no Diário Oficial que podemos acompanhar</h3>
       <label className="flex flex-col gap-1 text-sm font-semibold">Buscar por tipo, número ou ementa<input type="search" value={termo} onChange={(e) => setTermo(e.target.value)} className="cartao min-h-11 px-3 font-normal" /></label>

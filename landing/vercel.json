@@ -1,4 +1,11 @@
 {
+  "functions": {
+    "api/processar.py": {
+      "maxDuration": 60,
+      "includeFiles": "motor.zip",
+      "excludeFiles": "{node_modules/**,dist/**,dist-ssr/**,src/**,public/**}"
+    }
+  },
   "headers": [
     {
       "source": "/assets/(.*)",
