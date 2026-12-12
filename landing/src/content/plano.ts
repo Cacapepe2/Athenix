@@ -255,12 +255,15 @@ export interface PlanoDados {
   }
 }
 
-/** Os dois planos, gerados pelo mesmo comando (python -m athenix processar). */
+// Corrige só o título gerado da REN 1.176. A citação literal fica intacta.
+const ren1176 = dados1176 as unknown as PlanoDados
+const titulo1176 = (texto: string) => texto.replace(/^As distribuidoras devem ser utilizados,/, 'As distribuidoras devem utilizar,')
+
 /** A data de referência desta renderização (uma só): situação, dias e textos de prazo são recalculados a partir dela. */
 export const HOJE = hojeISO()
-export const planos = { rn1137: planoEm(dados1137 as unknown as PlanoDados, HOJE), ren1174: planoEm(dados1174 as unknown as PlanoDados, HOJE), ren1176: planoEm(dados1176 as unknown as PlanoDados, HOJE) }
+export const planos = { rn1137: planoEm(dados1137 as unknown as PlanoDados, HOJE), ren1174: planoEm(dados1174 as unknown as PlanoDados, HOJE), ren1176: planoEm({ ...ren1176, obrigacoes: ren1176.obrigacoes.map(o => ({ ...o, titulo_completo: titulo1176(o.titulo_completo) })) }, HOJE) }
 export type NormaId = keyof typeof planos
-/** Norma da página completa: ?norma=ren1174 na URL do navegador; sem parâmetro (e no build), a RN 1.137. */
+/** Norma da página completa: ?norma=ren1174 na URL do navegador; sem parâmetro, a RN 1.137. */
 export function normaDaUrl(): NormaId {
   try {
     const n = typeof location !== 'undefined' ? new URLSearchParams(location.search).get('norma') : null

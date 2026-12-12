@@ -6,11 +6,11 @@ import { NORMA_PADRAO, NORMAS, norma as dadosDa, prazoCurto, tituloCurto, prazos
 import { RespostasProvider, useRespostas } from '../plano/Respostas'
 import { LayoutDemo } from '../demo/LayoutDemo'
 import { prontidao } from '../../content/prontidao'
-import { useHoje } from '../../hooks/useHoje'
+import { paginaDaNorma } from '../../content/metadados'
 import { useFeitas } from '../plano/Caminho'
 import { ondeEstou, ordenarRota } from '../../content/rota'
 import { textoDeveresCriados } from '../../content/comparacao'
-import { brlCurto, dataBR, normaDaUrl, pct, textoVencidas, type NormaId, type Simulacao } from '../../content/plano'
+import { brlCurto, dataBR, HOJE, normaDaUrl, pct, textoVencidas, type NormaId, type Simulacao } from '../../content/plano'
 
 // Visão executiva (/demo/executivo): três números e até cinco blocos clicáveis. Muito pouco texto; o resto
 // fica no plano completo. Todos os números vêm de content/executivo.ts (planos gerados pelo motor).
@@ -41,11 +41,9 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
   const sim: Simulacao = { base: faixa.base, faturamento: null }
   const v = valorGeral(p, sim, MODO)
   const q = queda(p, sim, MODO)
-  // Datas só depois da montagem (useHoje): o HTML pré-renderizado no build não pode trazer "hoje". Até lá, os
-  // cinco blocos seguem a data de geração do plano (igual no servidor e no cliente) e prazos ficam neutros.
-  const hoje = useHoje()
-  const pz = hoje ? prazos(p, hoje) : null
-  const linhas = top5(normaId, sim, MODO, 5, hoje ?? p.gerado_em)
+  const hoje = HOJE
+  const pz = prazos(p, hoje)
+  const linhas = top5(normaId, sim, MODO, 5, hoje)
   const sel = linhas.find((l) => l.id === ultimo) ?? null
   const painelRef = useRef<HTMLDivElement>(null)
   const blocos = useRef<Record<string, HTMLButtonElement | null>>({})
@@ -58,6 +56,16 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
   const grande = pr.algumaMarcada ? GRANDE_4 : GRANDE
 
   const trocarNorma = (id: NormaId) => {
+    const meta = paginaDaNorma('/demo/executivo', id, dadosDa(id).rotulo)
+    const url = new URL(meta.url, location.origin).href
+    document.title = meta.title
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', url)
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', url)
+    for (const campo of ['title', 'description'] as const) {
+      for (const tag of document.querySelectorAll(`meta[name="${campo}"],meta[property="og:${campo}"],meta[name="twitter:${campo}"]`)) {
+        tag.setAttribute('content', meta[campo])
+      }
+    }
     setNormaId(id)
     setAberto(null)
     setUltimo(null)
@@ -100,16 +108,14 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
         <span className={DETALHE}>cessar a infração e reparar o dano antes da fiscalização · art. 24, I, REN 846</span>
       </div>
       <div className={COLUNA_NUMERO}>
-        {!pz
-          ? <><span className={grande} aria-hidden="true">—</span><span className={LEGENDA}>prazos</span></>
-          : pz.vencidas > 0
+        {pz.vencidas > 0
           ? <><span className={grande}>{pz.vencidas}</span><span className={LEGENDA}>{textoVencidas(pz.vencidas).replace(/^\d+ /, '')}</span></>
           : pz.proximoMarco
             ? <><span className="block self-baseline text-[length:var(--tamanho-data-executiva)] leading-[0.95] font-bold">{dataBR(pz.proximoMarco.data)}</span><span className={LEGENDA}>próximo marco</span></>
             : pz.proxima
               ? <><span className={grande}>{pz.proxima.dias} dias</span><span className={LEGENDA}>até o próximo prazo</span></>
               : <><span className={grande}>—</span><span className={LEGENDA}>nenhum prazo a vencer</span></>}
-        <span className={DETALHE}>{!pz ? 'contados com a data de hoje' : [
+        <span className={DETALHE}>{[
           pz.vencidas > 0 && pz.detalhes > 0 && `${pz.detalhes} ${pz.detalhes === 1 ? 'item de detalhe' : 'itens de detalhe'}`,
           pz.vencidas === 0 && pz.proximoMarco?.tipo,
           pz.contagem && textoContagem(pz.contagem),
@@ -117,7 +123,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
       </div>
       {pr.algumaMarcada && <div className={COLUNA_NUMERO}><span className={grande}>{pr.geral.x} de {pr.geral.y}</span><span className={LEGENDA}>provas em mãos</span><span className={DETALHE}>checklist sugerido</span></div>}
     </section>
-    <SeuCaminho normaId={normaId} hoje={hoje} />
+    <SeuCaminho normaId={normaId} />
 
     <section aria-labelledby="comece-por" className="flex flex-col gap-3.5">
       <div className="flex items-start gap-3">
@@ -131,10 +137,10 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
       <div className="grid gap-3 [grid-template-columns:repeat(auto-fit,minmax(190px,1fr))]">
         {linhas.map((l) => {
           const aberta = aberto === l.id
-          const vencida = hoje != null && l.situacao === 'vencida'
+          const vencida = l.situacao === 'vencida'
           return <button key={l.id} ref={(el) => { blocos.current[l.id] = el }} type="button" className="bloco flex min-h-[196px] flex-col gap-2.5 p-4 text-left" aria-expanded={aberta} aria-controls="painel" onClick={() => alternar(l.id)}>
             <span className={`inline-flex items-center gap-1.5 text-xs font-bold ${vencida && !aberta ? 'text-bronze-deep' : ''}`}>
-              <span aria-hidden="true" className={`inline-block h-2 w-2 rounded-full ${vencida ? 'bg-acento' : aberta ? 'bg-white' : 'bg-obsidian'}`} />{hoje ? l.prazoCurto : 'prazo contado com a data de hoje'}
+              <span aria-hidden="true" className={`inline-block h-2 w-2 rounded-full ${vencida ? 'bg-acento' : aberta ? 'bg-white' : 'bg-obsidian'}`} />{l.prazoCurto}
             </span>
             <span className="text-base leading-tight font-semibold" title={l.titulo.endsWith('…') ? l.frase : undefined}>{l.titulo}</span>
             <span className="mt-auto"><ValorInfracao texto={valorDoBloco(l)} enquadrado={l.valor?.reais != null} preliminar={!!l.preliminar} className="text-[30px]" /></span>
@@ -153,7 +159,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
     </section>
 
     <footer className="flex flex-wrap justify-between gap-3 border-t border-obsidian pt-3.5 text-[13px]">
-      <span className="min-w-0 flex-[1_1_420px]">preliminar = enquadramento sugerido pela IA, aguarda revisão humana · títulos resumidos por IA · não é parecer jurídico · dias contados até {hoje ? dataBR(hoje) : 'hoje'}</span>
+      <span className="min-w-0 flex-[1_1_420px]">preliminar = enquadramento sugerido pela IA, aguarda revisão humana · títulos resumidos por IA · não é parecer jurídico · dias contados até {dataBR(hoje)}</span>
       <span className="flex flex-wrap gap-3"><a href={urlRelatorio(normaId)} className="botao botao-escuro">Baixar meu relatório</a><a href={urlPlanoCompleto(normaId)} className="botao">Plano completo →</a></span>
     </footer>
   </main>
@@ -207,16 +213,16 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
 }
 
 /** "Você está aqui" e o próximo passo da rota (content/rota.ts), só depois de montar: dependem da data e do navegador. */
-function SeuCaminho({ normaId, hoje }: { normaId: NormaId; hoje: string | null }) {
+function SeuCaminho({ normaId }: { normaId: NormaId }) {
   const { feitas, pronto } = useFeitas(normaId)
   const obs = dadosDa(normaId).dados.obrigacoes
   const c = ondeEstou(obs, feitas)
   const proximo = ordenarRota(obs, feitas)[0]
   return <section aria-label="Seu caminho nesta norma" aria-live="polite" className="flex flex-wrap items-center gap-x-4 gap-y-1 border-[length:var(--borda-forte)] border-obsidian px-4 py-2 text-sm">
-    {hoje && pronto ? <>
+    {pronto ? <>
       <span><strong>Você está aqui:</strong> {c.vencidas} vencidas · {c.emDia} em dia · {c.feitas} marcadas como feitas</span>
       <span className="min-w-0 [overflow-wrap:anywhere]"><strong>Próximo passo:</strong> {proximo ? `${tituloCurto(proximo)} (${prazoCurto(proximo)})` : 'nada na rota'}</span>
-    </> : <span>Seu caminho: contando com a data de hoje…</span>}
+    </> : <span>{c.vencidas} vencidas · {c.emDia} em dia</span>}
     <a href={`${urlPlanoCompleto(normaId)}#caminho`} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver seu caminho →</a>
   </section>
 }

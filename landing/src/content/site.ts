@@ -33,7 +33,7 @@ export const hero = {
   status: 'Iniciativa em validação · MVP em desenvolvimento',
   // Números do README (seção Qualidade): 15,5 s medidos na RN 1.137; 608 testes do motor + 127 do site.
   proof: [
-    '147 obrigações da RN 1.137 em menos de 20 s (15,5 s medidos)',
+    '147 obrigações da distribuidora na RN 1.137 em menos de 20 s (15,5 s medidos)',
     '536 de 536 citações conferidas no arquivo oficial',
     'Mais de 700 testes automáticos',
   ],
@@ -65,7 +65,7 @@ export const business = {
     { title: 'IA sempre marcada', text: 'Onde a regra não alcança, a sugestão da IA aparece identificada e aguarda revisão humana.' },
   ],
   proofTitle: 'Quem já ouvimos',
-  proof: 'Ouvimos profissionais do setor elétrico e entrevistamos gestores de regulação.',
+  proof: 'Ouvimos profissionais do setor elétrico por formulário e entrevistamos gestores de regulação.',
   quote: 'Acompanhar as normas é fácil. O difícil é implementar na rotina gerencial da empresa.',
   quoteBy: 'gestor de regulação de uma grande distribuidora',
   note: 'Iniciativa em validação: ainda sem piloto pago nem revisão jurídica humana. Não constitui parecer jurídico.',
@@ -114,7 +114,7 @@ export const story = {
   steps: [
     {
       title: 'Norma carregada',
-      text: 'O documento oficial é carregado e preservado sem alteração, com hash e origem registrados. A captura automática de publicações ainda não faz parte do produto.',
+      text: 'O documento oficial é carregado e preservado sem alteração, com hash e origem registrados. O Radar lista publicações do Diário Oficial. A equipe seleciona a norma para análise.',
     },
     {
       title: 'Alertas da própria norma',
@@ -148,7 +148,7 @@ export const approach = {
   pillars: [
     {
       title: 'Monitoramento regulatório',
-      text: 'Insumo da análise: documentos oficiais carregados e preservados com origem verificável. Sem captura automática de fontes por enquanto.',
+      text: 'Insumo da análise: documentos oficiais carregados e preservados com origem verificável.',
       scope: 'base',
     },
     {
@@ -179,7 +179,7 @@ export const audience = {
   eyebrow: 'Para quem construímos',
   title: 'Para quem responde pela regulação dentro da empresa.',
   description:
-    'Começamos pelo setor elétrico brasileiro, em distribuidoras e transmissoras, onde a densidade normativa é alta e o custo de um descuido também. Quem usa: Assuntos Regulatórios. Quem decide: gerência ou diretoria de Regulação, Compliance ou Riscos.',
+    'O plano de ação é voltado às distribuidoras de energia elétrica no Brasil. Quem usa: Assuntos Regulatórios. Quem decide: gerência ou diretoria de Regulação, Compliance ou Riscos.',
   roles: [
     { title: 'Assuntos Regulatórios', text: 'Ver o que muda, quanto pode custar e o que fazer primeiro.' },
     { title: 'Gerência de Regulação', text: 'Decidir prioridades com faixa de impacto, premissas e fonte.' },
@@ -191,7 +191,7 @@ export const audience = {
   sectors: [
     {
       title: 'Energia elétrica',
-      text: 'Distribuidoras e transmissoras de energia no Brasil.',
+      text: 'Distribuidoras de energia elétrica no Brasil.',
       tag: 'Foco inicial',
       now: true,
     },
@@ -230,17 +230,16 @@ export const stakes = {
 }
 
 export const opportunity = {
-  eyebrow: 'Oportunidade',
-  title: 'Regulação é contínua. A necessidade de entendê-la também.',
+  eyebrow: 'Na rotina da equipe',
+  title: 'O que muda quando sai uma nova norma?',
   paragraphs: [
-    'Empresas reguladas convivem com mudanças normativas permanentes, o que favorece uma plataforma B2B de uso recorrente.',
-    'Equipes regulatórias precisam de respostas que possam conferir: cada número ligado à norma, com premissas explícitas e revisão humana.',
-    'A estratégia é começar por um segmento específico, aprofundar o conhecimento do domínio e expandir conforme a validação de mercado.',
+    'Confira quais áreas precisam agir, os prazos e as evidências que a equipe deve guardar.',
+    'Antes de decidir, compare cada obrigação com o trecho oficial e revise as premissas das estimativas.',
   ],
   hypothesis:
-    'Hipóteses de negócio em validação, não resultados comprovados: disposição a pagar (sem piloto pago até agora), confiabilidade das estimativas e qual segmento entra primeiro.',
+    'A iniciativa está em validação, sem piloto pago. As estimativas são ilustrativas e exigem revisão humana.',
   rings: [
-    { label: 'Distribuição e transmissão', tag: 'Ponto de partida' },
+    { label: 'Distribuição de energia', tag: 'Ponto de partida' },
     { label: 'Telecom, petróleo e gás', tag: 'Possibilidade futura' },
     { label: 'Outros setores regulados', tag: 'Visão de longo prazo' },
   ],
