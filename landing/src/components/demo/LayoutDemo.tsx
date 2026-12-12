@@ -1,7 +1,10 @@
-import { useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
 import { Menu, X } from 'lucide-react'
 import { LogoMark } from '../ui/Logo'
 import { armazemDoNavegador } from '../../content/respostas'
+import { normaDaUrl, planos, type NormaId } from '../../content/plano'
+import { NORMAS, tituloCurto, urlDetalhe } from '../../content/executivo'
+import { buscarNaNorma } from '../../content/busca'
 
 export type PaginaDemo = 'inicio' | 'executivo' | 'plano'
 const ITENS: { id: PaginaDemo; href: string; rotulo: string }[] = [
@@ -37,10 +40,10 @@ export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: R
 }
 
 // No celular a barra não é fixa: o menu de tópicos do plano (MenuLateral) é que acompanha a rolagem.
-// "Buscar na norma" entra aqui como segunda aba (tablist) quando existir.
 function Duvidas() {
   const dialogo = useRef<HTMLDialogElement>(null)
   const [recebido, setRecebido] = useState(false)
+  const [aba, setAba] = useState<'enviar' | 'buscar'>('enviar')
   const enviar = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     const f = new FormData(e.currentTarget)
@@ -52,6 +55,13 @@ function Duvidas() {
     setRecebido(true)
     e.currentTarget.reset()
   }
+  // Padrão de abas do ARIA: setas trocam a aba e levam o foco a ela.
+  const trocarAba = (e: KeyboardEvent<HTMLDivElement>) => {
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return
+    const outra = aba === 'enviar' ? 'buscar' : 'enviar'
+    setAba(outra)
+    document.getElementById(`aba-${outra}`)?.focus()
+  }
   return <>
     <button type="button" className="botao w-full justify-start" aria-haspopup="dialog" aria-controls="dialogo-duvidas" onClick={() => { setRecebido(false); dialogo.current?.showModal() }}>
       <LogoMark className="h-6 w-6" /><span className="cartao px-2 py-0.5 text-sm">Tire suas dúvidas</span>
@@ -62,12 +72,46 @@ function Duvidas() {
         <h2 id="titulo-duvidas" className="text-xl font-bold">Tire suas dúvidas</h2>
         <button type="button" className="botao px-3" aria-label="Fechar" onClick={() => dialogo.current?.close()}><X aria-hidden="true" className="h-4 w-4" /></button>
       </div>
-      <form onSubmit={enviar} className="flex flex-col gap-3 text-[15px]">
-        <label className="flex flex-col gap-1 font-semibold">E-mail<input name="email" type="email" required autoComplete="email" className="cartao min-h-11 px-3 font-normal" /></label>
-        <label className="flex flex-col gap-1 font-semibold">Dúvida<textarea name="duvida" required rows={4} className="cartao px-3 py-2 font-normal" /></label>
-        <button type="submit" className="botao botao-escuro">Enviar dúvida</button>
-        <p role="status" className="text-sm">{recebido ? 'Recebido. Demonstração: nada foi enviado.' : ''}</p>
-      </form>
+      <div role="tablist" aria-label="Como tirar a dúvida" className="mb-4 grid grid-cols-2 gap-2" onKeyDown={trocarAba}>
+        {ABAS.map((a) => <button key={a.id} type="button" role="tab" id={`aba-${a.id}`} aria-controls={`painel-${a.id}`} aria-selected={aba === a.id} tabIndex={aba === a.id ? 0 : -1}
+          className={`botao px-2 ${aba === a.id ? 'botao-escuro' : ''}`} onClick={() => setAba(a.id)}>{a.rotulo}</button>)}
+      </div>
+      <div role="tabpanel" id="painel-enviar" aria-labelledby="aba-enviar" hidden={aba !== 'enviar'}>
+        <form onSubmit={enviar} className="flex flex-col gap-3 text-[15px]">
+          <label className="flex flex-col gap-1 font-semibold">E-mail<input name="email" type="email" required autoComplete="email" className="cartao min-h-11 px-3 font-normal" /></label>
+          <label className="flex flex-col gap-1 font-semibold">Dúvida<textarea name="duvida" required rows={4} className="cartao px-3 py-2 font-normal" /></label>
+          <button type="submit" className="botao botao-escuro">Enviar dúvida</button>
+          <p role="status" className="text-sm">{recebido ? 'Recebido. Demonstração: nada foi enviado.' : ''}</p>
+        </form>
+      </div>
+      <div role="tabpanel" id="painel-buscar" aria-labelledby="aba-buscar" hidden={aba !== 'buscar'}><BuscarNaNorma /></div>
     </dialog>
   </>
+}
+
+const ABAS = [{ id: 'enviar', rotulo: 'Enviar dúvida' }, { id: 'buscar', rotulo: 'Buscar na norma' }] as const
+
+/** Busca por palavras nos deveres do plano (content/busca.ts): mostra a citação literal e leva ao dever. */
+function BuscarNaNorma() {
+  const [norma, setNorma] = useState<NormaId>(normaDaUrl)
+  const [termo, setTermo] = useState('')
+  const achados = useMemo(() => buscarNaNorma(planos[norma].obrigacoes, termo), [norma, termo])
+  return <div className="flex flex-col gap-3 text-[15px]">
+    <p className="text-sm font-semibold text-bronze-deep">Busca no texto, sem IA</p>
+    <label className="flex flex-col gap-1 font-semibold">Norma
+      <select value={norma} onChange={(e) => setNorma(e.target.value as NormaId)} className="cartao min-h-11 bg-white px-3 font-normal">
+        {NORMAS.map((n) => <option key={n.id} value={n.id}>{n.rotulo}</option>)}
+      </select>
+    </label>
+    <label className="flex flex-col gap-1 font-semibold">Palavras<input type="search" value={termo} onChange={(e) => setTermo(e.target.value)} className="cartao min-h-11 px-3 font-normal" /></label>
+    <p role="status" className="text-sm">{termo.trim() && !achados.length ? 'Nenhum dever com essas palavras.' : achados.length ? `${achados.length} ${achados.length === 1 ? 'dever mais próximo' : 'deveres mais próximos'}` : ''}</p>
+    {!!achados.length && <ol className="flex flex-col gap-3">
+      {achados.map((o) => <li key={o.id} className="border-t border-line pt-3">
+        <h3 className="font-bold">{tituloCurto(o)}</h3>
+        <p className="text-sm">{o.dispositivo ?? 'dispositivo a confirmar'}</p>
+        <blockquote className="mt-1 max-h-40 overflow-y-auto border-l-2 border-bronze p-2 text-sm [overflow-wrap:anywhere]">“{o.trecho}”</blockquote>
+        <a href={urlDetalhe(norma, o.id)} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver o dever<span className="sr-only"> ({o.dispositivo})</span></a>
+      </li>)}
+    </ol>}
+  </div>
 }

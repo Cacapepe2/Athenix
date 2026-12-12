@@ -11,6 +11,7 @@ import { AjudaGrupos } from './AjudaGrupos'
 import { BlocosObrigacoes } from './BlocosObrigacoes'
 import { MenuLateral, type GrupoMenu } from './MenuLateral'
 import { LayoutDemo } from '../demo/LayoutDemo'
+import { FaqDaNorma } from './FaqNorma'
 import { FiltrosMenu } from './FiltrosMenu'
 import { blocosDoPlano, filtrar, filtrosDaUrl, filtrosIniciais, totalDaNorma, urlComFiltros, type Filtros } from '../../content/filtros'
 import { resumoComparacao } from '../../content/comparacao'
@@ -275,6 +276,7 @@ export function PlanoPage() {
         <Expansivel id="como-calculamos" titulo="Como calculamos" resumo="grupos de gravidade, teto de cada um e contagem de deveres">{() => <ComoCalculamos />}</Expansivel>
         <Expansivel id="referencia" titulo="Referência do setor" resumo={`autos de infração publicados em distribuição (${plano.referencia_escala.autos}, amostra pequena)`}>{() => <ReferenciaSetor />}</Expansivel>
       </div>
+      <FaqDaNorma norma={normaDaUrl()} />
       <div className="print:hidden"><button type="button" onClick={() => setImprimindo(true)} className="botao botao-escuro"><FileText aria-hidden="true" className="h-4 w-4" />Baixar meu relatório</button> <span className="text-sm">Página para imprimir ou salvar em PDF, com o que vocês escreveram e marcaram. Nada é enviado.</span></div>
       <footer className="border-t border-line pt-6 text-sm text-ink-soft">{plano.aviso} Iniciativa em validação. Não constitui parecer jurídico. <a className="botao ml-2 print:hidden" href="/">← Voltar à Athenix</a></footer>
     </main></div>}
