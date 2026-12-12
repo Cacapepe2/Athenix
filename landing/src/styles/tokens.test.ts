@@ -83,6 +83,9 @@ const PARES: [string, string][] = [
   ['--cor-destaque-texto', '--cor-limpar-fundo'],
   ['--cor-destaque-texto', '--cor-limpar-hover'],
   ['--cor-barra-media', '--cor-fundo'],
+  ['--cor-status-ativo-texto', '--cor-status-ativo-fundo'],
+  ['--cor-status-pendente-texto', '--cor-status-pendente-fundo'],
+  ['--cor-status-desativado-texto', '--cor-status-desativado-fundo'],
 ]
 
 const css = readFileSync(TOKENS, 'utf-8')

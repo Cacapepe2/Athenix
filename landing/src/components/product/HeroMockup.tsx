@@ -25,7 +25,7 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
   return (
     <div className="relative" aria-hidden="true">
       <div className=" border border-white/70 bg-white/55 p-1.5 backdrop-blur-sm">
-        <div className="grid grid-cols-[52px_1fr] overflow-hidden  border border-line/70 bg-ivory">
+        <div className="grid grid-cols-[52px_1fr] border border-line/70 bg-ivory">
           <div className="flex flex-col items-center gap-4 bg-obsidian py-4 text-ivory/45">
             <LogoMark className="mb-2 h-6 w-6 text-ivory" />
             {[Gauge, ListChecks, Bell, FileText, Layers].map((Icon, i) => (
@@ -46,9 +46,9 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
               </p>
               <Tag kind="estimate" label="Ilustrativo" />
             </div>
-            <p className="mt-1 line-clamp-1 text-[0.7rem] text-ink-soft">{demoNorm.subject}</p>
+            <p className="mt-1 text-[0.7rem] text-ink-soft">{demoNorm.subject}</p>
 
-            <div className="mt-3 flex gap-4 border-b border-line text-[0.7rem] text-ink-soft">
+            <div className="mt-3 flex flex-wrap gap-x-4 border-b border-line text-[0.7rem] text-ink-soft">
               {['Impacto', `Obrigações (${demoNorm.extracted})`, 'Alertas', 'Fontes'].map((t, i) => (
                 <span
                   key={t}
@@ -87,7 +87,7 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
                     <Icon className="h-4 w-4 shrink-0 text-slate-blue" strokeWidth={1.8} />
                     <span className="min-w-0 flex-1">
                       <span className="block text-[0.7rem] font-semibold text-obsidian">{title}</span>
-                      <span className="block text-[0.62rem] text-ink-soft sm:truncate">{detail}</span>
+                      <span className="block text-[0.62rem] text-ink-soft">{detail}</span>
                     </span>
                     <ChevronRight className="h-3.5 w-3.5 text-ink-soft/60" />
                   </motion.div>
@@ -100,7 +100,7 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
                 <Tag kind="source" />
                 <span className="text-[0.62rem] text-ink-soft">{articleById(first.articleId).label}</span>
               </div>
-              <p className="mt-1.5 line-clamp-2 text-[0.68rem] leading-relaxed text-ink-soft">
+              <p className="mt-1.5 text-[0.68rem] leading-relaxed text-ink-soft">
                 {excerpt[0]}
                 <mark className=" bg-bronze/35 text-obsidian">{excerpt[1]}</mark>
                 {excerpt[2]}
@@ -129,7 +129,7 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
       </motion.div>
       </motion.div>
 
-      <motion.div style={{ x: nearX, y: nearY }} className="absolute -right-3 -bottom-8 hidden w-60 sm:block lg:-right-8">
+      <motion.div style={{ x: nearX, y: nearY }} className="absolute -right-3 -bottom-20 hidden w-60 sm:block lg:-right-8">
       <motion.div
         initial={{ opacity: 0, y: 14, scale: 0.94 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}

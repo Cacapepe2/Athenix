@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react'
 import { fonteDaCitacao } from '../../content/fontes'
+import { LinkHref } from './LinkHref'
 
-export function LinkFonte({ sha256, trecho, children }: { sha256: string; trecho: string | null | undefined; children: ReactNode }) {
-  const href = fonteDaCitacao(sha256, trecho)
-  return href ? <a className="underline underline-offset-4" href={href} target="_blank" rel="noopener noreferrer" title="Abrir fonte oficial">{children}</a> : <span>{children}</span>
+/** `alvo`: link fora de frase (sozinho numa célula ou linha) ganha área de toque de 44 px. */
+export function LinkFonte({ sha256, trecho, children, alvo = false }: { sha256: string; trecho: string | null | undefined; children: ReactNode; alvo?: boolean }) {
+  return <LinkHref href={fonteDaCitacao(sha256, trecho)} alvo={alvo}>{children}</LinkHref>
 }

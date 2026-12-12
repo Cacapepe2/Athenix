@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { FILTROS_TODAS, OPCOES, blocosDoPlano, filtrar, filtrosDaUrl, filtrosIniciais, gravidadeDoBloco, situacaoDoBloco, urlComFiltros } from './filtros.ts'
+import { FILTROS_TODAS, OPCOES, blocosDoPlano, filtrar, filtrosDaUrl, filtrosIniciais, gravidadeDoBloco, situacaoDoBloco, totalDaNorma, urlComFiltros } from './filtros.ts'
 import { NORMAS } from './executivo.ts'
 import { SIM_INICIAL } from './plano.ts'
 
@@ -43,8 +43,8 @@ test('filtros na URL: ida e volta, o filtro inicial sai da URL e os outros parâ
   assert.equal(urlComFiltros('', f), '?so_norma=ren1174&situacao=a-vencer&gravidade=seria&enquadramento=sugerido')
   assert.equal(urlComFiltros('?tema=alternativo&situacao=recorrente', filtrosIniciais('rn1137')), '?tema=alternativo')
   // "Todas" difere do filtro inicial, então fica na URL e volta igual
-  const u = urlComFiltros('?norma=ren1174', FILTROS_TODAS)
-  assert.equal(u, '?norma=ren1174&so_norma=todas&situacao=todas&gravidade=todas')
+  const u = urlComFiltros('?tema=alternativo', FILTROS_TODAS)
+  assert.equal(u, '?tema=alternativo&so_norma=todas&situacao=todas&gravidade=todas')
   assert.deepEqual(filtrosDaUrl(u), FILTROS_TODAS)
   // valor desconhecido (link antigo ou adulterado) vira "todas"
   assert.deepEqual(filtrosDaUrl('?so_norma=xyz&situacao=<script>&gravidade=&enquadramento=1'), FILTROS_TODAS)
@@ -59,7 +59,15 @@ test('filtro inicial: norma da página, vencida e grave; "Todas" é a última op
     assert.equal(g.opcoes.filter((o) => o.valor === 'todas').length, 1, g.titulo)
   }
   assert.ok(filtrar(todos, filtrosIniciais('rn1137')).length > 0)
-  assert.equal(filtrar(todos, filtrosDaUrl('?norma=ren1174')).length, 0) // caso vazio: a tela oferece "Mostrar todas"
+})
+
+test('filtro inicial nunca abre vazio: sem vencidas (ou sem graves) na norma, o padrão é "Todas"', () => {
+  for (const n of NORMAS) assert.ok(filtrar(todos, filtrosIniciais(n.id, todos)).length > 0, n.id)
+  const semVencida = todos.map((b) => (b.norma === 'ren1174' && b.situacaoPrazo === 'vencida' ? { ...b, situacaoPrazo: 'depois' as const } : b))
+  assert.equal(filtrosIniciais('ren1174', semVencida).situacao, 'todas')
+  const comVencida = todos.map((b, i) => (b.norma === 'ren1174' && i === todos.findIndex((x) => x.norma === 'ren1174') ? { ...b, situacaoPrazo: 'vencida' as const } : b))
+  assert.equal(filtrosIniciais('ren1174', comVencida).situacao, 'vencida')
+  assert.equal(filtrosIniciais('rn1137', todos).situacao, 'vencida')
 })
 
 test('as opções de gravidade cobrem todos os blocos (nenhuma obrigação some com um filtro)', () => {
@@ -67,7 +75,9 @@ test('as opções de gravidade cobrem todos os blocos (nenhuma obrigação some 
   assert.equal(cobertos, todos.length)
 })
 
-test('o contador "Mostrando N de M" bate com o filtro', () => {
+test('o contador "Mostrando N de M" bate com o filtro; M é da norma escolhida, não a soma das duas', () => {
   const f = { ...FILTROS_TODAS, situacao: 'vencida' as const }
   assert.equal(filtrar(todos, f).length, todos.filter((b) => b.situacaoPrazo === 'vencida').length)
+  assert.equal(totalDaNorma(todos, f), todos.length)
+  for (const n of NORMAS) assert.equal(totalDaNorma(todos, filtrosIniciais(n.id, todos)), n.dados.obrigacoes.length)
 })

@@ -57,7 +57,7 @@ export function NormToAction() {
                       type="button"
                       onClick={() => goTo(i)}
                       aria-current={active ? 'step' : undefined}
-                      className="group flex w-full items-baseline gap-4 py-1 text-left lg:py-3.5"
+                      className="group flex w-full items-baseline gap-4 py-1 text-left max-lg:min-h-11 max-lg:items-center lg:py-3.5"
                     >
                       <span
                         className={`font-display w-6 text-sm tabular-nums transition-colors ${active ? 'text-bronze-deep' : 'text-ink-soft/60'}`}

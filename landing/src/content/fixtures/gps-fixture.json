@@ -1,0 +1,23 @@
+{
+  "norma": "rn1137",
+  "gerado_em": "2026-12-01",
+  "modelo": "[fixture de teste]",
+  "rotulo": "Sugestão da IA, aguarda revisão humana",
+  "deveres": {
+    "4bc7805026308769": {
+      "passos": [
+        { "n": 2, "acao": "[fixture de teste] segundo passo", "area": "Regulatório" },
+        { "n": 1, "acao": "[fixture de teste] primeiro passo", "area": "Operação" }
+      ],
+      "evitar": ["[fixture de teste] algo a evitar"],
+      "provas": ["[fixture de teste] prova a guardar"],
+      "ancora": { "trecho": "[fixture de teste] trecho", "dispositivo": "item 103", "conferido": false }
+    },
+    "cde0648e7a44c0f1": {
+      "passos": [{ "n": 1, "acao": "[fixture de teste] único passo", "area": "Regulatório" }],
+      "evitar": [],
+      "provas": ["[fixture de teste] registro"],
+      "ancora": { "trecho": "[fixture de teste] trecho", "dispositivo": "item 104", "conferido": false }
+    }
+  }
+}

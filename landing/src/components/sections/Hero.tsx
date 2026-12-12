@@ -30,72 +30,48 @@ export function Hero() {
       {/* Fundo: grade fina e faixa de luz diagonal, como no material de referência */}
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-16 px-5 sm:px-8 lg:grid-cols-[1.12fr_1fr] lg:gap-10">
+        {/* Texto do topo sem animação de entrada: visível no HTML pré-renderizado, sem esperar o JavaScript. */}
         <motion.div style={{ y: textY }}>
-          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 0.1 }}>
-            <Eyebrow>{hero.eyebrow}</Eyebrow>
-          </motion.div>
+          <Eyebrow>{hero.eyebrow}</Eyebrow>
 
           <h1 className="font-display mt-6 text-[2.3rem] leading-[1.06] font-normal text-obsidian sm:text-[3rem] lg:text-[2.35rem] xl:text-[2.65rem]">
             {hero.titleLines.map((line, i) => (
-              <span key={line} className="block overflow-hidden pb-[0.08em]">
-                <motion.span
-                  className="block"
-                  initial={{ y: '110%' }}
-                  animate={{ y: '0%' }}
-                  transition={{ duration: 1.1, ease, delay: 0.2 + i * 0.12 }}
-                >
-                  {i === fim ? (
-                    <>
-                      {lead} <em className="text-slate-blue">{last}</em>
-                    </>
-                  ) : (
-                    line
-                  )}
-                </motion.span>
+              <span key={line} className="block pb-[0.08em]">
+                {i === fim ? (
+                  <>
+                    {lead} <em className="text-slate-blue">{last}</em>
+                  </>
+                ) : (
+                  line
+                )}
               </span>
             ))}
           </h1>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease, delay: 0.55 }}
-            className="mt-6 max-w-xl text-[1.06rem] leading-relaxed text-ink-soft sm:text-[1.12rem]"
-          >
-            {hero.subtitle}
-          </motion.p>
+          <p className="mt-6 max-w-xl text-[1.06rem] leading-relaxed text-ink-soft sm:text-[1.12rem]">{hero.subtitle}</p>
+          <p className="mt-3 max-w-xl text-[1rem] font-semibold text-obsidian">{hero.audience}</p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, ease, delay: 0.7 }}
-            className="mt-9 flex flex-wrap items-center gap-3"
-          >
+          <div className="mt-9 flex flex-wrap items-center gap-3">
             <ButtonLink href={hero.primary.href}>{hero.primary.label}</ButtonLink>
             <ButtonLink href={hero.secondary.href} variant="secondary" arrow={false}>
               {hero.secondary.label}
             </ButtonLink>
-          </motion.div>
+          </div>
 
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.95 }}
-            className="mt-10 border-t border-obsidian/10 pt-6"
-          >
+          <div className="mt-10 border-t border-obsidian/10 pt-6">
             <p className="inline-flex items-center gap-2 border border-dashed border-bronze-deep/40 px-3 py-1 text-[0.75rem] font-medium text-bronze-deep">
               <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-bronze-deep" />
               {hero.status}
             </p>
             <ul className="mt-4 grid gap-2 text-[0.85rem] text-ink-soft sm:grid-cols-3 sm:gap-4">
-              {hero.principles.map((p) => (
+              {hero.proof.map((p) => (
                 <li key={p} className="flex items-start gap-2">
                   <Check aria-hidden="true" className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-blue" strokeWidth={2.4} />
                   {p}
                 </li>
               ))}
             </ul>
-          </motion.div>
+          </div>
         </motion.div>
 
         <motion.div style={{ y: mockY }} className="[perspective:1600px]">

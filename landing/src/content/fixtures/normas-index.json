@@ -1,0 +1,7 @@
+{
+  "gerado_em": "2026-12-01T00:00:00Z",
+  "normas": [
+    { "slug": "rn1137", "nome": "RN ANEEL 1.137/2025", "data_publicacao": "2025-10-30", "deveres": 147, "resumo": "[fixture de teste]", "resumo_rotulo": "Sugestão da IA", "arquivo_plano": "plano-rn1137.json", "arquivo_gps": "gps-rn1137.json", "fonte_oficial": null },
+    { "slug": "fixture9999", "nome": "[fixture de teste] REN 9.999/2099", "data_publicacao": "2099-01-01", "deveres": 3, "resumo": null, "resumo_rotulo": null, "arquivo_plano": "plano-fixture9999.json", "arquivo_gps": "gps-fixture9999.json", "fonte_oficial": null }
+  ]
+}

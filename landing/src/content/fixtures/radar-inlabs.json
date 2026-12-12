@@ -1,0 +1,9 @@
+{
+  "gerado_em": "2026-12-01T00:00:00Z",
+  "janela_dias": 120,
+  "fonte": "DOU Seção 1 via INLABS",
+  "atos": [
+    { "id": "f1", "tipo": "Resolução Normativa", "numero": "9.998", "data_publicacao": "2026-09-01", "ementa": "[fixture de teste] ementa A", "url": "https://www.in.gov.br/fixture-a", "ja_processada": false },
+    { "id": "f2", "tipo": "Resolução Homologatória", "numero": "9.997", "data_publicacao": "2026-11-01", "ementa": "[fixture de teste] ementa B, distribuição", "url": "https://www.in.gov.br/fixture-b", "ja_processada": true }
+  ]
+}
