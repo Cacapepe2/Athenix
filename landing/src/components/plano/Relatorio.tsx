@@ -30,7 +30,7 @@ export function Relatorio({ ativo, fim, diag, sim, modo }: { ativo: boolean; fim
     <h2>Resumo executivo</h2>
     <div className="rel-numeros">
       <p><span>{r.numeros.exposicao}</span>{r.numeros.porInfracao}</p>
-      <p><span>{r.numeros.reducao}</span>se agir antes da fiscalização</p>
+      <p><span>{r.numeros.reducao}</span>se corrigir antes da fiscalização<br /><small>cessar a infração e reparar o dano antes da fiscalização · art. 24, I, REN 846</small></p>
       <p><span>{r.numeros.prazo.valor}</span>{r.numeros.prazo.legenda}</p>
     </div>
     {r.prontidao && <p><strong>{r.prontidao}</strong></p>}

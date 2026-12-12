@@ -37,6 +37,7 @@
   --radius-2xl: var(--raio);
   --radius-3xl: var(--raio);
   --radius-4xl: var(--raio);
+  --radius-card: var(--raio-card);
 
   --ease-out-expo: var(--curva);
   --shadow-float: none;
@@ -77,6 +78,10 @@
   [class*="border-[length"] {
     border-radius: var(--raio);
   }
+  #plano :is(.border, .border-2, [class*="border-[length"]),
+  #executivo :is(.border, .border-2, [class*="border-[length"]) {
+    border-radius: var(--raio-card);
+  }
   /* Seções recebem foco programático ao navegar pelo menu; o contorno seria ruído visual. */
   [tabindex="-1"]:focus {
     outline: none;
@@ -107,7 +112,7 @@
 /* Blocos clicáveis (executiva e plano): borda forte, canto levemente arredondado (--raio); levanta 3px no hover, afunda ao clicar. */
 .bloco {
   border: var(--borda-forte) solid var(--cor-texto);
-  border-radius: var(--raio);
+  border-radius: var(--raio-card);
   background: var(--cor-fundo);
   color: var(--cor-texto);
   cursor: pointer;
@@ -311,7 +316,7 @@
 /* Celular e tablet: o botão acompanha a rolagem e os tópicos abrem por cima da página. */
 @media (max-width: 79.99rem) {
   .filtro {
-    min-height: 36px;
+    min-height: 44px; /* alvo de toque no celular */
     font-size: 13px;
   }
   .menu-lateral {
@@ -328,7 +333,7 @@
     overflow-y: auto;
     padding: 0 12px;
     border: var(--borda-forte) solid var(--cor-texto);
-    border-radius: var(--raio);
+    border-radius: var(--raio-card);
     background: var(--cor-fundo);
   }
 }
@@ -348,7 +353,7 @@
 .painel {
   display: grid;
   overflow: hidden;
-  border-radius: var(--raio);
+  border-radius: var(--raio-card);
   grid-template-rows: 0fr;
   border: var(--borda-forte) solid transparent;
   transition:
@@ -394,10 +399,10 @@
 #executivo details[open] > summary .chevron {
   transform: rotate(180deg);
 }
-#plano summary,
-#plano blockquote,
-#executivo summary,
-#executivo blockquote {
+/* Palavra longa (URL, número, termo técnico) quebra em vez de vazar do contêiner em qualquer largura. */
+#plano,
+#executivo,
+.menu-lateral {
   overflow-wrap: anywhere;
 }
 /* Obrigação aberta por âncora (#obrigacao-<id>, vinda da visão executiva): realce discreto em azul. */

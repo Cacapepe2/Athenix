@@ -10,7 +10,7 @@ import { AjudaGrupos } from './AjudaGrupos'
 import { BlocosObrigacoes } from './BlocosObrigacoes'
 import { MenuLateral, type GrupoMenu } from './MenuLateral'
 import { FiltrosMenu } from './FiltrosMenu'
-import { blocosDoPlano, filtrar, filtrosDaUrl, filtrosIniciais, urlComFiltros, type Filtros } from '../../content/filtros'
+import { blocosDoPlano, filtrar, filtrosDaUrl, filtrosIniciais, totalDaNorma, urlComFiltros, type Filtros } from '../../content/filtros'
 import { resumoComparacao } from '../../content/comparacao'
 import { RespostasProvider, useRespostas } from './Respostas'
 import { Relatorio } from './Relatorio'
@@ -48,7 +48,7 @@ const BOTAO_DIAG_SEC = 'inline-flex min-h-11 cursor-pointer items-center gap-2 b
 const BOTAO_SEC = 'inline-flex min-h-11 cursor-pointer items-center gap-2 border border-slate-blue/40 bg-white px-5 text-sm font-medium text-slate-blue hover:border-slate-blue hover:bg-slate-blue/5'
 const LINK = 'font-semibold text-slate-blue underline decoration-slate-blue/40 underline-offset-4 hover:decoration-slate-blue'
 // Linha clicável de um <details>: borda, fundo ao passar o mouse e chevron que gira (index.css).
-const SUMARIO = 'flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border border-slate-blue/30 bg-white px-4 py-2 font-semibold text-slate-blue hover:border-slate-blue hover:bg-slate-blue/5'
+const SUMARIO = 'flex min-h-11 cursor-pointer items-center gap-3 rounded-card border border-slate-blue/30 bg-white px-4 py-2 font-semibold text-slate-blue hover:border-slate-blue hover:bg-slate-blue/5'
 
 // Receita simulada (null: valor digitado inválido, mostra só percentuais) e modo do cenário. Nada sai do navegador.
 const Cenario = createContext<{ sim: Simulacao | null; modo: Modo; relatorio: () => void }>({ sim: SIM_INICIAL, modo: 'preliminar', relatorio: () => {} })
@@ -73,7 +73,7 @@ const nomePorte = (s: Simulacao | null) => {
 
 /** Marca de valor que vem de sugestão (hachurada; o texto diz o mesmo, sem depender de cor). */
 function Sugerido({ texto = 'sugerido' }: { texto?: string }) {
-  return <span className="hachura-leve inline-flex items-center rounded-md border border-slate-blue/50 px-2 py-0.5 text-xs font-medium text-obsidian">{texto}</span>
+  return <span className="hachura-leve inline-flex items-center rounded-card border border-slate-blue/50 px-2 py-0.5 text-xs font-medium text-obsidian">{texto}</span>
 }
 
 /** Manchete: a maior exposição por infração entre os temas vencidos (nunca soma). */
@@ -162,7 +162,7 @@ export function PlanoPage() {
 
   const menu: GrupoMenu[] = [
     { id: 'visao-geral', rotulo: 'Visão geral', itens: [{ rotulo: 'Porte da distribuidora', href: '#porte' }, { rotulo: 'Decisões da semana', href: '#decisoes' }] },
-    { id: 'obrigacoes', rotulo: 'Obrigações', conteudo: <><p className="pt-1 pb-2 text-[11px]" data-contador-menu>Mostrando {filtrar(blocos, filtros).length} de {blocos.length}</p><FiltrosMenu filtros={filtros} mudar={mudarFiltros} /></> },
+    { id: 'obrigacoes', rotulo: 'Obrigações', conteudo: <><p className="pt-1 pb-2 text-[11px]" data-contador-menu>Mostrando {filtrar(blocos, filtros).length} de {totalDaNorma(blocos, filtros)}</p><FiltrosMenu filtros={filtros} mudar={mudarFiltros} /></> },
     { id: 'temas', rotulo: 'Temas por valor em risco', itens: temas.map((t) => ({ rotulo: t.nome, href: `#tema-${t.id}` })) },
     { id: 'seu-diagnostico', rotulo: 'Diagnóstico', itens: [{ rotulo: 'Gerar diagnóstico', href: '#seu-diagnostico' }] },
     { id: 'aprofundar', rotulo: 'Para aprofundar', itens: [
@@ -178,14 +178,14 @@ export function PlanoPage() {
   ]
 
   return <RespostasProvider norma={normaDaUrl()}><Cenario.Provider value={{ sim, modo, relatorio: () => setImprimindo(true) }}>
-    <header className="border-b border-line bg-ivory print:hidden"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8"><a href="/" aria-label="Athenix, voltar ao início"><Logo /></a><nav aria-label="Páginas da demonstração" className="flex flex-wrap items-center gap-2">{itemUnico && <a href={urlPlanoCompleto(normaDaUrl())} className="botao">← Plano completo</a>}<a href={URL_EXECUTIVO} className="botao">← Visão executiva</a><a href="/" className="botao">← Voltar ao site</a></nav></div></header>
+    <header className="border-b border-line bg-ivory print:hidden"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8"><a href="/" aria-label="Athenix, voltar ao início" className="inline-flex min-h-11 items-center"><Logo /></a><nav aria-label="Páginas da demonstração" className="flex flex-wrap items-center gap-2">{itemUnico && <a href={urlPlanoCompleto(normaDaUrl())} className="botao">← Plano completo</a>}<a href={URL_EXECUTIVO} className="botao">← Visão executiva</a><a href="/" className="botao">← Voltar ao site</a></nav></div></header>
     {itemUnico ? <ItemUnico o={itemUnico} /> : <div className="mx-auto max-w-[1440px] px-4 pt-6 sm:px-8 sm:pt-10 xl:grid xl:grid-cols-[256px_minmax(0,1fr)] xl:items-start xl:gap-10 print:block">
     <MenuLateral grupos={menu} />
     <main id="plano" className={`min-w-0 space-y-14 pt-6 pb-8 md:pb-28 xl:pt-0 print:pb-10 ${soDiagnostico ? 'so-diagnostico' : ''} ${imprimindo ? 'so-relatorio' : ''}`}>
       <section id="visao-geral" aria-labelledby="titulo-plano" className="space-y-6">
         <p className={kicker}>Plano de ação · {ROTULO_NORMA} · {plano.perfil.rotulo.toLowerCase()} (não é empresa real)</p>
         <Porte setSim={setSim} />
-        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl border border-slate-blue/40 border-l-4 border-l-slate-blue bg-acento-claro py-2 pr-4 pl-3 text-sm text-obsidian print:hidden">
+        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-card border border-slate-blue/40 border-l-4 border-l-slate-blue bg-acento-claro py-2 pr-4 pl-3 text-sm text-obsidian print:hidden">
           <span data-acento="etiqueta" className="inline-flex shrink-0 items-center bg-acento-escuro px-3 py-1 text-xs leading-none font-bold text-white ">Novo</span>
           <span className="min-w-0 lg:hidden">Marque os temas e gere o diagnóstico.</span>
           <span className="hidden min-w-0 lg:inline">Abaixo dos temas há um card de diagnóstico com o resultado ao lado: marque a situação de cada tema e gere aqui mesmo.</span>
@@ -194,7 +194,7 @@ export function PlanoPage() {
 
         <div className="grid items-start gap-5 lg:grid-cols-[1.45fr_1fr]">
           <div className="space-y-3">
-          <div className="rounded-2xl border border-line bg-white p-5 sm:p-7">
+          <div className="rounded-card border border-line bg-white p-5 sm:p-7">
             <p className="flex flex-wrap items-center gap-2 text-sm text-ink-soft">
               <Tag kind="pending" label="preliminar" />
               <span>Distribuidora de {sim ? brlCurto(sim.base) : 'receita a informar'} · {ROTULO_NORMA}</span>
@@ -212,7 +212,7 @@ export function PlanoPage() {
           <p className="px-1 text-sm text-ink-soft">{r.aplicaveis} obrigações para distribuidoras · {r.por_situacao.vencida} com prazo vencido · {r.por_situacao['90dias']} vencem em 90 dias · {r.por_situacao.recorrente} recorrentes · {semData} sem data ({r.por_situacao.evento} dependem de evento)</p>
           </div>
 
-          <section aria-labelledby="decisoes" className="rounded-2xl border border-line bg-white p-5 sm:p-7">
+          <section aria-labelledby="decisoes" className="rounded-card border border-line bg-white p-5 sm:p-7">
             <h2 id="decisoes" className="font-display text-2xl sm:text-3xl">{`${decisoes.length} ${decisoes.length === 1 ? 'decisão' : 'decisões'} para esta semana`}</h2>
             <ol className="mt-5 space-y-4">
               {decisoes.map((t, n) => { const e = exposicaoTema(t, sim, modo); return <li key={t.id} className="flex gap-3">
@@ -254,7 +254,7 @@ export function PlanoPage() {
         <div id="painel-diagnostico" className="min-w-0">
           {gerado
             ? <DiagnosticoGerado ref={refDiag} diag={diag} temas={temas} decisoes={decisoes} m={m} imprimir={() => setSoDiagnostico(true)} fechar={() => { setGeracao(0); document.getElementById('seu-diagnostico')?.scrollIntoView({ block: 'start' }) }} />
-            : <div className="flex min-h-64 flex-col items-center justify-center gap-3 rounded-2xl border-2 border-slate-blue bg-diag-fundo p-6 text-center text-slate-blue print:hidden">
+            : <div className="flex min-h-64 flex-col items-center justify-center gap-3 rounded-card border-2 border-slate-blue bg-diag-fundo p-6 text-center text-slate-blue print:hidden">
               <FileText aria-hidden="true" className="h-8 w-8" />
               <p className="max-w-md text-base">O resultado aparece aqui: manchete, {decisoes.length} {decisoes.length === 1 ? 'decisão' : 'decisões'} e os temas em ordem.</p>
             </div>}
@@ -301,7 +301,7 @@ function ControlesDiagnostico({ diag, gap, gerar }: { diag: Diagnosticos; gap: R
   const { sim } = useContext(Cenario)
   const { respostas } = useRespostas()
   const marcados = plano.temas.length - gap.semResposta
-  return <div className="rounded-2xl border-2 border-slate-blue bg-diag-fundo p-5 text-obsidian sm:p-6 print:hidden">
+  return <div className="rounded-card border-2 border-slate-blue bg-diag-fundo p-5 text-obsidian sm:p-6 print:hidden">
     <h2 id="titulo-seu-diagnostico" className="font-display flex items-center gap-3 text-2xl text-slate-blue">
       <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center bg-slate-blue text-white"><ClipboardList className="h-5 w-5" /></span>
       Diagnóstico da regulação
@@ -327,7 +327,7 @@ function DiagnosticoGerado({ ref, diag, temas, decisoes, m, imprimir, fechar }: 
   const { respostas } = useRespostas()
   const gap = lacuna(plano.temas, diag)
   const algumSugerido = temas.some((t) => exposicaoTema(t, sim, modo)?.origem === 'sugerido')
-  return <section ref={ref} id="diagnostico-gerado" tabIndex={-1} aria-labelledby="titulo-diagnostico" className="rounded-2xl border-2 border-slate-blue bg-diag-fundo p-5 text-obsidian sm:p-8 print:border-0 print:bg-white print:p-0 print:shadow-none">
+  return <section ref={ref} id="diagnostico-gerado" tabIndex={-1} aria-labelledby="titulo-diagnostico" className="rounded-card border-2 border-slate-blue bg-diag-fundo p-5 text-obsidian sm:p-8 print:border-0 print:bg-white print:p-0 print:shadow-none">
     <div className="flex flex-wrap items-start justify-between gap-3">
       <p className="text-xs font-bold text-slate-blue ">Diagnóstico da regulação</p>
       <div className="flex flex-wrap gap-2 print:hidden">
@@ -346,7 +346,7 @@ function DiagnosticoGerado({ ref, diag, temas, decisoes, m, imprimir, fechar }: 
       <div><h3 className="font-display text-2xl text-slate-blue">{`${decisoes.length} ${decisoes.length === 1 ? 'decisão' : 'decisões'} para esta semana`}</h3>
         <ol className="mt-3 list-decimal space-y-2 pl-5">{decisoes.map((t) => { const e = exposicaoTema(t, sim, modo); return <li key={t.id}><a href={`#tema-${t.id}`} className={`inline-block py-2.5 ${LINK} print:py-0 print:no-underline`}>{t.nome}<ArrowDown aria-hidden="true" className="ml-1 inline h-4 w-4 align-[-0.15em] print:hidden" /></a>
           <span className="block text-sm">{e ? <>até <strong>{valor(e)}</strong> por infração</> : 'exposição a enquadrar'} · {situacaoPrazo(t)} {e?.origem === 'sugerido' && <Sugerido />}</span></li> })}</ol></div>
-      <div className="rounded-xl border border-slate-blue/30 bg-diag-caixa p-4 text-sm print:bg-white"><h3 className="font-semibold text-slate-blue">Lacuna informada</h3>
+      <div className="rounded-card border border-slate-blue/30 bg-diag-caixa p-4 text-sm print:bg-white"><h3 className="font-semibold text-slate-blue">Lacuna informada</h3>
         {gap.semResposta === plano.temas.length ? <><p className="mt-1 font-semibold">Nenhum tema marcado ainda; marque a situação de cada tema para ver a lacuna.</p>
           <p className="mt-1">Por enquanto, o diagnóstico mostra só a exposição, sem a situação da empresa. Depois de marcar, gere de novo.</p>
           <a href="#temas" className={`mt-2 ${BOTAO_ACENTO} print:hidden`}>Marcar os temas<ArrowUp aria-hidden="true" className="h-4 w-4" /></a></>
@@ -370,8 +370,8 @@ function DiagnosticoGerado({ ref, diag, temas, decisoes, m, imprimir, fechar }: 
 /** Bloco recolhido: título claro e resumo de uma linha; o conteúdo só é montado ao abrir. */
 function Expansivel({ id, titulo, resumo, children }: { id: string; titulo: string; resumo: string; children: () => ReactNode }) {
   const [aberto, setAberto] = useState(false)
-  return <section aria-labelledby={id}><details className="group rounded-2xl border border-slate-blue/30 bg-white hover:border-slate-blue open:border-line" onToggle={(e) => setAberto(e.currentTarget.open)}>
-    <summary className="flex min-h-11 cursor-pointer items-center gap-3 rounded-2xl p-5 hover:bg-slate-blue/5 sm:px-7">
+  return <section aria-labelledby={id}><details className="group rounded-card border border-slate-blue/30 bg-white hover:border-slate-blue open:border-line" onToggle={(e) => setAberto(e.currentTarget.open)}>
+    <summary className="flex min-h-11 cursor-pointer items-center gap-3 rounded-card p-5 hover:bg-slate-blue/5 sm:px-7">
       <span className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-3 gap-y-1">
         <h2 id={id} className="font-display text-2xl text-obsidian sm:text-3xl">{titulo}</h2>
         <span className="text-sm text-ink-soft">{resumo}</span>
@@ -386,14 +386,14 @@ function Expansivel({ id, titulo, resumo, children }: { id: string; titulo: stri
 function ProvInfracao({ d }: { d: string }) {
   const i = plano.infracoes[d]
   if (!i) return null
-  return <span className="mt-1 block text-xs text-ink-soft"><LinkFonte sha256={i.fonte.sha256} trecho={i.trecho}>Ver o texto da REN 846</LinkFonte></span>
+  return <span className="mt-1 block text-xs text-ink-soft"><LinkFonte alvo sha256={i.fonte.sha256} trecho={i.trecho}>Ver o texto da REN 846</LinkFonte></span>
 }
 
 /** As duas redações datadas de um dispositivo, com fonte, vigência e estado. A futura segue incerta. */
 function SucessaoNoTempo({ dispositivo }: { dispositivo: string }) {
   const s = plano.sucessao_no_tempo.find((x) => x.dispositivo === dispositivo)
   if (!s) return null
-  return <div className="mt-2 rounded-lg border border-pending/50 bg-stone p-3 text-xs">
+  return <div className="mt-2 rounded-card border border-pending/50 bg-stone p-3 text-xs">
     <p className="font-semibold text-obsidian">{s.dispositivo}: duas redações em sucessão no tempo (dúvida {s.duvida}, para especialista)</p>
     <ul className="mt-2 space-y-2">{s.redacoes.map((r) => <li key={r.ato}>
       <p className="font-semibold">{r.ato} · {r.vigencia_ate ? `de ${dataBR(r.vigencia_de)} até ${dataBR(r.vigencia_ate)}` : `a partir de ${dataBR(r.vigencia_de)}`} · {r.estado === 'verified' ? 'redação conferida na fonte' : 'INCERTA: não confirmada por leitura independente'}</p>
@@ -507,12 +507,12 @@ function Porte({ setSim }: { setSim: (s: Simulacao | null) => void }) {
   }
   const rolInvalido = lerReais(rol) == null
   const fatInvalido = fat.trim() !== '' && lerReais(fat) == null
-  const campo = 'mt-1 min-h-11 w-full rounded-xl border bg-white px-3 text-base tabular-nums'
+  const campo = 'mt-1 min-h-11 w-full rounded-card border bg-white px-3 text-base tabular-nums'
   return <div className="space-y-3">
     <fieldset id="porte">
       <legend className="flex flex-wrap items-center gap-2 text-sm font-semibold">Porte da distribuidora (receita operacional líquida anual)</legend>
       <div className="mt-2 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
-        {faixas.map((x) => <label key={x.id} className="inline-flex min-h-11 cursor-pointer flex-col items-center justify-center rounded-2xl border border-slate-blue/40 bg-white px-3 py-1 text-center text-sm leading-tight text-obsidian hover:border-slate-blue hover:bg-slate-blue/5 sm:flex-row sm:gap-1 sm:sm:px-4 has-checked:border-transparent has-checked:bg-acento-escuro has-checked:font-semibold has-checked:text-white has-checked:has-checked:hover:bg-acento-escuro has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-slate-blue">
+        {faixas.map((x) => <label key={x.id} className="inline-flex min-h-11 cursor-pointer flex-col items-center justify-center rounded-card border border-slate-blue/40 bg-white px-3 py-1 text-center text-sm leading-tight text-obsidian hover:border-slate-blue hover:bg-slate-blue/5 sm:flex-row sm:gap-1 sm:sm:px-4 has-checked:border-transparent has-checked:bg-acento-escuro has-checked:font-semibold has-checked:text-white has-checked:has-checked:hover:bg-acento-escuro has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-slate-blue">
           <input type="radio" className="sr-only" name="porte" value={x.id} checked={porte === x.id} onChange={() => { setPorte(x.id); const t = numeroBR(x.base); setRol(t); aplicar(t, fat) }} />
           <span className="font-medium sm:font-normal">{x.rotulo}</span> <span className="text-xs whitespace-nowrap sm:text-sm">~{brlCurto(x.base)}</span>
         </label>)}
@@ -520,7 +520,7 @@ function Porte({ setSim }: { setSim: (s: Simulacao | null) => void }) {
     </fieldset>
     <details className="max-w-3xl print:hidden">
       <summary className={`${SUMARIO} text-sm`}><span className="min-w-0">Ajustar premissas{porte === 'livre' && sim ? ` · receita informada: ${brl(sim.base)}` : ''}</span><Chevron /></summary>
-      <div className="mt-2 grid gap-4 rounded-xl border border-line bg-white p-4 sm:grid-cols-2">
+      <div className="mt-2 grid gap-4 rounded-card border border-line bg-white p-4 sm:grid-cols-2">
         <label className="block text-sm"><span className="font-semibold">Receita operacional líquida, 12 meses (R$)</span> <Tag kind="review" label="Premissa do usuário" />
           <input inputMode="decimal" autoComplete="off" className={`${campo} ${rolInvalido ? 'border-pending' : 'border-line'}`} value={rol} aria-invalid={rolInvalido} aria-describedby="rol-ajuda"
             onChange={(e) => { setRol(e.target.value); setPorte('livre'); aplicar(e.target.value, fat) }} />
@@ -559,7 +559,7 @@ function Recomendamos({ t }: { t: Tema }) {
         {rec.provas.length > 0 && <p className="mt-1 text-xs" aria-live="polite">Marque o que vocês já têm. {marcadas.length > 0 ? <strong>Provas em mãos neste tema: {pr.porTema[t.id].x} de {pr.porTema[t.id].y}.</strong> : 'Fica só no seu navegador.'}</p>}</div>
       <div className="space-y-3">
         {rec.efeito && <div><h5 className="font-bold">Efeito financeiro de agir</h5>
-          <p className="mt-1">Regularizar antes da fiscalização pode reduzir até {pct(rec.efeito.reducaoPct)}{rec.efeito.de != null && rec.efeito.para != null ? ` (${brlCurto(rec.efeito.de)} → ${brlCurto(rec.efeito.para)})` : ''} <span className="text-xs text-ink-soft">(<LinkFonte sha256={medida?.sha256 ?? ''} trecho={medida?.trecho}>{rec.efeito.dispositivo}</LinkFonte> da REN 846; exige cessar a infração e reparar o dano)</span></p></div>}
+          <p className="mt-1">A REN 846 reduz a multa em até {pct(rec.efeito.reducaoPct)}{rec.efeito.de != null && rec.efeito.para != null ? ` (${brlCurto(rec.efeito.de)} → ${brlCurto(rec.efeito.para)})` : ''} para quem cessa a infração e repara o dano antes da fiscalização (<LinkFonte sha256={medida?.sha256 ?? ''} trecho={medida?.trecho}>{rec.efeito.dispositivo.replace('Art.', 'art.')}</LinkFonte>). Descobrir cedo reduz a exposição.</p></div>}
         {rec.defesa && <div><h5 className="font-bold">Defesa possível</h5><p className="mt-1">{rec.defesa.texto} <span className="text-xs text-ink-soft">({rec.defesa.origem})</span></p></div>}
         {rec.evite && <div><h5 className="font-bold text-evite">Evite</h5><p className="mt-1">{rec.evite} <span className="text-xs text-ink-soft">(Sugestão)</span></p></div>}
       </div>
@@ -581,7 +581,7 @@ function CartaoTema({ tema: t, posicao, diag, marcar, maiorPct }: { tema: Tema; 
   const e = exposicaoTema(t, sim, modo)
   const grupo = e && maisGrave(e.origem === 'confirmado' ? t.grupos : t.grupos_sugeridos)
   const cont = (s: Situacao) => t.contagem[s]
-  return <li id={`tema-${t.id}`} className={`rounded-2xl border border-line bg-white p-5 sm:p-7 ${diag === 'sim' ? 'opacity-80' : ''}`}>
+  return <li id={`tema-${t.id}`} className={`rounded-card border border-line bg-white p-5 sm:p-7 ${diag === 'sim' ? 'opacity-80' : ''}`}>
     <div className="flex flex-wrap items-start justify-between gap-4">
       <div className="flex min-w-0 items-start gap-3">
         <span aria-label={`Posição ${posicao}`} className="font-display grid h-10 w-10 shrink-0 place-items-center bg-stone text-xl">{posicao}</span>
@@ -652,7 +652,7 @@ function Escada({ e, maiorPct }: { e: Exposicao; maiorPct: number }) {
   ].filter((x): x is { rotulo: string; p: number } => x != null)
   const menor = ATEN_I ? comAtenuantePct(e.faixa, s, 'espontanea') : null
   return <>
-    {menor != null && <p className="mt-1 text-sm">pode cair para <strong>{emReais(menor, sim)}</strong> se regularizar antes da fiscalização ({ATEN_I!.dispositivo.replace('Art.', 'art.')})</p>}
+    {menor != null && <p className="mt-1 text-sm">pode cair para <strong>{emReais(menor, sim)}</strong> para quem cessa a infração e repara o dano antes da fiscalização ({ATEN_I!.dispositivo.replace('Art.', 'art.')})</p>}
     <ul className="mt-3 space-y-1.5" aria-label="Do teto aos atenuantes do art. 24">
       {passos.map((x) => <li key={x.rotulo} className="grid grid-cols-[6.5rem_1fr_auto] items-center gap-2 text-xs sm:grid-cols-[8rem_1fr_auto]">
         <span className="text-ink-soft">{x.rotulo}</span>
@@ -681,42 +681,43 @@ function Titulo({ o }: { o: Obrigacao }) {
 /** Só a obrigação escolhida (link "Detalhes no plano" da visão executiva); o caminho de volta fica no cabeçalho. */
 function ItemUnico({ o }: { o: Obrigacao }) {
   return <main id="plano" className="mx-auto max-w-4xl space-y-6 px-4 pt-6 pb-8 sm:px-8 sm:pt-10 md:pb-28 print:pb-10">
-    <p className="text-sm text-ink-soft">{plano.norma.titulo} · só esta obrigação</p>
-    <ul><ItemObrigacao o={o} /></ul>
+    <h1 className="text-sm text-ink-soft">{plano.norma.titulo} · só esta obrigação</h1>
+    <ul><ItemObrigacao o={o} nivel={2} /></ul>
   </main>
 }
 
-function ItemObrigacao({ o }: { o: Obrigacao }) {
+function ItemObrigacao({ o, nivel = 5 }: { o: Obrigacao; nivel?: 2 | 5 }) {
   const [aberto, setAberto] = useState(false)
-  return <li id={idDaObrigacao(o.id)} className="rounded-xl border border-line"><details className="p-4" onToggle={(e) => setAberto(e.currentTarget.open)}>
-    <summary className="-m-2 flex min-h-11 cursor-pointer items-center gap-3 rounded-lg p-2 hover:bg-slate-blue/5"><span className="min-w-0"><Titulo o={o} /><span className="ml-2 text-xs text-ink-soft">{o.prazo.texto}{o.dispositivo ? ` · ${o.dispositivo}` : ''}</span></span><Chevron /></summary>
-    {aberto && <PorQue o={o} />}
+  return <li id={idDaObrigacao(o.id)} className="rounded-card border border-line"><details className="p-4" onToggle={(e) => setAberto(e.currentTarget.open)}>
+    <summary className="-m-2 flex min-h-11 cursor-pointer items-center gap-3 rounded-card p-2 hover:bg-slate-blue/5"><span className="min-w-0"><Titulo o={o} /><span className="ml-2 text-xs text-ink-soft">{o.prazo.texto}{o.dispositivo ? ` · ${o.dispositivo}` : ''}</span></span><Chevron /></summary>
+    {aberto && <PorQue o={o} nivel={nivel} />}
   </details></li>
 }
 
-function PorQue({ o }: { o: Obrigacao }) {
+function PorQue({ o, nivel }: { o: Obrigacao; nivel: 2 | 3 | 4 | 5 }) {
+  const H = `h${nivel}` as const
   const rascunhos = rascunhosDoItem(plano.rascunhos_aneel, o.id)
   return <div className="mt-4 space-y-4 text-sm leading-relaxed">
       <ComparacaoAnterior o={o} />
-      <RevisaoLocal o={o} />
-      <div><h5 className="font-semibold">O que a norma diz <Tag kind="source" /></h5>
+      <RevisaoLocal o={o} nivel={nivel} />
+      <div><H className="font-semibold">O que a norma diz <Tag kind="source" /></H>
         {o.sujeito_implicito && <p className="mt-1 text-xs font-semibold">Sujeito implícito (a revisar): o texto não diz “a distribuidora”; contamos como dever dela por ser norma dirigida às distribuidoras.</p>}
         {o.trecho ? <><blockquote className="mt-2 border-l-2 border-bronze bg-ivory p-3">“{o.trecho}”</blockquote><p className="mt-1 text-xs text-ink-soft"><LinkFonte sha256={plano.norma.sha256} trecho={o.trecho}>{o.dispositivo}</LinkFonte> · trecho literal conferido na fonte · <LinkFonte sha256={plano.norma.sha256} trecho={o.trecho}>{plano.norma.titulo}</LinkFonte></p></>
           : <p className="mt-1">Sem citação verificada: confira o dispositivo na fonte. {o.motivo_sem_calculo}</p>}</div>
-      <div><h5 className="font-semibold">Infração da REN 846</h5>
+      <div><H className="font-semibold">Infração da REN 846</H>
         {o.enquadramento.map((e) => <blockquote key={e.dispositivo} className="mt-2 border-l-2 border-slate-blue bg-ivory p-3"><strong><LinkFonte sha256={plano.infracoes[e.dispositivo].fonte.sha256} trecho={plano.infracoes[e.dispositivo].trecho}>{e.dispositivo}</LinkFonte> · {rotuloDoGrupo(e.grupo)}</strong> <AjudaGrupos p={plano} /> <span className="text-xs text-ink-soft">(o texto da obrigação nomeia o instrumento desta infração)</span><ProvInfracao d={e.dispositivo} /><p>“{plano.infracoes[e.dispositivo].trecho}”</p></blockquote>)}
-        {!o.enquadramento.length && o.ia && <div className="mt-2 rounded-lg border border-dashed border-slate-blue/40 p-3">
+        {!o.enquadramento.length && o.ia && <div className="mt-2 rounded-card border border-dashed border-slate-blue/40 p-3">
           <p className="flex flex-wrap gap-2"><Tag kind="ai" /><Tag kind="review" /></p>
           <p className="mt-2"><strong><LinkFonte sha256={plano.infracoes[o.ia.dispositivo].fonte.sha256} trecho={plano.infracoes[o.ia.dispositivo].trecho}>{o.ia.dispositivo}</LinkFonte> · {rotuloDoGrupo(o.ia.grupo)}</strong> <AjudaGrupos p={plano} />: “{plano.infracoes[o.ia.dispositivo].trecho}”</p><ProvInfracao d={o.ia.dispositivo} />
           <p className="mt-1 text-ink-soft">{o.ia.justificativa}</p>
           {o.ia.duvida && <SucessaoNoTempo dispositivo={o.ia.dispositivo} />}
           <p className="mt-1 text-xs">Entra só no cenário preliminar, marcada como sugerida, até uma pessoa confirmar.</p></div>}
         {!o.enquadramento.length && !o.ia && <p className="mt-1">Enquadramento a confirmar.</p>}</div>
-      <div><h5 className="font-semibold">Prazo</h5><p>{o.prazo.texto}{o.prazo.provisorio ? '. Data provisória: calculada a partir da publicação da norma, aguarda confirmação da contagem por uma pessoa.' : '.'}</p>
+      <div><H className="font-semibold">Prazo</H><p>{o.prazo.texto}{o.prazo.provisorio ? '. Data provisória: calculada a partir da publicação da norma, aguarda confirmação da contagem por uma pessoa.' : '.'}</p>
         {o.marco?.trecho && <blockquote className="mt-2 border-l-2 border-bronze bg-ivory p-3"><strong><LinkFonte sha256={plano.norma.sha256} trecho={o.marco.trecho}>{o.marco.dispositivo}</LinkFonte></strong> · “{o.marco.trecho}”</blockquote>}</div>
-      {o.premissas.length > 0 && <div><h5 className="font-semibold">Premissas da faixa</h5><ul className="list-disc space-y-1 pl-5">{o.premissas.map((p) => <li key={p}>{p}</li>)}</ul></div>}
-      {o.evidencias.length > 0 && <div><h5 className="font-semibold">Como provar <Tag kind="review" label="Sugestão" /></h5><ul className="list-disc space-y-1 pl-5">{o.evidencias.map((e) => <li key={e.id}>{plano.evidencias[e.id]}: <span className="text-ink-soft">“…{e.trecho}…”</span></li>)}</ul></div>}
-      {rascunhos.length > 0 && <details className="border border-line p-3"><summary className="cursor-pointer font-semibold">Rascunho de pergunta à ANEEL ({rascunhos.length})</summary><div className="mt-3"><RascunhosAneel rascunhos={rascunhos} /></div></details>}
+      {o.premissas.length > 0 && <div><H className="font-semibold">Premissas da faixa</H><ul className="list-disc space-y-1 pl-5">{o.premissas.map((p) => <li key={p}>{p}</li>)}</ul></div>}
+      {o.evidencias.length > 0 && <div><H className="font-semibold">Como provar <Tag kind="review" label="Sugestão" /></H><ul className="list-disc space-y-1 pl-5">{o.evidencias.map((e) => <li key={e.id}>{plano.evidencias[e.id]}: <span className="text-ink-soft">“…{e.trecho}…”</span></li>)}</ul></div>}
+      {rascunhos.length > 0 && <details className="border border-line p-3"><summary className="flex min-h-11 cursor-pointer items-center font-semibold">Rascunho de pergunta à ANEEL ({rascunhos.length})</summary><div className="mt-3"><RascunhosAneel rascunhos={rascunhos} /></div></details>}
       <p className="text-xs text-ink-soft">Tema: {o.motivo_tema}.</p>
     </div>
 }
@@ -726,8 +727,8 @@ const SELO_ANALISE = plano.analise.rotulo.includes('revisar com o jurídico') ? 
 /** Análise regulatória preliminar do tema: recolhida; o conteúdo só é montado ao abrir (ou na impressão). */
 function AnalisePreliminar({ t }: { t: Tema }) {
   const [aberto, setAberto] = useState(false)
-  return <details className="mt-5 rounded-xl border border-slate-blue/30 bg-ivory open:border-line" onToggle={(e) => setAberto(e.currentTarget.open)}>
-    <summary className="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl px-4 py-2 font-semibold text-slate-blue hover:bg-slate-blue/5"><span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">Análise regulatória preliminar <span className="text-xs font-normal text-ink-soft">tipo de obrigação, como cumprir, o que provar</span></span><Chevron /></summary>
+  return <details className="mt-5 rounded-card border border-slate-blue/30 bg-ivory open:border-line" onToggle={(e) => setAberto(e.currentTarget.open)}>
+    <summary className="flex min-h-11 cursor-pointer items-center gap-3 rounded-card px-4 py-2 font-semibold text-slate-blue hover:bg-slate-blue/5"><span className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">Análise regulatória preliminar <span className="text-xs font-normal text-ink-soft">tipo de obrigação, como cumprir, o que provar</span></span><Chevron /></summary>
     {aberto && <ConteudoAnalise t={t} />}
   </details>
 }
@@ -735,7 +736,7 @@ function AnalisePreliminar({ t }: { t: Tema }) {
 function DependenciaAto({ itens }: { itens: { obrigacao?: string; id: string; trecho_literal: string }[] }) {
   const ato = itens.filter((d) => d.id === 'ato_da_aneel')
   const outros = itens.filter((d) => d.id !== 'ato_da_aneel')
-  const bloco = (titulo: string, lista: typeof itens) => lista.length > 0 && <div className="rounded-lg border border-pending/50 bg-stone p-3">
+  const bloco = (titulo: string, lista: typeof itens) => lista.length > 0 && <div className="rounded-card border border-pending/50 bg-stone p-3">
     <p className="flex items-start gap-2 font-semibold text-obsidian"><AlertTriangle aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-pending" />{titulo}</p>
     {lista.map((d) => <figure key={`${d.obrigacao ?? ''}${d.trecho_literal}`} className="mt-2">
       <blockquote className="border-l-2 border-bronze bg-white p-2 text-sm">“{d.trecho_literal}”</blockquote>
@@ -752,10 +753,10 @@ function ConteudoAnalise({ t }: { t: Tema }) {
   const a = plano.analise
   const pratica = a.pratica_por_tema[t.id] ? a.dependencias[a.pratica_por_tema[t.id]] : undefined
   return <div className="space-y-5 px-4 pb-4 text-sm leading-relaxed">
-    <p className="inline-block rounded-md border border-pending/50 bg-stone px-2.5 py-1 text-xs font-semibold text-pending">{SELO_ANALISE}</p>
+    <p className="inline-block rounded-card border border-pending/50 bg-stone px-2.5 py-1 text-xs font-semibold text-pending">{SELO_ANALISE}</p>
     {t.dependencias_no_texto.length > 0 && <DependenciaAto itens={t.dependencias_no_texto} />}
     {t.principais.map((id) => <AnaliseObrigacao key={id} o={obrigacao(id)} />)}
-    {pratica && <div className="rounded-lg border border-dashed border-line p-3 text-xs">
+    {pratica && <div className="rounded-card border border-dashed border-line p-3 text-xs">
       <h5 className="text-sm font-semibold">Prática conhecida (fora do texto da norma) <Tag kind="review" label="Sugestão" /></h5>
       <p className="mt-1 font-medium">{pratica.nome}</p>
       <p className="mt-1 text-ink-soft">{pratica.cautela}</p>
@@ -812,11 +813,11 @@ function LinhaDoTempo() {
   return <div>
     <p className="max-w-3xl text-sm text-ink-soft">Datas calculadas a partir do texto, a confirmar. {plano.linha_do_tempo.depois.length > 0 && `${plano.linha_do_tempo.depois.length} vencem depois de 90 dias.`}</p>
     <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-      {colunas.map((c) => <div key={c.titulo} className="rounded-2xl border border-line bg-white p-5">
+      {colunas.map((c) => <div key={c.titulo} className="rounded-card border border-line bg-white p-5">
         <h3 className="font-semibold">{c.titulo} <span className="text-ink-soft">({c.ids.length})</span></h3>
         {c.ids.length ? <ul className="mt-3 space-y-3 text-sm">{c.ids.map((id) => { const o = obrigacao(id); return <li key={id}><Titulo o={o} /><p className="text-xs text-ink-soft">{o.prazo.texto} · {nomeTema.get(o.tema)}</p></li> })}</ul> : <p className="mt-3 text-sm text-ink-soft">{c.vazio}</p>}
       </div>)}
-      <div className="rounded-2xl border border-line bg-white p-5">
+      <div className="rounded-card border border-line bg-white p-5">
         <h3 className="font-semibold">Sem data <span className="text-ink-soft">({semData.length})</span></h3>
         <p className="mt-1 text-xs text-ink-soft">{plano.linha_do_tempo.evento.length} dependem de um evento ainda sem data; {plano.linha_do_tempo.sem_prazo.length} não têm prazo no texto.</p>
         <ul className="mt-3 space-y-1 text-sm">{porTema.map(([nome, n]) => <li key={nome} className="flex justify-between gap-3"><span>{nome}</span><span className="text-ink-soft">{n}</span></li>)}</ul>
@@ -835,7 +836,7 @@ function Citado({ c }: { c: Citacao }) {
 }
 
 function Interpretacao({ children }: { children: ReactNode }) {
-  return <div className="mt-3 rounded-lg border border-dashed border-slate-blue/40 p-3 text-sm"><Tag kind="review" label="Interpretação · aguarda revisão humana" /><div className="mt-2 space-y-1">{children}</div></div>
+  return <div className="mt-3 rounded-card border border-dashed border-slate-blue/40 p-3 text-sm"><Tag kind="review" label="Interpretação · aguarda revisão humana" /><div className="mt-2 space-y-1">{children}</div></div>
 }
 
 function ComoReduzir({ temas }: { temas: Tema[] }) {
@@ -856,7 +857,7 @@ function ComoReduzir({ temas }: { temas: Tema[] }) {
 }
 
 function CartaoMedida({ m }: { m: Medida }) {
-  return <article className="rounded-2xl border border-line bg-white p-5">
+  return <article className="rounded-card border border-line bg-white p-5">
     <div className="flex flex-wrap items-baseline justify-between gap-2">
       <h3 className="font-semibold leading-snug">{m.nome}</h3>
       <span className={`px-2.5 py-0.5 text-xs font-semibold ${m.percentual != null ? 'bg-slate-blue text-ivory' : 'bg-stone text-ink-soft'}`}>{m.percentual != null ? `−${pct(m.percentual)}` : 'o texto não fixa percentual'}</span>
@@ -890,7 +891,7 @@ function ReducaoTema({ t }: { t: Tema }) {
   const s = sim ?? SIM_INICIAL
   const e = exposicaoTema(t, sim, modo)
   const f = e?.faixa
-  return <li className="rounded-2xl border border-line bg-white p-5 sm:p-6">
+  return <li className="rounded-card border border-line bg-white p-5 sm:p-6">
     <h4 className="font-display text-xl leading-tight">{t.nome} <span className="text-sm text-ink-soft">· {t.n} {t.n === 1 ? 'obrigação' : 'obrigações'}</span></h4>
     <dl className="mt-4 grid gap-5 text-sm md:grid-cols-3">
       <div><dt className="flex flex-wrap items-center gap-1 text-ink-soft">Exposição por infração <Tag kind="estimate" />{e?.origem === 'sugerido' && <Sugerido />}</dt>
