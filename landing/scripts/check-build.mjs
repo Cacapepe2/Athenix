@@ -2,13 +2,20 @@ import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { paginasEstaticas as pages } from './page-meta.mjs'
 import { gruposSemNome } from '../src/content/trava.ts'
-const { rewrites } = JSON.parse(await readFile('vercel.json', 'utf8'))
+const { routes } = JSON.parse(await readFile('vercel.json', 'utf8'))
 const sitemap = await readFile('dist/sitemap.xml', 'utf8')
 for (const p of pages) {
   assert.ok(sitemap.includes(`<loc>https://athenix-two.vercel.app${p.url}</loc>`), p.url)
-  if (p.url !== p.path) {
-    const regra = rewrites.find(r => r.source === p.path && r.has.some(h => h.type === 'query' && h.key === 'norma' && h.value === p.slug))
-    assert.equal(regra?.destination, '/' + p.file, p.url)
+  // Os HTMLs padrão já existem no disco. Só uma rota prioritária deve substituí-los.
+  for (const path of new Set([p.path, p.path + '/'])) {
+    const query = new URL(p.url, 'https://athenix-two.vercel.app').searchParams
+    const regra = routes.find(r => new RegExp(r.src).test(path) &&
+      r.has.every(h => h.type === 'query' && h.value === query.get(h.key)))
+    if (p.url === p.path) assert.equal(regra, undefined, p.url)
+    else {
+      assert.equal(regra?.override, true, p.url)
+      assert.equal(regra.dest, '/' + p.file, p.url)
+    }
   }
   const html = await readFile(`dist/${p.file}`, 'utf8')
   assert.ok(html.includes(`rel="canonical" href="https://athenix-two.vercel.app${p.url}"`))
