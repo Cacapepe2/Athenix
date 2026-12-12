@@ -1,4 +1,5 @@
 import { RascunhosAneel } from './RascunhosAneel'
+import { Caminho } from './Caminho'
 import { rascunhosDoItem } from '../../content/rascunhos-aneel'
 import { LinkFonte } from '../ui/LinkFonte'
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode, type Ref } from 'react'
@@ -233,6 +234,8 @@ export function PlanoPage() {
           </section>
         </div>
       </section>
+
+      <Caminho />
 
       <BlocosObrigacoes todos={blocos} filtros={filtros} mudar={mudarFiltros} />
 

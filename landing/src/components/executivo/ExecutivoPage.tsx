@@ -2,11 +2,13 @@ import { LinkFonte } from '../ui/LinkFonte'
 import { SeloPreliminar, ValorInfracao } from '../ui/ValorInfracao'
 import { useEffect, useRef, useState } from 'react'
 import { MousePointerClick } from 'lucide-react'
-import { NORMA_PADRAO, NORMAS, norma as dadosDa, prazos, queda, textoContagem, top5, urlPlanoCompleto, urlRelatorio, valorGeral, type LinhaTop5 } from '../../content/executivo'
+import { NORMA_PADRAO, NORMAS, norma as dadosDa, prazoCurto, tituloCurto, prazos, queda, textoContagem, top5, urlPlanoCompleto, urlRelatorio, valorGeral, type LinhaTop5 } from '../../content/executivo'
 import { RespostasProvider, useRespostas } from '../plano/Respostas'
 import { LayoutDemo } from '../demo/LayoutDemo'
 import { prontidao } from '../../content/prontidao'
 import { useHoje } from '../../hooks/useHoje'
+import { useFeitas } from '../plano/Caminho'
+import { ondeEstou, ordenarRota } from '../../content/rota'
 import { textoDeveresCriados } from '../../content/comparacao'
 import { brlCurto, dataBR, normaDaUrl, pct, textoVencidas, type NormaId, type Simulacao } from '../../content/plano'
 
@@ -113,6 +115,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
       </div>
       {pr.algumaMarcada && <div className={COLUNA_NUMERO}><span className={grande}>{pr.geral.x} de {pr.geral.y}</span><span className={LEGENDA}>provas em mãos</span><span className={DETALHE}>checklist sugerido</span></div>}
     </section>
+    <SeuCaminho normaId={normaId} hoje={hoje} />
 
     <section aria-labelledby="comece-por" className="flex flex-col gap-3.5">
       <div className="flex items-start gap-3">
@@ -199,4 +202,19 @@ function Painel({ l, fechar }: { l: LinhaTop5; fechar: () => void }) {
       </div>}
     </div>
   </div>
+}
+
+/** "Você está aqui" e o próximo passo da rota (content/rota.ts), só depois de montar: dependem da data e do navegador. */
+function SeuCaminho({ normaId, hoje }: { normaId: NormaId; hoje: string | null }) {
+  const { feitas, pronto } = useFeitas(normaId)
+  const obs = dadosDa(normaId).dados.obrigacoes
+  const c = ondeEstou(obs, feitas)
+  const proximo = ordenarRota(obs, feitas)[0]
+  return <section aria-label="Seu caminho nesta norma" aria-live="polite" className="flex flex-wrap items-center gap-x-4 gap-y-1 border-[length:var(--borda-forte)] border-obsidian px-4 py-2 text-sm">
+    {hoje && pronto ? <>
+      <span><strong>Você está aqui:</strong> {c.vencidas} vencidas · {c.emDia} em dia · {c.feitas} marcadas como feitas</span>
+      <span className="min-w-0 [overflow-wrap:anywhere]"><strong>Próximo passo:</strong> {proximo ? `${tituloCurto(proximo)} (${prazoCurto(proximo)})` : 'nada na rota'}</span>
+    </> : <span>Seu caminho: contando com a data de hoje…</span>}
+    <a href={`${urlPlanoCompleto(normaId)}#caminho`} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver seu caminho →</a>
+  </section>
 }
