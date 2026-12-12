@@ -529,7 +529,80 @@ def aplicar(rows, extraction):
                 "confirmação humana pendente.",
             }
         )
+    artigos = {_rotulo_unidade(u): u for u in _artigos_proprios(extraction["units"])}
+    for row in rows:
+        ancora = next((a for a in row.get("anchors", []) if a.get("state") == "verified"), None)
+        unidade = por_id.get(ancora["unit_id"]) if ancora else None
+        pai = por_id.get(unidade["parent"]) if unidade and unidade.get("parent") else None
+        prazo = fim_do_periodo_remetido((ancora or {}).get("quote", ""), artigos) or (
+            fim_do_periodo_remetido(pai["text"], artigos) if pai else None
+        )
+        if prazo and not any(d.get("date") for d in row.get("deadlines", [])):
+            row.setdefault("deadlines", []).append(prazo)
     return relatorio(regras, marcos)
+
+
+# Dever que começa quando acaba um período definido em OUTRO artigo da mesma norma ("Encerrado o período
+# transitório previsto nos arts. 3º e 4º"): a data final vem do texto do artigo citado ("de janeiro a
+# junho de 2027", "até 30 de junho de 2027"); sem data escrita lá, nada é presumido.
+PERIODO_REMETIDO = re.compile(
+    r"\b(?:encerrad[oa]|find[oa]|ap[óo]s\s+o\s+t[ée]rmino\s+d[oa]|ao\s+fim\s+d[oa])\s+(?:o\s+)?"
+    r"per[íi]odo\s+(?:transit[óo]rio|de\s+transi[çc][ãa]o|de\s+adequa[çc][ãa]o)\s+"
+    r"(?:previsto|definido|estabelecido|fixado|de\s+que\s+trata)m?\s+(?:n[oa]s?\s+)?"
+    rf"(arts?\.?\s*{ART}(?:\s*(?:,|\be\b)\s*{ART})*)",
+    re.I,
+)
+MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
+_MES = "|".join(MESES) + "|marco"
+FIM_DE_PERIODO = re.compile(
+    rf"\bde\s+(?:{_MES})(?:\s+de\s+\d{{4}})?\s+a\s+({_MES})\s+de\s+(\d{{4}})"
+    rf"|\baté\s+(\d{{1,2}})[ºo°]?\s+de\s+({_MES})\s+de\s+(\d{{4}})",
+    re.I,
+)
+
+
+def _mes(nome):
+    return MESES.index(nome.lower().replace("marco", "março")) + 1
+
+
+def _ultimo_dia(ano, mes):
+    return (date(ano + mes // 12, mes % 12 + 1, 1) - date.resolution).isoformat()
+
+
+def fim_do_periodo_remetido(texto, artigos):
+    """Prazo provisório na data final do período que o texto remete a outro artigo da mesma norma."""
+    m = PERIODO_REMETIDO.search(texto or "")
+    if not m:
+        return None
+    achados = []
+    for rotulo in _lista_arts(m.group(1)):
+        art = artigos.get(rotulo)
+        for f in FIM_DE_PERIODO.finditer(art["text"] if art else ""):
+            if f.group(1):
+                fim = _ultimo_dia(int(f.group(2)), _mes(f.group(1)))
+            else:
+                fim = date(int(f.group(5)), _mes(f.group(4)), int(f.group(3))).isoformat()
+            achados.append((fim, art, f.group(0)))
+    if not achados:
+        return None
+    fim, art, trecho = max(achados, key=lambda a: a[0])
+    dispositivo = art["label"].strip().rstrip(".")
+    return {
+        "unit_id": art["id"],
+        "quantity": None,
+        "unit": "periodo",
+        "landmark": "event",
+        "event": f"Fim do período transitório ({dispositivo})",
+        "quote": trecho,
+        "direction": 1,
+        "convention": "periodo_remetido_v1",
+        "inherited": False,
+        "date": fim,
+        "base": None,
+        "state": "provisional",
+        "explanation": f"Fim do período definido em {dispositivo} ({trecho}), ao qual o dispositivo remete; "
+        "confirmação humana pendente.",
+    }
 
 
 def relatorio(regras, marcos):

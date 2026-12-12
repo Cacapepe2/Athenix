@@ -457,3 +457,48 @@ def test_regra_de_prazo_nao_apaga_dever_proprio_ou_referencia_ausente(rn1137):
     row = {"anchors": [{"unit_id": inciso["id"], "state": "verified"}]}
     vigencia.aplicar([row], copia)
     assert not row.get("regra_de_transicao")
+
+
+def test_periodo_remetido_a_outro_artigo_vira_prazo_provisorio_na_data_final():
+    artigos = {
+        "3": {
+            "id": "u3",
+            "label": "Art. 3º",
+            "text": "Art. 3º Fica estabelecido período transitório "
+            "correspondente ao período de faturamento de janeiro a junho de 2027, para adequação.",
+        },
+        "4": {
+            "id": "u4",
+            "label": "Art. 4º",
+            "text": "Art. 4º Durante o período transitório, ficam dispensadas...",
+        },
+    }
+    p = vigencia.fim_do_periodo_remetido(
+        "Art. 9º Encerrado o período transitório previsto nos arts. 3º e 4º, as distribuidoras deverão incorporar...",
+        artigos,
+    )
+    assert p["date"] == "2027-06-30" and p["state"] == "provisional" and p["unit_id"] == "u3"
+    assert p["quote"] == "de janeiro a junho de 2027" and "Art. 3º" in p["event"]
+    artigos["3"]["text"] = "Art. 3º O período transitório vai até 15 de março de 2027."
+    assert (
+        vigencia.fim_do_periodo_remetido(
+            "Findo o período de adequação previsto no art. 3º, ...", artigos
+        )["date"]
+        == "2027-03-15"
+    )
+    # Sem data escrita no artigo citado, ou sem remissão a artigo: nada é presumido.
+    artigos["3"]["text"] = (
+        "Art. 3º O período transitório dura 365 dias da entrada em vigor do encargo."
+    )
+    assert (
+        vigencia.fim_do_periodo_remetido(
+            "Encerrado o período transitório previsto no art. 3º, ...", artigos
+        )
+        is None
+    )
+    assert (
+        vigencia.fim_do_periodo_remetido(
+            "Encerrado o período transitório, as informações deverão...", artigos
+        )
+        is None
+    )
