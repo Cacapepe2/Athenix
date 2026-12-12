@@ -1,6 +1,16 @@
 /* ÚNICO lugar com cor, fonte, raio, borda, sombra e tempo de animação do site.
    Mudou a identidade? Mude só aqui. Guia: docs/IDENTIDADE_VISUAL.md.
    Tema alternativo para teste: acrescente ?tema=alternativo à URL (bloco [data-tema] no fim). */
+
+/* Só o subconjunto latin da Inter Tight (o português cabe nele); o pacote inteiro declara 7.
+   O prerender (scripts/prerender.mjs) pré-carrega este arquivo. */
+@font-face {
+  font-family: "Inter Tight Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../../node_modules/@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2") format("woff2-variations");
+}
 :root {
   --cor-fundo: #ffffff;
   --cor-texto: #111111;

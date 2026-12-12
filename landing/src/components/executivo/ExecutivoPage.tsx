@@ -80,6 +80,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
         </div>
       </div>
     </header>
+    <h1 className="sr-only">Visão executiva do plano de ação: quanto pode custar, o que vence e o que fazer primeiro</h1>
 
     {p.comparacao_anterior && <p aria-label="Resumo da comparação histórica" className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm"><strong>{textoDeveresCriados(p)}</strong><small className="text-xs">Base: Módulo 4 do PRODIST ({p.comparacao_anterior.resumo.sem_fonte} registros sem histórico anterior e {p.comparacao_anterior.resumo.divergencias_v3} com divergências entre a v3 e a RN)</small></p>}
     <section aria-label="Resumo" aria-live="polite" className={`grid gap-x-8 gap-y-1.5 ${pr.algumaMarcada ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>

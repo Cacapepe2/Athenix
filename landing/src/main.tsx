@@ -1,6 +1,5 @@
 import { StrictMode, type ReactNode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
-import '@fontsource-variable/inter-tight'
 import './index.css'
 import { aplicarTema } from './tema'
 import App, { isDemo, isExecutivo } from './App'
