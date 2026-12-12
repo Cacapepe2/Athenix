@@ -27,4 +27,8 @@ A fronteira exige origem correspondente ao próprio site e cabeçalho específic
 uma execução por instância e dez pedidos por cinco minutos por instância. Essa cota não é global:
 antes de divulgação ampla, adicionar limite compartilhado/WAF e autenticação conforme o uso.
 O endpoint público faz apenas processamento temporário, não dá acesso ao banco autenticado local.
+O corpo deve corresponder ao tamanho declarado; framing ambíguo e compressão adicional são
+recusados. O nome exibido perde caminhos e caracteres de controle. O subprocesso recebe somente
+variáveis necessárias ao runtime, sem herdar as credenciais da hospedagem. A extração do pacote
+interno exige caminhos contidos no diretório de destino e uma marca de conclusão do cache.
 Os checks anteriores da auditoria precedem esta mudança; validar o fluxo de upload separadamente.
