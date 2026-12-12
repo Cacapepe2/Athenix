@@ -28,7 +28,7 @@ export const hero = {
   subtitle:
     'Lê uma norma da ANEEL e devolve o plano de ação: o que a distribuidora deve fazer, qual área, até quando e quanto pode custar não fazer, com o trecho exato da norma.',
   audience: 'Para distribuidoras de energia: equipes de Regulação e Compliance.',
-  primary: { href: '/demo/executivo', label: 'Ver demonstração' },
+  primary: { href: '/demo/inicio', label: 'Ver demonstração' },
   secondary: { href: '/demo', label: 'Abrir o plano completo' },
   status: 'Iniciativa em validação · MVP em desenvolvimento',
   // Números do README (seção Qualidade): 15,5 s medidos na RN 1.137; 608 testes do motor + 127 do site.

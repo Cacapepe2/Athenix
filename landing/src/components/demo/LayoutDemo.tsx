@@ -1,0 +1,72 @@
+import { useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { Menu, X } from 'lucide-react'
+import { LogoMark } from '../ui/Logo'
+import { armazemDoNavegador } from '../../content/respostas'
+
+export type PaginaDemo = 'inicio' | 'executivo' | 'plano'
+const ITENS: { id: PaginaDemo; href: string; rotulo: string }[] = [
+  { id: 'inicio', href: '/demo/inicio', rotulo: 'Home' },
+  { id: 'executivo', href: '/demo/executivo', rotulo: 'Visão executiva' },
+  { id: 'plano', href: '/demo', rotulo: 'Plano completo' },
+]
+
+/** Layout das páginas da demo: sidebar fixa (menu recolhível no celular) e o conteúdo ao lado.
+ *  `children` traz o próprio <header>/<main> da página (a executiva e o plano já têm o seu). */
+export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: ReactNode }) {
+  const [aberto, setAberto] = useState(false)
+  return <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)]">
+    <div className="sticky top-0 z-30 border-b-[length:var(--borda-forte)] border-obsidian bg-white lg:h-screen lg:border-r-[length:var(--borda-forte)] lg:border-b-0">
+      <div className="flex items-center justify-between gap-2 px-4 py-2 lg:hidden">
+        <a href="/" className="inline-flex min-h-11 items-center gap-2 text-lg font-bold"><LogoMark />Athenix</a>
+        <button type="button" className="botao" aria-expanded={aberto} aria-controls="menu-demo" onClick={() => setAberto(!aberto)}>
+          {aberto ? <X aria-hidden="true" className="h-4 w-4" /> : <Menu aria-hidden="true" className="h-4 w-4" />}{aberto ? 'Fechar menu' : 'Menu'}
+        </button>
+      </div>
+      <div id="menu-demo" className={`${aberto ? 'flex' : 'hidden'} flex-col justify-between gap-6 px-4 pb-4 lg:flex lg:h-full lg:py-6`}>
+        <nav aria-label="Menu da demonstração">
+          <a href="/" className="mb-6 hidden min-h-11 items-center gap-2 text-xl font-bold lg:inline-flex"><LogoMark />Athenix</a>
+          <ul className="flex flex-col gap-1">
+            {ITENS.map((i) => <li key={i.id}><a href={i.href} aria-current={i.id === atual ? 'page' : undefined} className="menu-topico px-2">{i.rotulo}</a></li>)}
+          </ul>
+        </nav>
+        <Duvidas />
+      </div>
+    </div>
+    <div className="min-w-0">{children}</div>
+  </div>
+}
+
+// "Buscar na norma" entra aqui como segunda aba (tablist) quando existir.
+function Duvidas() {
+  const dialogo = useRef<HTMLDialogElement>(null)
+  const [recebido, setRecebido] = useState(false)
+  const enviar = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault()
+    const f = new FormData(e.currentTarget)
+    const a = armazemDoNavegador()
+    try {
+      const lista = JSON.parse(a?.getItem('athenix:demo:duvidas') ?? '[]') as unknown[]
+      a?.setItem('athenix:demo:duvidas', JSON.stringify([...lista, { email: f.get('email'), duvida: f.get('duvida'), em: new Date().toISOString() }]))
+    } catch { /* sem storage: só a mensagem */ }
+    setRecebido(true)
+    e.currentTarget.reset()
+  }
+  return <>
+    <button type="button" className="botao w-full justify-start" aria-haspopup="dialog" aria-controls="dialogo-duvidas" onClick={() => { setRecebido(false); dialogo.current?.showModal() }}>
+      <LogoMark className="h-6 w-6" /><span className="cartao px-2 py-0.5 text-sm">Tire suas dúvidas</span>
+    </button>
+    {/* <dialog> nativo: prende o foco, Esc fecha e o foco volta ao botão. */}
+    <dialog ref={dialogo} id="dialogo-duvidas" aria-labelledby="titulo-duvidas" className="cartao m-auto w-[min(92vw,440px)] bg-white p-5 text-obsidian backdrop:bg-obsidian/50">
+      <div className="mb-4 flex items-start justify-between gap-3">
+        <h2 id="titulo-duvidas" className="text-xl font-bold">Tire suas dúvidas</h2>
+        <button type="button" className="botao px-3" aria-label="Fechar" onClick={() => dialogo.current?.close()}><X aria-hidden="true" className="h-4 w-4" /></button>
+      </div>
+      <form onSubmit={enviar} className="flex flex-col gap-3 text-[15px]">
+        <label className="flex flex-col gap-1 font-semibold">E-mail<input name="email" type="email" required autoComplete="email" className="cartao min-h-11 px-3 font-normal" /></label>
+        <label className="flex flex-col gap-1 font-semibold">Dúvida<textarea name="duvida" required rows={4} className="cartao px-3 py-2 font-normal" /></label>
+        <button type="submit" className="botao botao-escuro">Enviar dúvida</button>
+        <p role="status" className="text-sm">{recebido ? 'Recebido. Demonstração: nada foi enviado.' : ''}</p>
+      </form>
+    </dialog>
+  </>
+}

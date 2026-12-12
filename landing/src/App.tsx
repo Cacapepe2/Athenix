@@ -15,9 +15,10 @@ import { Closing } from './components/sections/Closing'
 
 export const isDemo = (path: string) => /^\/demo\/?$/.test(path)
 export const isExecutivo = (path: string) => /^\/demo\/executivo\/?$/.test(path)
+export const isInicio = (path: string) => /^\/demo\/inicio\/?$/.test(path)
 
-/** `demo` e `executivo`: as páginas /demo e /demo/executivo, passadas pelo ponto de entrada (no navegador, carregadas à parte). */
-export default function App({ path = '/', demo, executivo }: { path?: string; demo?: ReactNode; executivo?: ReactNode }) {
+/** `demo`, `executivo` e `inicio`: as páginas /demo, /demo/executivo e /demo/inicio, passadas pelo ponto de entrada (no navegador, carregadas à parte). */
+export default function App({ path = '/', demo, executivo, inicio }: { path?: string; demo?: ReactNode; executivo?: ReactNode; inicio?: ReactNode }) {
   const reduce = useReducedMotion() ?? false
   useEffect(() => {
     const onClick = (e: MouseEvent) => handleAnchorClick(e, reduce)
@@ -28,7 +29,7 @@ export default function App({ path = '/', demo, executivo }: { path?: string; de
   return (
     // reducedMotion="user": respeita prefers-reduced-motion em todas as animações do Motion.
     <MotionConfig reducedMotion="user">
-      {isExecutivo(path) ? executivo : isDemo(path) ? demo : <>
+      {isInicio(path) ? inicio : isExecutivo(path) ? executivo : isDemo(path) ? demo : <>
       <Header />
       <main id="conteudo">
         <Hero />
