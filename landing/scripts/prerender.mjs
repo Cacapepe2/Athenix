@@ -1,4 +1,4 @@
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
 import { dirname, resolve } from 'node:path'
 import { pages } from './page-meta.mjs'
@@ -8,6 +8,10 @@ const template = await readFile(resolve('dist/index.html'), 'utf8')
 const { render, diaDoBuild } = await import(pathToFileURL(resolve('dist-ssr/entry-server.js')).href)
 const escape = (s) => s.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
 if (!template.includes(empty)) throw new Error('HTML sem ponto de pré-renderização')
+// Pré-carrega a única fonte da página (subconjunto latin, declarado em src/index.css).
+const fonte = (await readdir(resolve('dist/assets'))).find((f) => /^inter-tight-latin-wght-normal-.*\.woff2$/.test(f))
+if (!fonte) throw new Error('Fonte latin da Inter Tight não encontrada em dist/assets')
+const preload = `<link rel="preload" href="/assets/${fonte}" as="font" type="font/woff2" crossorigin />`
 for (const page of pages) {
   const body = render(page.path)
   if (body.length < 1000) throw new Error(`Pré-renderização incompleta: ${page.path}`)
@@ -16,7 +20,7 @@ for (const page of pages) {
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${escape(page.description)}" />`)
     .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${escape(page.title)}" />`)
     .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${escape(page.description)}" />`)
-    .replace('</head>', `<link rel="canonical" href="https://athenix-two.vercel.app${page.path}" /><meta property="og:url" content="https://athenix-two.vercel.app${page.path}" /><meta name="twitter:title" content="${escape(page.title)}" /><meta name="twitter:description" content="${escape(page.description)}" /></head>`)
+    .replace('</head>', `${preload}<link rel="canonical" href="https://athenix-two.vercel.app${page.path}" /><meta property="og:url" content="https://athenix-two.vercel.app${page.path}" /><meta name="twitter:title" content="${escape(page.title)}" /><meta name="twitter:description" content="${escape(page.description)}" /></head>`)
   const file = resolve('dist', page.file)
   await mkdir(dirname(file), { recursive: true })
   await writeFile(file, html)

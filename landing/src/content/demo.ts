@@ -1,4 +1,6 @@
+// No build do site, o vite.config.ts troca este JSON pelo recorte de citacoes.ts (fontesDaHome): só o que a home cita.
 import fontes from './fontes-publicas.json' with { type: 'json' }
+import { localizarCitacao } from './citacoes.ts'
 // Dados REAIS da RN ANEEL 1.137/2025, gerados por scripts/exportar_demo_site.py a partir do pipeline do
 // Athenix (extração por regras, sem IA). Os valores de impacto são ESTIMATIVA ILUSTRATIVA, com o perfil de
 // uma distribuidora ilustrativa (não é empresa real). Nenhum número é digitado aqui: tudo vem do JSON.
@@ -143,3 +145,6 @@ export const articleById = (id: string) => demoNorm.articles.find((a) => a.id ==
 export const funnel = dados.funil
 export const priorities = obligations.filter((o) => !o.verifyFraming).sort((a, b) => (a.position ?? 0) - (b.position ?? 0))
 export const unknownFraming = obligations.filter((o) => o.verifyFraming)
+
+/** Link para a fonte de um trecho citado na página inicial (mesma regra de fontes.ts). */
+export const fonteDemo = (sha256: string, trecho: string | null | undefined) => localizarCitacao(fontes.citacoes, sha256, trecho)
