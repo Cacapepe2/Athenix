@@ -142,6 +142,6 @@ def test_indice_das_normas_segue_o_contrato():
         assert n["deveres"] == plano["resumo"]["aplicaveis"]
         assert re.match(r"\d{4}-\d{2}-\d{2}$", n["data_publicacao"])
         assert n["fonte_oficial"].startswith(
-            ("https://www.in.gov.br/", "https://www2.aneel.gov.br/")
+            ("https://www.in.gov.br/", "https://pesquisa.in.gov.br/", "https://www2.aneel.gov.br/")
         )
         assert n["resumo_rotulo"] == (gps.ROTULO_RESUMO if n["resumo"] else None)
