@@ -249,13 +249,17 @@ ASSINATURA = re.compile(r"^[A-ZÀ-Ý][A-ZÀ-Ý'’.\-]*(?:\s+[A-ZÀ-Ý'’.\-]+)
 
 def assinatura(linhas, i):
     """Nome de quem assina o ato (ex.: "SANDOVAL DE ARAÚJO FEITOSA NETO" no DOU): linha só em
-    maiúsculas, depois de uma frase terminada em ponto e antes de um anexo ou do fim do texto."""
+    maiúsculas, depois de uma frase e antes de anexo, nota editorial ou fim do texto."""
     linha = linhas[i].strip()
     if len(linha) > 80 or not ASSINATURA.match(linha):
         return False
     antes = next((x.strip() for x in reversed(linhas[:i]) if x.strip()), "")
     depois = next((x for x in linhas[i + 1 :] if x.strip()), None)
-    return antes.endswith(".") and (depois is None or ANNEX.match(depois) is not None)
+    return antes.endswith(".") and (
+        depois is None
+        or ANNEX.match(depois) is not None
+        or re.match(r"\s*Este texto n[ãa]o substitui o publicado", depois, re.I) is not None
+    )
 
 
 def segment(text, pages, faq=False):

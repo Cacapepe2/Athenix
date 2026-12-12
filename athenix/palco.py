@@ -102,6 +102,12 @@ def registrar(arquivo, entrada):
     """Põe a norma no registro (chave: nome do arquivo sem extensão), sem apagar campos que já existam."""
     dados = json.loads(REGISTRO.read_text(encoding="utf-8"))
     atual = dados["normas"].setdefault(arquivo.stem, {})
+    if atual.get("arquivo") == entrada.get("arquivo") and not entrada.get("url"):
+        # Reprocessar o mesmo arquivo local não deve apagar a proveniência oficial cadastrada.
+        entrada = entrada | {
+            "url": atual.get("url"),
+            "origem": atual.get("origem", entrada["origem"]),
+        }
     novo = {**entrada, **{k: v for k, v in atual.items() if k not in entrada}}
     cache_ia = ROOT / "athenix/data" / f"ia_cache_{arquivo.stem}.json"
     if cache_ia.exists():

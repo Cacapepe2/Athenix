@@ -9,7 +9,8 @@ ação dividido por área, com prazo, valor em risco e o que guardar como prova.
 
 - **Demo executiva:** <https://athenix-two.vercel.app/demo/executivo>
 - **Plano completo:** <https://athenix-two.vercel.app/demo> (RN ANEEL 1.137/2025) e
-  <https://athenix-two.vercel.app/demo?norma=ren1174> (REN ANEEL 1.174/2026)
+  <https://athenix-two.vercel.app/demo?norma=ren1174> (REN ANEEL 1.174/2026) e
+  <https://athenix-two.vercel.app/demo?norma=ren1176> (REN ANEEL 1.176/2026)
 
 > **Problema:** acompanhar as normas da ANEEL e saber o que cada uma exige (obrigações, prazos, a
 > fonte exata) ainda é leitura manual, espalhada em arquivos, e-mails e planilhas.<br>
@@ -19,7 +20,7 @@ ação dividido por área, com prazo, valor em risco e o que guardar como prova.
 > ao trecho exato da fonte. Mais em [docs/POSICIONAMENTO.md](docs/POSICIONAMENTO.md).
 
 Começa pelo setor elétrico (normas da ANEEL, perfil de distribuidora). É um MVP técnico: funciona
-de ponta a ponta em duas normas reais, ainda sem validação comercial nem revisão jurídica humana.
+de ponta a ponta em três normas reais, ainda sem validação comercial nem revisão jurídica humana.
 
 ## Como rodar em 5 minutos
 
@@ -55,6 +56,31 @@ ficam pulados sem eles; o resto passa. As 19 vencidas do passo 3 são
 8 obrigações e 11 itens de detalhe. A segunda norma:
 `python -m athenix processar tests/fontes_impacto/dou/dou_ren20261174.html --saida plano.json`.
 
+### Rodar o site local
+
+Precisa também de Node.js 24 e npm. Em outro terminal, na raiz do projeto:
+
+```bash
+cd landing
+npm ci
+npm run dev -- --host 127.0.0.1
+```
+
+Abra `http://127.0.0.1:5173/demo/executivo?norma=ren1176`. O site lê JSONs versionados;
+o botão de anexar PDF da demonstração pública não processa arquivos. O processamento acontece
+localmente pelo comando Python ou pela API autenticada. Build: `npm run build`; testes: `npm test`.
+
+### Radar, GPS, FAQ e modo palco
+
+- `scripts/inlabs_radar.py --dias 30` coleta a DO1 do INLABS com credenciais locais e gera o radar;
+  `--sem-rede` relê apenas os ZIPs já baixados. Não há agendamento automático implantado.
+- GPS: 143/147 deveres da RN 1.137, 59/59 da REN 1.174 e 21/21 da REN 1.176, com âncoras
+  literais. Quatro deveres da RN 1.137 não passaram pela validação e permanecem sem GPS.
+- FAQ: 13, 15 e 11 perguntas, respectivamente, com citações verificadas.
+- `python -m athenix.palco` coordena plano, GPS, FAQ e índice. A REN 1.176 levou 616 s a frio
+  com IA e 20,8 s com cache, na medição anterior. Não promete processamento inédito em 90 s.
+  O comando não inicia o servidor web nem publica na Vercel. Roteiro: [docs/PALCO.md](docs/PALCO.md).
+
 ## Como funciona
 
 ```mermaid
@@ -73,21 +99,25 @@ alcança, sempre com citação literal conferida na fonte e marcada como "aguard
 Cada etapa, com o módulo, os testes e um exemplo real: [docs/ARQUITETURA.md](docs/ARQUITETURA.md).
 O que existe e o que funciona, com a saída dos comandos: [docs/INVENTARIO_TECNICO.md](docs/INVENTARIO_TECNICO.md).
 
-## Qualidade (números conferidos em 22/11/2026, código da `main` em `2859688`)
+## Qualidade
 
 | | Número | De onde vem |
 | :-- | :-- | :-- |
-| Testes automatizados | **608 em Python + 127 no site** | `python -m pytest -q`; `npm test` no CI |
-| CI | **verde em Ubuntu, Windows e macOS** | `.github/workflows/ci.yml`, execução 45267692366 |
+| Testes automatizados | **652 coletados em Python (6 dependem de dados privados) + 152 no site** | `python -m pytest -q`; `npm test`; confira o resultado do commit atual no CI |
+| CI | Ubuntu, Windows e macOS configurados; resultado depende do commit | `.github/workflows/ci.yml` |
 | Trava do gabarito | **29 de 29 casos** (9 de vigência e transição da REN 1.174), citações corretas 0,9961, sem regressão | `python scripts/avaliar.py --rotulo local --comparar tests/baseline/metricas_v2.json` |
-| Citações conferidas contra o arquivo oficial, com outro extrator | **536 de 536** (RN 1.137: 228; REN 1.174: 308) | `python scripts/demo/conferir_citacoes.py` |
+| Citações conferidas contra o arquivo oficial, com outro extrator | **588 de 588** (RN 1.137: 228; REN 1.174: 308; REN 1.176: 52) | `python scripts/demo/conferir_citacoes.py`; inclui deveres e demais dispositivos, não mede acerto da classificação |
 | Segunda leitura independente da REN 846 (outro modelo) | **108 de 108 infrações no mesmo grupo** (catálogo: 109) | `python scripts/demo/conferir_segunda_leitura.py` |
 | Auditorias independentes (21/11) | amostra de **20 de 20 citações** conferidas; achados da primeira auditoria corrigidos no #43; da segunda, C1 e A1 corrigidos no #46 (`tests/test_auditoria.py`); os abertos em [Limitações](#limitações-e-roteiro) | relatórios locais das auditorias |
 | Tempo da norma ao plano | **15,6 s** (RN 1.137, 31 páginas) · **11,4 s** (REN 1.174), mediana de 3, medida em 12/12/2026 | `python scripts/demo/medir_normas.py` → [docs/pitch/metricas.md](docs/pitch/metricas.md) |
-| Custo de IA | **US$ 1,02 para as duas normas (≈ US$ 0,51 por norma)**; reprocessar custa US$ 0 (cache) | `python scripts/demo/custo_ia.py` |
+| Custo de IA | Histórico anterior: US$ 1,02 nas duas primeiras normas; etapas de 12/12: US$ 0,5906 (GPS, FAQ, REN 1.176 e retentativa). Cache não faz nova chamada | Registros das execuções e `python scripts/demo/custo_ia.py` (escopo próprio, não soma todas as etapas novas) |
 
-O export do plano é reproduzível: o CI regenera os dois JSONs do site e compara com os versionados
-(`python scripts/exportar_plano_demo.py --verificar`).
+O export do plano é reproduzível: o CI regenera os dois primeiros JSONs do site e compara com os
+versionados. Para a terceira norma, rode também:
+
+```bash
+python scripts/exportar_plano_demo.py --verificar --arquivo tests/fontes_impacto/dou/dou_ren20261176.html --saida landing/src/content/plano-ren1176.json
+```
 
 ## Integrações
 
@@ -141,14 +171,16 @@ Os CSVs dos dados abertos de autos de infração ficam fora do Git e alimentam s
 - Auditoria de 21/11/2026: C1 e A1 corrigidos no #46; A2 (relatório-piloto no CI), M1 (área de tipo
   "a revisar") e M2 (script antigo de IA sob a mesma trava de modo e custo) no #48. Abertos: M3
   (comentários antigos) e B1 (tamanho do bundle); 1 dever sem título curto, na REN 1.174 (a tela usa o título completo).
-- Duas normas no plano; 1 dever com área "A definir" (RN 1.137, item 142, alínea f: o trecho citado pela IA não
+- Três normas no plano. Na REN 1.176, os 21 registros incluem enumerações contadas como deveres:
+  a contagem ainda exige revisão de classificação. Citação literal válida não confirma um dever.
+- 1 dever com área "A definir" nas duas primeiras normas (RN 1.137, item 142, alínea f: o trecho citado pela IA não
   está no dever). Outros 60, antes em "A definir", têm "área sugerida (IA)" com trecho literal conferido, a
   revisar (amostra em [docs/pitch/amostra_areas_ia.md](docs/pitch/amostra_areas_ia.md)); PostgreSQL não testado nesta conferência.
 - Datas no site: "hoje" é o dia em São Paulo; na executiva os prazos aparecem só no navegador e o plano completo
   só hidrata no mesmo dia do build (correção do erro 418 do React no #54).
 
 **Roteiro:**
-1. Monitoramento automático do DOU (desenho em [docs/INLABS.md](docs/INLABS.md)).
+1. Agendamento e expansão do radar do DOU (coleta local já implementada; [docs/INLABS.md](docs/INLABS.md)).
 2. Compilação de normas por data (base em [docs/COMPILACAO.md](docs/COMPILACAO.md)).
 3. "O que mudou para mim": a diferença entre versões, filtrada pelo perfil da empresa.
 4. Base que liga multas aplicadas às obrigações que as originaram.

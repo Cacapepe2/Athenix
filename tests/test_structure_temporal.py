@@ -192,6 +192,21 @@ def test_assinatura_do_ato_fecha_o_ultimo_dispositivo():
     assert anexo["parent"] != assinatura["id"]
 
 
+def test_assinatura_antes_da_nota_editorial_nao_entra_no_artigo():
+    texto = (
+        "Art. 21. Esta Resolução entra em vigor na data de sua publicação.\n"
+        "SANDOVAL DE ARAÚJO FEITOSA NETO\n"
+        "Este texto não substitui o publicado no D.O. de 30.10.2025.\n"
+        "ANEXO I\n"
+        "1. As distribuidoras devem informar os consumidores.\n"
+    )
+    units, _ = segment(texto, [])
+    artigo = next(u for u in units if u["kind"] == "article")
+    assert artigo["text"].strip().endswith("na data de sua publicação.")
+    assert "SANDOVAL" not in artigo["text"] and "Este texto" not in artigo["text"]
+    assert any("informar os consumidores" in u["text"] for u in units)
+
+
 def test_titulo_em_maiusculas_nao_e_assinatura():
     texto = "CAPÍTULO I\nDAS DISPOSIÇÕES GERAIS\nArt. 1º Esta Resolução estabelece regras.\n"
     units, _ = segment(texto, [])
