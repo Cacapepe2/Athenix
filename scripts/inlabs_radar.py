@@ -78,8 +78,8 @@ def baixar_dia(cliente, dia):
     nome = f"{dia.isoformat()}-{SECAO}.zip"
     r = cliente.get(f"{BASE}/index.php", params={"p": dia.isoformat(), "dl": nome},
                     headers={"origem": ORIGEM})  # fmt: skip
-    if r.status_code == 404:
-        return None
+    if r.status_code in (404, 302):
+        return None  # sem o arquivo do dia (o INLABS redireciona quando não há edição)
     if r.status_code in (403, 429):
         raise ParadaDoServico(f"download recusado (HTTP {r.status_code})")
     if r.status_code != 200 or not r.content.startswith(b"PK"):
@@ -176,6 +176,7 @@ def main():
         carregar_env(prefixos=("INLABS_",))  # .env local; nunca impresso
         with httpx.Client(timeout=120, follow_redirects=False) as cliente:
             login(cliente)
+            seguidos = 0
             for d in dias:
                 existia = (PASTA / f"{d.isoformat()}-{SECAO}.zip").exists()
                 t0 = time.perf_counter()
@@ -183,6 +184,12 @@ def main():
                     caminho = baixar_dia(cliente, d)
                 except ParadaDoServico as erro:
                     print(f"{d}: {erro}. Parando sem insistir.")
+                    break
+                seguidos = 0 if caminho else seguidos + 1
+                if seguidos >= 3 and not zips:
+                    print(
+                        "3 dias seguidos sem arquivo logo no início: sessão pode ter expirado. Parando."
+                    )
                     break
                 if caminho:
                     zips.append(caminho)
@@ -195,6 +202,9 @@ def main():
                         time.sleep(PAUSA_S)
                 else:
                     print(f"{d}: sem edição da {SECAO}")
+    if not zips:
+        print(f"Nenhum dia lido: {SAIDA.name} não foi alterado.")
+        return
     atos = [ato for z in zips for ato in atos_da_aneel(z)]
     saida = publicar(atos, a.dias)
     print(f"{len(zips)} dias lidos ({baixados} baixados agora, {bytes_novos / 1e6:.1f} MB); "

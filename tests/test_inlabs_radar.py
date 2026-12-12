@@ -75,3 +75,32 @@ def test_radar_publica_so_resolucoes_normativas_e_marca_as_processadas(tmp_path,
 def test_radar_versionado_segue_o_contrato():
     r = json.loads((ROOT / "landing/src/content/radar-inlabs.json").read_text(encoding="utf-8"))
     assert all(a["tipo"] in radar.TIPOS_NO_RADAR and "in.gov.br" in a["url"] for a in r["atos"])
+
+
+class _Resposta:
+    def __init__(self, status, conteudo=b""):
+        self.status_code, self.content = status, conteudo
+
+
+class _Cliente:
+    def __init__(self, resposta):
+        self.resposta, self.pedidos = resposta, 0
+
+    def get(self, *a, **k):
+        self.pedidos += 1
+        return self.resposta
+
+
+def test_dia_sem_edicao_nao_para_e_dia_baixado_nao_baixa_de_novo(tmp_path, monkeypatch):
+    from datetime import date
+
+    import pytest
+
+    monkeypatch.setattr(radar, "PASTA", tmp_path)
+    assert radar.baixar_dia(_Cliente(_Resposta(302)), date(2026, 12, 12)) is None
+    assert radar.baixar_dia(_Cliente(_Resposta(404)), date(2026, 12, 12)) is None
+    with pytest.raises(radar.ParadaDoServico):
+        radar.baixar_dia(_Cliente(_Resposta(429)), date(2026, 12, 11))
+    cliente = _Cliente(_Resposta(200, b"PK\x03\x04zip"))
+    assert radar.baixar_dia(cliente, date(2026, 12, 11)).name == "2026-12-11-DO1.zip"
+    assert radar.baixar_dia(cliente, date(2026, 12, 11)) is not None and cliente.pedidos == 1

@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-12T11:09:35-03:00",
- "janela_dias": 1,
+ "gerado_em": "2026-12-12T11:32:41-03:00",
+ "janela_dias": 30,
  "fonte": "DOU Seção 1 via INLABS",
  "atos": [
   {
@@ -19,6 +19,69 @@
    "data_publicacao": "2026-12-11",
    "ementa": "Estabelece os critérios e a metodologia para a prorrogação de outorgas de aproveitamentos hidrelétricos destinada à amortização dos investimentos associados ao acréscimo de potência instalada, nos termos do § 7º do art. 26 da Lei nº 9.427, de 26 de dezembro de 1996.",
    "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=144",
+   "ja_processada": false
+  },
+  {
+   "id": "24701528",
+   "tipo": "Resolução Normativa",
+   "numero": "1.184",
+   "data_publicacao": "2026-12-04",
+   "ementa": "Altera o Módulo 4 dos Procedimentos do Programa de Pesquisa, Desenvolvimento e Inovação - PROPDI e o Plano Estratégico Quinquenal de Inovação - PEQuI 2024-2028, aprovados pelas Resoluções Normativas ANEEL nº 1.074, de 19 de setembro de 2023, e nº 1.118, de 15 de abril de 2025, para alterar a periodicidade do Prêmio ANEEL de Inovação.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=515&pagina=75",
+   "ja_processada": false
+  },
+  {
+   "id": "24690758",
+   "tipo": "Resolução Normativa",
+   "numero": "1.182",
+   "data_publicacao": "2026-12-02",
+   "ementa": "Estabelece o tratamento regulatório para os contratos de geração e comercialização de energia elétrica em decorrência da reforma tributária instituída pela Emenda Constitucional nº 132, de 20 de dezembro de 2023, e regulamentada pela Lei Complementar nº 214, de 16 de janeiro de 2025.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=149",
+   "ja_processada": false
+  },
+  {
+   "id": "24690376",
+   "tipo": "Resolução Normativa",
+   "numero": "1.181",
+   "data_publicacao": "2026-12-02",
+   "ementa": "Estabelece o tratamento regulatório dos créditos remanescentes da Contribuição para o PIS/PASEP e da COFINS vinculados aos ativos das concessionárias de distribuição e de transmissão de energia elétrica, em decorrência da reforma tributária instituída pela Emenda Constitucional nº 132, de 20 de dezembro de 2023, e regulamentada pela Lei Complementar nº 214, de 16 de janeiro de 2025, altera a Resolução Normativa nº 1.000, de 7 de dezembro de 2021 e dá outras providências.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=02/12/2026&jornal=515&pagina=143",
+   "ja_processada": false
+  },
+  {
+   "id": "24683582",
+   "tipo": "Resolução Normativa",
+   "numero": "1.180",
+   "data_publicacao": "2026-12-01",
+   "ementa": "Altera a Resolução Normativa nº 1.067, de 18 de julho de 2023, para compatibilizar a redação dada ao Capítulo II da Resolução Normativa nº 1.029, de 25 de julho de 2022, com as alterações promovidas pelas Resoluções Normativas nº 1.146, de 9 de dezembro de 2025, e nº 1.162, de 2 de junho de 2026.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=185",
+   "ja_processada": false
+  },
+  {
+   "id": "24683545",
+   "tipo": "Resolução Normativa",
+   "numero": "1.179",
+   "data_publicacao": "2026-12-01",
+   "ementa": "Aprova a revisão 6 do Módulo 5 das Regras dos Serviços de Transmissão de Energia Elétrica.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=01/12/2026&jornal=515&pagina=151",
+   "ja_processada": false
+  },
+  {
+   "id": "24649657",
+   "tipo": "Resolução Normativa",
+   "numero": "1.177",
+   "data_publicacao": "2026-11-23",
+   "ementa": "Aprova a versão 4.0 do Submódulo 6.7 dos Procedimentos de Regulação Tarifária - PRORET, que trata da metodologia de cálculo da cobertura tarifária do Fundo de Descomissionamento das Centrais de Geração Angra 1 e Angra 2 - FDES, em decorrência do resultado da Consulta Pública nº 40/2025.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=134",
+   "ja_processada": false
+  },
+  {
+   "id": "24649656",
+   "tipo": "Resolução Normativa",
+   "numero": "1.176",
+   "data_publicacao": "2026-11-23",
+   "ementa": "Estabelece regras de faturamento e de prestação de informações para aplicação do Encargo Complementar de Recursos - ECR, instituído pela Lei nº 15.269, de 24 de novembro de 2025, e dá outras disposições.",
+   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
    "ja_processada": false
   }
  ]
