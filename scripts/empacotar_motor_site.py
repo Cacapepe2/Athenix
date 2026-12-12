@@ -49,12 +49,11 @@ if __name__ == "__main__":
     ap.add_argument("--verificar", action="store_true")
     args = ap.parse_args()
     dados = compilar()
+    dependencias = (ROOT / "requirements.lock").read_text(encoding="utf-8-sig").encode("utf-8")
     if args.verificar:
         assert SAIDA.read_bytes() == dados, "motor.zip deve ser regenerado"
-        assert (ROOT / "landing/requirements.txt").read_bytes() == (
-            ROOT / "requirements.lock"
-        ).read_bytes()
+        assert (ROOT / "landing/requirements.txt").read_bytes() == dependencias
     else:
         SAIDA.write_bytes(dados)
-        (ROOT / "landing/requirements.txt").write_bytes((ROOT / "requirements.lock").read_bytes())
+        (ROOT / "landing/requirements.txt").write_bytes(dependencias)
     print(f"motor.zip: {len(dados)} bytes; somente fontes versionadas, sem credenciais")
