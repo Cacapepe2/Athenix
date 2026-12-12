@@ -1,0 +1,174 @@
+{
+ "norma": "ren1176",
+ "rotulo": "Respostas geradas por IA a partir do texto da norma; confira a citação",
+ "perguntas": [
+  {
+   "pergunta": "O que deve ser incorporado ao faturamento encerrado o período transitório?",
+   "resposta": "Encerrado o período transitório, a distribuidora deve incorporar ao faturamento as informações relativas à aplicação do ECR de forma estruturada. Isso garante que os dados do mecanismo constem do leiaute de faturamento. Consulte a norma para os detalhes operacionais.",
+   "citacoes": [
+    {
+     "dever_id": "05a6998d24ee6f00",
+     "dispositivo": "Art. 9º",
+     "trecho": "incorporar de forma estruturada ao faturamento as informações relativas à aplicação do ECR.",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "O que a fatura precisa deixar claro para o consumidor sobre o ECR?",
+   "resposta": "A fatura deve permitir a identificação clara da base de incidência, do fator vigente e do valor apurado do encargo. Quando houver ECR, valores específicos devem constar separadamente em quadro adicional.",
+   "citacoes": [
+    {
+     "dever_id": "c1076f85edb4b547",
+     "dispositivo": "Art. 9º, § 1º",
+     "trecho": "A fatura deverá permitir a identificação clara da base de incidência do ECR, do Fator ECR vigente",
+     "conferido": true
+    },
+    {
+     "dever_id": "703df6d57b209d87",
+     "dispositivo": "item 35, alínea d",
+     "trecho": "devem ser apresentados separadamente em quadro adicional os valores de: (i) benefício bruto;",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Devemos disponibilizar memória de cálculo e histórico nos canais digitais?",
+   "resposta": "Sim. Os canais digitais individualizados devem disponibilizar memória de cálculo, histórico dos fatores aplicados e elementos necessários à conferência pelo consumidor.",
+   "citacoes": [
+    {
+     "dever_id": "9177265c295547b4",
+     "dispositivo": "Art. 9º, § 2º",
+     "trecho": "deverão disponibilizar memória de cálculo, histórico dos fatores aplicados",
+     "conferido": true
+    },
+    {
+     "dever_id": null,
+     "dispositivo": "Art. 7º, § 2º",
+     "trecho": "deverá evidenciar, de forma clara, os efeitos da aplicação do ECR",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Que informações devemos encaminhar à ANEEL para apuração e acompanhamento do ECR?",
+   "resposta": "As distribuidoras devem encaminhar à ANEEL as informações necessárias à apuração e ao acompanhamento do ECR por meio dos sistemas definidos pela Agência. Essas informações precisam permitir a reprodução da apuração e a rastreabilidade dos valores praticados.",
+   "citacoes": [
+    {
+     "dever_id": "66e7c3684a57945e",
+     "dispositivo": "Art. 5º",
+     "trecho": "As distribuidoras deverão encaminhar à ANEEL as informações necessárias à apuração",
+     "conferido": true
+    },
+    {
+     "dever_id": "e22c1930402e95ee",
+     "dispositivo": "Art. 5º, § 1º",
+     "trecho": "As informações deverão ser suficientes para permitir a reprodução da apuração, a rastreabilidade dos valores praticados",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Quais campos e estruturas de dados devemos utilizar?",
+   "resposta": "Deverão ser utilizados, sempre que possível, campos, domínios e estruturas de dados já existentes. Pode-se incluir variáveis adicionais indispensáveis à aplicação do ECR quando necessário.",
+   "citacoes": [
+    {
+     "dever_id": "4ed8ce35fd71c834",
+     "dispositivo": "Art. 5º, § 2º",
+     "trecho": "Deverão ser utilizados, sempre que possível, campos, domínios e estruturas de dados já existentes",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Quem é responsável pela integridade e correção das informações declaradas?",
+   "resposta": "As distribuidoras são responsáveis pela integridade, consistência e tempestividade das informações declaradas. Elas devem promover a correção de eventuais inconsistências identificadas.",
+   "citacoes": [
+    {
+     "dever_id": "d2f60e5f98ffe31f",
+     "dispositivo": "Art. 5º, § 3º",
+     "trecho": "As distribuidoras são responsáveis pela integridade, consistência e tempestividade das informações declaradas",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Como os dados devem permitir a identificação por usuário e competência?",
+   "resposta": "O conjunto de dados deverá permitir a identificação, por usuário e competência, da base de cálculo, do benefício bruto e do Fator ECR aplicado. Isso assegura a reprodução da apuração para cada usuário e competência.",
+   "citacoes": [
+    {
+     "dever_id": "4c30b657ca81ee05",
+     "dispositivo": "Art. 8º, § 2º",
+     "trecho": "O conjunto de dados deverá permitir a identificação, por usuário e competência, da base de cálculo, do benefício bruto",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Após o período transitório, como integrar as informações entre ONS e ANEEL?",
+   "resposta": "Encerrado o período transitório, as informações deverão ser incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL. No regime definitivo, essas informações deverão integrar os fluxos regulares e estruturados de dados entre agentes e Agência.",
+   "citacoes": [
+    {
+     "dever_id": "2e1991ac0a126d5a",
+     "dispositivo": "Art. 8º, § 3º",
+     "trecho": "deverão ser incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL",
+     "conferido": true
+    },
+    {
+     "dever_id": "f1963ea2e05d716c",
+     "dispositivo": "Art. 10",
+     "trecho": "integrar os fluxos regulares e estruturados de dados mantidos entre os agentes e a Agência",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Qual é o papel do ONS na apuração relativa ao ECR?",
+   "resposta": "O ONS deverá considerar o ECR na apuração dos benefícios tarifários incidentes sobre a TUST desde o início da vigência do mecanismo. A aplicação deve permitir identificar benefício bruto, fator aplicado e valor do ECR.",
+   "citacoes": [
+    {
+     "dever_id": null,
+     "dispositivo": "Art. 7º",
+     "trecho": "O ONS deverá considerar o ECR na apuração dos benefícios tarifários",
+     "conferido": true
+    },
+    {
+     "dever_id": null,
+     "dispositivo": "Art. 7º, § 1º",
+     "trecho": "A aplicação do ECR deverá permitir a identificação do benefício tarifário bruto, do Fator ECR aplicado, do valor do ECR",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Podemos operacionalizar o ECR sem criar nova rubrica durante o período transitório?",
+   "resposta": "Durante o período de que trata o caput, o ECR poderá ser operacionalizado mediante redução do percentual de benefício tarifário aplicado no faturamento. Não há exigência imediata de criação de nova rubrica ou alteração estrutural do leiaute da fatura nesse período.",
+   "citacoes": [
+    {
+     "dever_id": null,
+     "dispositivo": "Art. 3º, § 1º",
+     "trecho": "o ECR poderá ser operacionalizado mediante redução do percentual de benefício tarifário aplicado no faturamento",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Como aplicar o fator ECR quando há alteração durante o ciclo de faturamento?",
+   "resposta": "Nos ciclos de faturamento com alteração do fator ECR, deve ser utilizado um fator proporcional aos dias de vigência de cada fator. Em unidades com medição apropriada, a distribuidora deve aplicar o fator correspondente sobre o benefício bruto nos dias de vigência de cada fator.",
+   "citacoes": [
+    {
+     "dever_id": "0d6f353d4b41c315",
+     "dispositivo": "Art. 310-A, § 1º",
+     "trecho": "deve ser utilizado um fator ECR proporcional aos dias de vigência de cada fator",
+     "conferido": true
+    },
+    {
+     "dever_id": "9375ce78c8814d1b",
+     "dispositivo": "Art. 310-A, § 2º",
+     "trecho": "a distribuidora deve aplicar o fator ECR correspondente sobre o benefício bruto",
+     "conferido": true
+    }
+   ]
+  }
+ ]
+}

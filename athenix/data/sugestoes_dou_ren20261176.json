@@ -1,0 +1,270 @@
+{
+ "nota": "Sugestões de IA, não decisões.",
+ "modelo": "gpt-5-mini",
+ "prompt_version": "enquadramento-1",
+ "prompt_hash": "22eca2a7edbfc0d6de54a844934dcad4a461d21ba63fa7f9965826075cc05c5c",
+ "parametros_sha256": "76ebb99f228b54523d3ebfbacf35259763fae0e002d8020fd44c11482f545024",
+ "preco": {
+  "input": "0.275",
+  "output": "2.20",
+  "source": "https://azure.microsoft.com/pt-br/pricing/details/azure-openai/",
+  "date": "2026-11-17",
+  "currency": "USD"
+ },
+ "gerado_em": "2026-12-12",
+ "custo_usd": "0.0994",
+ "chamadas": 21,
+ "falhas": [],
+ "sugestoes": {
+  "05a6998d24ee6f00": [
+   {
+    "dispositivo": "Art. 9º, III",
+    "justificativa": "A obrigação determina que as distribuidoras \"incorporar de forma estruturada ao faturamento as informações relativas à aplicação do ECR\", e a infração descreve \"deixar de prestar informações aos consumidores ou usuários\"; deixar de incluir essas informações na fatura configura omissão na prestação de informação aos consumidores."
+   },
+   {
+    "dispositivo": "Art. 9º, II",
+    "justificativa": "Ao não incorporar nos faturas as informações sobre a aplicação do ECR, a distribuidora pode igualmente falhar em \"manter à disposição dos consumidores nos postos de atendimento presencial, em locais acessíveis, os documentos ou informações estabelecidas\", pois o dado obrigatório não estará disponível nos canais formais de atendimento."
+   }
+  ],
+  "c1076f85edb4b547": [
+   {
+    "dispositivo": "Art. 9º, III",
+    "justificativa": "A obrigação exige que a fatura permita identificação clara da base de incidência, do fator e do valor do ECR, informação essencial para a compreensão do encargo; omitir ou tornar incompreensível esses dados configura deixar de prestar informações aos consumidores, nos termos do Art. 9º, III."
+   },
+   {
+    "dispositivo": "Art. 9º, II",
+    "justificativa": "A fatura é um documento informativo ao consumidor; não apresentar nela, de forma acessível, a base, o fator e o valor do ECR implica não disponibilizar aos consumidores as informações/documentos exigidos, nos termos do Art. 9º, II."
+   },
+   {
+    "dispositivo": "Art. 11, X",
+    "justificativa": "Se a obrigação de detalhar base, fator e valor do ECR decorrer das Condições Gerais de Fornecimento, a ausência dessa identificação na fatura configura descumprimento daquelas disposições, nos termos do Art. 11, X."
+   }
+  ],
+  "9177265c295547b4": [
+   {
+    "dispositivo": "Art. 9º, III",
+    "justificativa": "A obrigação exige que os canais digitais disponibilizem \"memória de cálculo, histórico dos fatores aplicados e demais elementos necessários à conferência pelo consumidor\"; a omissão dessas informações configura não prestar informações ao consumidor quando solicitado, conforme o dispositivo que pune \"deixar de prestar informações aos consumidores ou usuários, quando solicitado\"."
+   },
+   {
+    "dispositivo": "Art. 9º, XIII",
+    "justificativa": "Ao determinar que canais digitais individualizados sejam instrumento de transparência e viabilizem a conferência pelo consumidor, a obrigação impõe disponibilidade de atendimento e informação; a ausência desses elementos pode ser enquadrada como \"deixar de disponibilizar aos consumidores estrutura de atendimento adequada, que lhes possibilite fácil acesso ao agente setorial\"."
+   }
+  ],
+  "245135ba35bb0edb": [
+   {
+    "dispositivo": "Art. 11, XIV",
+    "justificativa": "A obrigação exige que distribuidoras e o ONS apliquem o Fator ECR vigente conforme a resolução desde a data de início de sua vigência; deixar de aplicar o Fator ECR constitui não cumprimento do disposto em resoluções da ANEEL."
+   },
+   {
+    "dispositivo": "Art. 11, XXI",
+    "justificativa": "Se a aplicação do Fator ECR decorre de determinação da Diretoria Colegiada da ANEEL, a omissão em adotá‑lo configura deixar de cumprir determinação da Diretoria Colegiada da ANEEL."
+   }
+  ],
+  "66e7c3684a57945e": [
+   {
+    "dispositivo": "Art. 9º, VI",
+    "justificativa": "A obrigação exige que as distribuidoras encaminhem à ANEEL as informações necessárias à apuração do ECR por meio dos sistemas definidos pela Agência; a infração descreve justamente ‘deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL, nos prazos e nas condições estabelecidas’, correspondendo diretamente ao não envio dessas informações."
+   },
+   {
+    "dispositivo": "Art. 10, XX",
+    "justificativa": "A obrigação impõe o envio das informações do ECR via sistemas e estruturas definidos pela ANEEL; o dispositivo prevê como infração ‘deixar de enviar ou disponibilizar à ANEEL informações ou documentos, nos prazos e nas condições estabelecidas na legislação’, aplicável quando não se observar o envio conforme prazos/condições legais."
+   },
+   {
+    "dispositivo": "Art. 11, V",
+    "justificativa": "A obrigação menciona o encaminhamento de informações para apuração e acompanhamento do ECR, inclusive via SAMP (informações de mercado); a infração refere-se a ‘deixar de enviar ou disponibilizar à ANEEL, nos prazos e nas condições estabelecidas na legislação, documentos ou informações econômicas e financeiras’, sendo plausível se os dados do ECR forem de natureza econômico‑financeira."
+   }
+  ],
+  "e22c1930402e95ee": [
+   {
+    "dispositivo": "Art. 9º, VI",
+    "justificativa": "A obrigação prevê que \"as informações deverão ser suficientes para permitir a reprodução da apuração [e] a rastreabilidade dos valores\"; o Art. 9º, VI descreve a conduta de \"deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL\" — se as informações necessárias à reprodução e rastreabilidade não forem fornecidas, enquadra‑se esse dispositivo."
+   },
+   {
+    "dispositivo": "Art. 11, V",
+    "justificativa": "A obrigação requer identificação por competência e benefício das grandezas necessárias à verificação da correta aplicação do mecanismo (dados econômicos/financeiros); o Art. 11, V pune quem \"deixar de enviar ou disponibilizar à ANEEL... documentos ou informações econômicas e financeiras\", o que abrange a omissão ou insuficiência desses dados."
+   },
+   {
+    "dispositivo": "Art. 11, XXII",
+    "justificativa": "A obrigação exige informações suficientes para verificação precisa; o Art. 11, XXII sanciona o envio à ANEEL de \"documento ou informação com conteúdo incorreto, resultando em prejuízo às decisões da Agência\", o que se aplica quando a informação é incompleta/insuficiente a ponto de impedir reprodução ou causar prejuízo."
+   }
+  ],
+  "4ed8ce35fd71c834": [
+   {
+    "dispositivo": "Art. 12, XX",
+    "justificativa": "O §2º exige utilizar, sempre que possível, campos, domínios e estruturas de dados já existentes na aplicação do ECR; o Art. 12, XX pune o descumprimento de disposições relativas à implantação, adequação, operação, envio, recebimento e tratamento de dados, alinhando-se diretamente à obrigação de adotar as estruturas de dados previstas."
+   },
+   {
+    "dispositivo": "Art. 10, XX",
+    "justificativa": "Não utilizar as estruturas de dados exigidas pode impedir o envio ou a disponibilização de informações à ANEEL nas condições estabelecidas; o Art. 10, XX caracteriza como infração o fato de deixar de enviar ou disponibilizar à ANEEL informações ou documentos nos prazos e condições legais."
+   },
+   {
+    "dispositivo": "Art. 11, XXII",
+    "justificativa": "A adoção de estruturas de dados inadequadas pode resultar em documentação ou informação com conteúdo incorreto; o Art. 11, XXII sanciona o envio à ANEEL de documento ou informação com conteúdo incorreto que prejudique decisões da Agência."
+   }
+  ],
+  "d2f60e5f98ffe31f": [
+   {
+    "dispositivo": "Art. 11, XXII",
+    "justificativa": "A obrigação exige integridade e consistência das informações declaradas e correção de inconsistências; o Art. 11, XXII pune o envio à ANEEL de documento ou informação com conteúdo incorreto que resulte em prejuízo, correspondendo diretamente ao descumprimento da integridade/consistência."
+   },
+   {
+    "dispositivo": "Art. 9º, VI",
+    "justificativa": "A obrigação impõe tempestividade no envio de informações e a correção de inconsistências identificadas; o Art. 9º, VI descreve como infração deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL nos prazos e condições estabelecidos, refletindo o descumprimento da tempestividade."
+   },
+   {
+    "dispositivo": "Art. 10, XX",
+    "justificativa": "A obrigação responsabiliza a distribuidora pela tempestividade e correção das informações declaradas; o Art. 10, XX pune deixar de enviar ou disponibilizar à ANEEL informações ou documentos nos prazos e condições legais, aplicando‑se ao dever de disponibilizar dados corretos e em tempo hábil."
+   }
+  ],
+  "4c30b657ca81ee05": [
+   {
+    "dispositivo": "Art. 11, V",
+    "justificativa": "A obrigação exige que o conjunto de dados permita identificação, por usuário e competência, de base de cálculo, benefício bruto, Fator ECR, valor do ECR e benefício líquido — trata‑se de informações de natureza econômica/financeira; o Art. 11, V tipifica deixar de enviar ou disponibilizar à ANEEL documentos ou informações econômicas e financeiras, encaixando‑se no descumprimento."
+   },
+   {
+    "dispositivo": "Art. 10, XX",
+    "justificativa": "Se o conjunto de dados não for enviado ou disponibilizado à ANEEL nos prazos e condições legais exigidos pela obrigação, configura‑se a conduta descrita no Art. 10, XX, que pune deixar de enviar ou disponibilizar à ANEEL informações ou documentos nos prazos e nas condições estabelecidas."
+   },
+   {
+    "dispositivo": "Art. 9º, VI",
+    "justificativa": "Quando a ANEEL solicitar esses dados e a entidade deixar de enviá‑los ou disponibilizá‑los conforme previsto na obrigação, isso se enquadra no Art. 9º, VI, que descreve o ilícito de deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL."
+   }
+  ],
+  "2e1991ac0a126d5a": [
+   {
+    "dispositivo": "Art. 10, XX",
+    "justificativa": "A obrigação determina que, encerrado o período transitório, as informações sejam incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL; o Art. 10, XX tipifica ‘deixar de enviar ou disponibilizar à ANEEL informações ou documentos, nos prazos e nas condições estabelecidas na legislação’, o que abrange o não encaminhamento dessas informações via os fluxos exigidos."
+   },
+   {
+    "dispositivo": "Art. 9º, VI",
+    "justificativa": "A obrigação impõe disponibilização das informações ao ONS/ANEEL por meio de fluxos estruturados; o Art. 9º, VI prevê punição por ‘deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL’, aplicando‑se quando a ausência de incorporação impede o atendimento a solicitações da Agência."
+   }
+  ],
+  "f1963ea2e05d716c": [
+   {
+    "dispositivo": "Art. 10, XX",
+    "justificativa": "A obrigação determina que as informações necessárias ao acompanhamento do ECR integrem fluxos regulares e estruturados entre os agentes e a ANEEL; deixar de enviar ou disponibilizar à ANEEL essas informações, nos prazos e condições estabelecidos, enquadra-se no texto do Art. 10, XX (deixar de enviar ou disponibilizar informações ou documentos)."
+   },
+   {
+    "dispositivo": "Art. 9º, VI",
+    "justificativa": "A exigência de integrar os dados do ECR aos fluxos regulares implica disponibilizar à ANEEL as informações solicitadas; o descumprimento dessa prestação de informações nos prazos ou condições previstos corresponde ao Art. 9º, VI (deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL)."
+   },
+   {
+    "dispositivo": "Art. 12, XX",
+    "justificativa": "A obrigação exige que os dados do ECR façam parte de fluxos estruturados e rastreáveis entre agentes e Agência; descumprir normas relativas ao envio, recebimento e tratamento de dados do sistema configura a hipótese prevista no Art. 12, XX (descumprir disposições sobre implantação/adequação/operação/envio/recebimento/tratamento de dados)."
+   }
+  ],
+  "703df6d57b209d87": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação exige que, na fatura, sejam apresentados separadamente benefício bruto, fator ECR e valor do encargo; o dispositivo pune realizar faturamento em desacordo com a legislação — a não inclusão desses elementos configura faturamento em desacordo."
+   },
+   {
+    "dispositivo": "Art. 9º, III",
+    "justificativa": "A obrigação impõe fornecer ao consumidor informações detalhadas sobre o ECR na fatura; o dispositivo prevê a infração de deixar de prestar informações aos consumidores quando solicitado ou conforme determinado na legislação, o que se aplica à omissão desses dados."
+   },
+   {
+    "dispositivo": "Art. 9º, II",
+    "justificativa": "A obrigação determina a apresentação e disponibilização, na fatura, dos valores relativos ao ECR; o dispositivo sanciona deixar de manter à disposição dos consumidores, nos postos de atendimento, os documentos ou informações estabelecidas, aplicando‑se se tais informações não forem acessíveis em atendimento presencial."
+   }
+  ],
+  "fd20633e846b83f8": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação determina que a distribuidora deve aplicar o Encargo Complementar de Recursos (ECR) no faturamento dos consumidores; o dispositivo tipifica realizar leitura ou faturamento em desacordo com a legislação, o que se enquadra ao não aplicar o encargo previsto."
+   },
+   {
+    "dispositivo": "Art. 12, XIV",
+    "justificativa": "A obrigação exige a cobrança do ECR no faturamento conforme regulamentação específica; o dispositivo pune cobrar dos consumidores valores diversos dos estabelecidos na legislação, incluindo a omissão ou alteração do encargo obrigatório."
+   }
+  ],
+  "9f48115175665ebb": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação determina que a distribuidora “deve aplicar o Encargo Complementar de Recursos ... no faturamento de consumidores”, de modo que a não aplicação ou aplicação incorreta do encargo constitui faturamento em desacordo com a legislação, enquadrando-se no dispositivo que pune leitura ou faturamento em desacordo com a legislação."
+   },
+   {
+    "dispositivo": "Art. 12, XIV",
+    "justificativa": "Ao exigir a aplicação do ECR no faturamento, a obrigação impõe um valor específico a ser cobrado; deixar de aplicar o encargo ou cobrar valor diverso corresponde a cobrar dos consumidores valores distintos dos estabelecidos na legislação, previsto por este dispositivo."
+   }
+  ],
+  "9d4f138001c60d8a": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação determina que a distribuidora aplique o Encargo Complementar de Recursos (ECR) no faturamento de consumidores beneficiários; a omissão nessa aplicação resulta em faturamento em desacordo com a legislação, conduta prevista no Art. 10, XVIII."
+   },
+   {
+    "dispositivo": "Art. 12, XIV",
+    "justificativa": "A obrigação impõe a cobrança do ECR conforme regulamentação específica; deixar de cobrar ou cobrar de forma diversa implica cobrar dos consumidores valores diferentes dos estabelecidos na legislação, hipótese do Art. 12, XIV."
+   }
+  ],
+  "23aa6653c3a59f83": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação determina que a distribuidora deve aplicar o Encargo Complementar de Recursos (ECR) no faturamento de consumidores que recebem os benefícios; não incluir ou incluir incorretamente esse encargo configura efetivamente realizar faturamento em desacordo com a legislação, que é o teor do dispositivo."
+   },
+   {
+    "dispositivo": "Art. 12, XIV",
+    "justificativa": "O dever de aplicar o ECR implica cobrar dos consumidores o valor legalmente previsto; omitir ou alterar esse encargo no faturamento resulta em cobrar valores diversos dos estabelecidos na legislação, coincidente com a descrição da infração."
+   }
+  ],
+  "0d6f353d4b41c315": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação exige que, nos ciclos de faturamento com alteração do fator ECR, seja utilizado um fator proporcional aos dias de vigência de cada fator. A infração ‘realizar leitura ou faturamento em desacordo com a legislação’ descreve a conduta de efetuar faturamento sem observar esse procedimento legal de proporcionalização."
+   }
+  ],
+  "9375ce78c8814d1b": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação exige que a distribuidora aplique o fator ECR sobre o benefício bruto nos dias de vigência, o que é um procedimento de faturamento; deixar de aplicar esse fator configura realizar faturamento em desacordo com a legislação (texto da infração)."
+   },
+   {
+    "dispositivo": "Art. 11, X",
+    "justificativa": "A aplicação do fator ECR integra regras de cálculo e cobrança previstas nas Condições Gerais de Fornecimento; o não cumprimento dessa aplicação pode ser enquadrado como deixar de cumprir o disposto nas Condições Gerais de Fornecimento de Energia Elétrica (texto da infração)."
+   }
+  ],
+  "2923c47a3aab978d": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "O §3º define um critério obrigatório de consideração da energia compensada no faturamento (limite até o valor monetário ser ≥ custo de disponibilidade + ECR); não aplicar esse critério implicaria realizar faturamento em desacordo com a legislação."
+   },
+   {
+    "dispositivo": "Art. 11, XI",
+    "justificativa": "A regra do §3º refere-se à forma de contabilizar/considerar energia no âmbito do SCEE e do art. 655‑I, o que costuma integrar Regras/Procedimentos de Comercialização; descumprir esse critério configura deixar de cumprir as Regras/Procedimentos de Comercialização."
+   },
+   {
+    "dispositivo": "Art. 12, VI",
+    "justificativa": "O dispositivo impõe um procedimento de contabilização da energia compensada para efeitos de faturamento; não observar esse procedimento é deixar de realizar a contabilização em conformidade com normas, procedimentos ou instruções legais ou regulamentares."
+   }
+  ],
+  "51d019afeb5f3b23": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação prevê que a distribuidora considere os fatores ECR vigentes em cada ciclo de faturamento para fins de cálculo de revisão de faturamento ou de recuperação de receita; deixar de observar esses fatores implica realizar o faturamento/revisão em desacordo com a legislação, enquadrando-se na descrição de \"realizar leitura ou faturamento em desacordo com a legislação\"."
+   },
+   {
+    "dispositivo": "Art. 12, VI",
+    "justificativa": "Não considerar os fatores ECR nos cálculos de revisão ou recuperação de receita resultará em contabilização incompatível com as normas e procedimentos legais aplicáveis, o que se amolda ao ilícito de \"deixar de realizar a contabilização em conformidade com as normas, procedimentos ou instruções legais ou regulamentares\"."
+   },
+   {
+    "dispositivo": "Art. 10, XII",
+    "justificativa": "A obrigação afeta diretamente a apuração das receitas relacionadas ao faturamento; omitir os fatores ECR pode conduzir à apuração ou registro incorreto das receitas, correspondendo ao dispositivo \"deixar de apurar ou de registrar, separadamente, ... as receitas ...\"."
+   }
+  ],
+  "53e5b8d54ba2ade5": [
+   {
+    "dispositivo": "Art. 10, XVIII",
+    "justificativa": "A obrigação menciona diretamente o “valor monetário relativo ao faturamento”, portanto o descumprimento pode se enquadrar em ‘realizar leitura ou faturamento em desacordo com a legislação’, já que faturar além do limite referido (ou em desconformidade com art. 310‑A, §3º) é forma específica de faturamento irregular."
+   },
+   {
+    "dispositivo": "Art. 12, XIV",
+    "justificativa": "O texto obriga que o valor monetário do faturamento seja considerado até certo limite relacionado ao custo de disponibilidade; cobrar valores diversos dos estabelecidos corresponde a violar esse limite, enquadrando‑se em ‘cobrar dos consumidores ou usuários serviços não previstos na legislação ou valores diversos dos estabelecidos’."
+   },
+   {
+    "dispositivo": "Art. 13, V",
+    "justificativa": "Se o faturamento ultrapassar o limite financeiro previsto (valor do faturamento maior ou igual ao custo de disponibilidade observado), a conduta pode configurar ‘praticar tarifas de fornecimento ou suprimento de energia elétrica em valores superiores aos estabelecidos’, por impor tarifas incompatíveis com o limite legal referido."
+   }
+  ]
+ }
+}

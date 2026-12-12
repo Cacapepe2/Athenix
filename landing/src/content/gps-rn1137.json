@@ -1,6 +1,6 @@
 {
  "norma": "rn1137",
- "gerado_em": "2026-12-12T11:19:07-03:00",
+ "gerado_em": "2026-12-12T12:18:30-03:00",
  "modelo": "gpt-5-mini",
  "rotulo": "Sugestão da IA, aguarda revisão humana",
  "deveres": {
@@ -4047,7 +4047,7 @@
    "passos": [
     {
      "n": 1,
-     "acao": "Executar conferência matinal da simulação agendada e confirmar participantes e cenário",
+     "acao": "Executar conferência da simulação agendada e confirmar participantes e cenário",
      "area": "Comunicação/Atendimento"
     },
     {

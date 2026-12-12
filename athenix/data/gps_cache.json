@@ -6760,6 +6760,767 @@
      "conferido": true
     }
    }
+  },
+  "ren1176": {
+   "05a6998d24ee6f00": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Executar verificação matinal do módulo de faturamento para aceitar dados do ECR",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 2,
+      "acao": "Analisar requisitos regulatórios para definir quais informações do ECR integrar ao faturamento",
+      "area": "Regulatório"
+     },
+     {
+      "n": 3,
+      "acao": "Definir especificação técnica para inclusão estruturada das informações no faturamento",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 4,
+      "acao": "Implementar e testar a atualização do sistema de faturamento com os novos dados",
+      "area": "TI/Sistemas"
+     }
+    ],
+    "evitar": [
+     "Não incorporar as informações relativas à aplicação do ECR ao faturamento após período transitório",
+     "Incorporar as informações de forma não estruturada, impedindo rastreabilidade",
+     "Omitir dados relativos à aplicação do ECR no faturamento"
+    ],
+    "provas": [
+     "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+     "Especificação técnica documentada para inclusão das informações no faturamento"
+    ],
+    "ancora": {
+     "trecho": "as distribuidoras deverão incorporar de forma estruturada ao faturamento as informações relativas à aplicação do ECR.",
+     "dispositivo": "Art. 9º",
+     "conferido": true
+    }
+   },
+   "c1076f85edb4b547": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Revisar amanhã de manhã modelo de fatura atual para verificar identificação da base, fator e valor do ECR",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Definir campos e legendas na fatura para base de incidência, Fator ECR e valor do encargo",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 3,
+      "acao": "Testar ciclos de faturamento com amostras e validar compreensão do benefício e efeito",
+      "area": "Comunicação/Atendimento"
+     },
+     {
+      "n": 4,
+      "acao": "Atualizar material de orientação ao consumidor explicando a leitura dos itens do ECR",
+      "area": "Comunicação/Atendimento"
+     }
+    ],
+    "evitar": [
+     "Emitir fatura sem identificação clara da base de incidência do ECR",
+     "Não informar o Fator ECR vigente e o valor apurado do encargo",
+     "Apresentar fatura que não permita compreensão do benefício e do efeito produzido pelo mecanismo"
+    ],
+    "provas": [
+     "Amostra das faturas com identificação da base, Fator ECR e valor do encargo",
+     "Registro de testes de compreensão com consumidores ou equipe de atendimento"
+    ],
+    "ancora": {
+     "trecho": "A fatura deverá permitir a identificação clara da base de incidência do ECR",
+     "dispositivo": "Art. 9º, § 1º",
+     "conferido": true
+    }
+   },
+   "9177265c295547b4": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã disponibilidade e acesso dos canais digitais individualizados",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 2,
+      "acao": "Implementar ou atualizar páginas para disponibilizar memória de cálculo e histórico dos fatores",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Registrar e monitorar indisponibilidades com início, fim, causa e chamado ao fornecedor",
+      "area": "Operação/Manutenção"
+     },
+     {
+      "n": 4,
+      "acao": "Assegurar suporte ao consumidor para conferência dos elementos e orientar uso dos canais",
+      "area": "Comunicação/Atendimento"
+     }
+    ],
+    "evitar": [
+     "Usar canais digitais sem disponibilizar memória de cálculo e histórico dos fatores aplicados",
+     "Impedir o consumidor de conferir os elementos necessários para a conferência",
+     "Não registrar indisponibilidades dos canais digitais individualizados"
+    ],
+    "provas": [
+     "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+     "Páginas ou arquivos contendo memória de cálculo e histórico dos fatores aplicados"
+    ],
+    "ancora": {
+     "trecho": "deverão disponibilizar memória de cálculo, histórico dos fatores aplicados e demais elementos necessários à conferência pelo consumidor.",
+     "dispositivo": "Art. 9º, § 2º",
+     "conferido": true
+    }
+   },
+   "f1963ea2e05d716c": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Confirmar amanhã de manhã os canais de envio e protocolos com destino à ANEEL",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 2,
+      "acao": "Mapear o conteúdo mínimo necessário à apuração e à rastreabilidade conforme o texto regulatório",
+      "area": "Regulatório"
+     },
+     {
+      "n": 3,
+      "acao": "Implementar integração dos fluxos regulares e estruturados de dados entre agentes e Agência",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 4,
+      "acao": "Registrar protocolos de envio e recepção com data, hora e número; arquivar cópias enviadas",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Não integrar as informações necessárias ao acompanhamento do ECR nos fluxos regulares",
+     "Não observar o conteúdo mínimo para apuração e rastreabilidade do mecanismo",
+     "Faltar registro de protocolos de envio e recebimento à ANEEL"
+    ],
+    "provas": [
+     "Protocolos de envio e de recebimento das comunicações, com data, hora e número; Cópia das comunicações à ANEEL e dos protocolos de entrega"
+    ],
+    "ancora": {
+     "trecho": "deverão integrar os fluxos regulares e estruturados de dados mantidos entre os agentes e a Agência",
+     "dispositivo": "Art. 10",
+     "conferido": true
+    }
+   },
+   "245135ba35bb0edb": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã qual é o Fator ECR vigente e a data de início de sua vigência",
+      "area": "Regulatório"
+     },
+     {
+      "n": 2,
+      "acao": "Aplicar o Fator ECR vigente aos benefícios abrangidos pelo mecanismo conforme as regras da Resolução",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 3,
+      "acao": "Revisar e documentar as regras específicas e transitórias observadas na aplicação",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Não aplicar o Fator ECR vigente aos benefícios abrangidos pelo mecanismo desde a data de início de sua vigência",
+     "Aplicar o Fator ECR sem observar as regras específicas e transitórias previstas nesta Resolução",
+     "Não aplicar, em conjunto com o Operador Nacional do Sistema Elétrico - ONS, o Fator ECR vigente"
+    ],
+    "provas": [
+     "Registro datado da aplicação do Fator ECR e da base legal (Resolução) utilizada",
+     "Cópia dos cálculos ou ajustes lançados nos benefícios (relatórios ou faturas) demonstrando aplicação",
+     "Documento de análise que comprove observância das regras específicas e transitórias"
+    ],
+    "ancora": {
+     "trecho": "deverão aplicar o Fator ECR vigente aos benefícios abrangidos pelo mecanismo",
+     "dispositivo": "Art. 2º",
+     "conferido": true
+    }
+   },
+   "66e7c3684a57945e": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã acesso e disponibilidade dos sistemas definidos pela ANEEL, inclusive SAMP, e registrar status",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 2,
+      "acao": "Reunir e validar as informações necessárias para a apuração e acompanhamento do ECR conforme orientação da Agência",
+      "area": "Regulatório"
+     },
+     {
+      "n": 3,
+      "acao": "Enviar as informações por meio dos sistemas e estruturas de dados definidos pela ANEEL e confirmar protocolo de recebimento",
+      "area": "TI/Sistemas"
+     }
+    ],
+    "evitar": [
+     "encaminhar informações por canal não definido pela Agência em vez dos sistemas oficiais",
+     "deixar de encaminhar as informações necessárias à apuração e ao acompanhamento do ECR",
+     "não registrar protocolo ou confirmação de recebimento pelo sistema indicado pela ANEEL"
+    ],
+    "provas": [
+     "Comprovante de envio da informação à ANEEL",
+     "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+     "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+    ],
+    "ancora": {
+     "trecho": "encaminhar à ANEEL as informações necessárias à apuração e ao acompanhamento do ECR",
+     "dispositivo": "Art. 5º",
+     "conferido": true
+    }
+   },
+   "e22c1930402e95ee": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Mapear amanhã de manhã os dados e documentos que permitem reprodução e rastreabilidade das apurações",
+      "area": "Regulatório"
+     },
+     {
+      "n": 2,
+      "acao": "Consolidar valores praticados e registrar evidências que possibilitem rastreabilidade por competência e benefício",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 3,
+      "acao": "Anexar protocolos de envio e enviar o pacote com informações suficientes por sistema indicado pela ANEEL",
+      "area": "TI/Sistemas"
+     }
+    ],
+    "evitar": [
+     "fornecer informações insuficientes que impeçam a reprodução da apuração",
+     "não garantir a rastreabilidade dos valores praticados por competência e benefício",
+     "deixar de identificar as grandezas necessárias à verificação da correta aplicação do mecanismo"
+    ],
+    "provas": [
+     "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+    ],
+    "ancora": {
+     "trecho": "permitir a reprodução da apuração, a rastreabilidade dos valores praticados",
+     "dispositivo": "Art. 5º, § 1º",
+     "conferido": true
+    }
+   },
+   "4ed8ce35fd71c834": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Revisar amanhã de manhã o catálogo de campos, domínios e estruturas de dados existentes e registrar lacunas",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 2,
+      "acao": "Priorizar o uso de campos, domínios e estruturas já existentes ao preparar os dados para envio à ANEEL",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Registrar e justificar a inclusão de qualquer variável adicional indispensável à aplicação do ECR",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "não utilizar campos, domínios e estruturas já existentes sempre que possível",
+     "incluir variáveis adicionais sem justificar sua indispensabilidade para a aplicação do ECR",
+     "deixar de registrar as decisões de utilização ou inclusão de estruturas de dados"
+    ],
+    "provas": [
+     "Inventário de campos, domínios e estruturas de dados utilizados",
+     "Registro de alterações e justificativas para inclusão de variáveis adicionais indispensáveis"
+    ],
+    "ancora": {
+     "trecho": "campos, domínios e estruturas de dados já existentes",
+     "dispositivo": "Art. 5º, § 2º",
+     "conferido": true
+    }
+   },
+   "d2f60e5f98ffe31f": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Executar amanhã de manhã verificação de integridade, consistência e tempestividade dos dados declarados",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 2,
+      "acao": "Corrigir de imediato eventuais inconsistências identificadas e documentar todas as ações de correção",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Comunicar e registrar as correções realizadas junto às áreas responsáveis e manter protocolos de envio à ANEEL",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "desconsiderar a responsabilidade sobre a integridade, consistência e tempestividade das informações declaradas",
+     "não promover a correção de inconsistências identificadas",
+     "não manter evidências ou protocolos das correções e dos envios realizados"
+    ],
+    "provas": [
+     "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+    ],
+    "ancora": {
+     "trecho": "As distribuidoras são responsáveis pela integridade, consistência e tempestividade das informações declaradas",
+     "dispositivo": "Art. 5º, § 3º",
+     "conferido": true
+    }
+   },
+   "4c30b657ca81ee05": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Mapear amanhã de manhã os campos atuais do conjunto de dados e identificar ausências dos campos exigidos.",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 2,
+      "acao": "Criar ou ajustar campos para base de cálculo, benefício bruto, Fator ECR, valor do ECR e benefício líquido.",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Validar com Regulatório a identificação por usuário e competência e conformidade dos campos.",
+      "area": "Regulatório"
+     },
+     {
+      "n": 4,
+      "acao": "Documentar dicionário de dados e procedimentos para reprodução da apuração e disponibilizar para auditoria.",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Não permitir a identificação, por usuário e competência, da base de cálculo e dos benefícios exigidos.",
+     "Omitir qualquer dos itens exigidos: base de cálculo, benefício bruto, Fator ECR, valor do ECR ou benefício líquido.",
+     "Não manter campos adicionais necessários à reprodução da apuração, impedindo reprodução do cálculo."
+    ],
+    "provas": [
+     "Esquema ou exportação de dados com campos que identifiquem por usuário e competência.",
+     "Dicionário de dados e layout documentando base de cálculo, benefício bruto, Fator ECR, valor do ECR e benefício líquido.",
+     "Registro de testes que permitam reproduzir a apuração usando os campos documentados."
+    ],
+    "ancora": {
+     "trecho": "permitir a identificação, por usuário e competência, da base de cálculo",
+     "dispositivo": "Art. 8º, § 2º",
+     "conferido": true
+    }
+   },
+   "703df6d57b209d87": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã faturas emitidas ou a emitir para identificar presença do ECR",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Confirmar conformidade do valor do ECR conforme regulamentação específica",
+      "area": "Regulatório"
+     },
+     {
+      "n": 3,
+      "acao": "Incluir quadro adicional na fatura com benefício bruto, fator ECR aplicado e valor do encargo",
+      "area": "Comercial/Faturamento"
+     }
+    ],
+    "evitar": [
+     "Não apresentar separadamente em quadro adicional os valores de benefício bruto, fator ECR aplicado e valor do encargo",
+     "Agregar o valor do ECR sem discriminar o benefício bruto e o fator ECR aplicado",
+     "Deixar de verificar o valor do ECR conforme regulamentação específica"
+    ],
+    "provas": [
+     "Cópia da fatura com o quadro adicional mostrando benefício bruto, fator ECR aplicado e valor do encargo",
+     "Relatório ou registro da verificação de conformidade com a regulamentação específica",
+     "Registro de envio ou arquivo da fatura ao cliente com o quadro adicional"
+    ],
+    "ancora": {
+     "trecho": "Na hipótese de haver ECR na fatura, devem ser apresentados separadamente em quadro adicional os valores de:",
+     "dispositivo": "item 35, alínea d",
+     "conferido": true
+    }
+   },
+   "fd20633e846b83f8": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã a lista de consumidores identificados como beneficiários do art. 195",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Atualizar regras de cobrança no sistema para incluir aplicação do Encargo Complementar de Recursos - ECR",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Aplicar o ECR nas faturas dos consumidores que percebem o benefício de que trata o art. 195",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 4,
+      "acao": "Arquivar relatórios e comunicar a área regulatória sobre a aplicação do ECR",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Deixar de aplicar o Encargo Complementar de Recursos - ECR aos consumidores que percebem o benefício de que trata o art. 195",
+     "Aplicar ECR a consumidores que não percebem os benefícios mencionados (\"consumidores e demais usuários que percebem os benefícios\")"
+    ],
+    "provas": [
+     "Lista de consumidores beneficiários do art. 195",
+     "Relatório de faturamento com campo ECR aplicado por consumidor",
+     "Logs do sistema confirmando aplicação do ECR nas faturas"
+    ],
+    "ancora": {
+     "trecho": "I - de que trata o art. 195;",
+     "dispositivo": "Art. 310-A, inciso I",
+     "conferido": true
+    }
+   },
+   "9f48115175665ebb": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã a lista de unidades e consumidores com benefício GD II",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Configurar fator ECR no módulo de cálculo para os consumidores classificados como GD II",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Gerar faturas de controle e validar a aplicação do ECR em consumidores GD II",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 4,
+      "acao": "Guardar relatórios e evidências da aplicação para auditoria regulatória",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Não aplicar o ECR aos beneficiários da GD II (\"II - da GD II, de que trata o art. 655-Q;\")",
+     "Aplicar ECR indevidamente a consumidores sem o benefício GD II"
+    ],
+    "provas": [
+     "Faturas e relatórios mostrando ECR aplicado a contas GD II",
+     "Logs do sistema com parâmetros GD II e ECR"
+    ],
+    "ancora": {
+     "trecho": "II - da GD II, de que trata o art. 655-Q;",
+     "dispositivo": "Art. 310-A, inciso II",
+     "conferido": true
+    }
+   },
+   "9d4f138001c60d8a": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã os consumidores identificados com benefício GD III",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Parametrizar o sistema de faturamento para aplicar o ECR aos consumidores com GD III",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Executar faturamento e validar que o ECR foi aplicado corretamente a GD III",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 4,
+      "acao": "Registrar evidências e disponibilizar para consulta do regulatório",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Omissão na aplicação do ECR aos beneficiários da GD III (\"III - da GD III, de que trata o art. 655-P;\")",
+     "Aplicar ECR a clientes que não sejam beneficiários da GD III"
+    ],
+    "provas": [
+     "Lista/registro de beneficiários GD III",
+     "Faturas com ECR aplicado a consumidores GD III",
+     "Logs de parametrização e execução do faturamento"
+    ],
+    "ancora": {
+     "trecho": "III - da GD III, de que trata o art. 655-P; e",
+     "dispositivo": "Art. 310-A, inciso III",
+     "conferido": true
+    }
+   },
+   "23aa6653c3a59f83": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Confirmar amanhã de manhã se a distribuidora tem mercado inferior a 700 GWh/ano",
+      "area": "Regulatório"
+     },
+     {
+      "n": 2,
+      "acao": "Configurar sistema de faturamento para aplicar o ECR às unidades GD I quando condição de mercado for atendida",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Arquivar evidências da verificação do mercado e da aplicação do ECR",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Aplicar ECR a GD I sem verificar a condição \"somente no caso de unidades consumidoras atendidas por distribuidora com mercado inferior a 700 GWh/ano\"",
+     "Deixar de aplicar ECR a GD I quando a condição de mercado for satisfeita"
+    ],
+    "provas": [
+     "Relatório que comprove o tamanho de mercado da distribuidora (indicando < ou ≥ 700 GWh/ano)",
+     "Lista de unidades GD I e faturas com ECR aplicado quando aplicável",
+     "Logs do sistema mostrando condição de mercado e aplicação do ECR"
+    ],
+    "ancora": {
+     "trecho": "IV - da GD I, de que trata o art. 655-O, somente no caso de unidades consumidoras atendidas por distribuidora com mercado inferior a 700 GWh/ano.",
+     "dispositivo": "Art. 310-A, inciso IV",
+     "conferido": true
+    }
+   },
+   "0d6f353d4b41c315": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã se no ciclo corrente houve alteração do fator ECR",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Calcular o fator ECR proporcional aos dias de vigência de cada fator quando houver alteração",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 3,
+      "acao": "Aplicar o fator ECR proporcional nas faturas do ciclo afetado",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 4,
+      "acao": "Guardar cálculos e registros de aplicação proporcional para auditoria",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Deixar de utilizar um fator ECR proporcional aos dias de vigência quando houver alteração (\"deve ser utilizado um fator ECR proporcional aos dias de vigência de cada fator\")",
+     "Aplicar fator ECR inteiro sem proporcionalidade em ciclos com alteração"
+    ],
+    "provas": [
+     "Faturas demonstrando aplicação proporcional do ECR",
+     "Logs do sistema com os fatores e períodos aplicados"
+    ],
+    "ancora": {
+     "trecho": "deve ser utilizado um fator ECR proporcional aos dias de vigência de cada fator.",
+     "dispositivo": "Art. 310-A, § 1º",
+     "conferido": true
+    }
+   },
+   "9375ce78c8814d1b": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Identificar amanhã de manhã unidades com medição apropriada e benefícios brutos registrados",
+      "area": "Operação/Manutenção"
+     },
+     {
+      "n": 2,
+      "acao": "Calcular o fator ECR correspondente sobre o benefício bruto para os dias de vigência de cada fator",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 3,
+      "acao": "Configurar o faturamento para aplicar esse cálculo sobre o benefício bruto conforme dias de vigência",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 4,
+      "acao": "Arquivar relatórios de medição, cálculos e faturas com ECR aplicado",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Aplicar ECR sobre valor diferente do benefício bruto ou ignorar os dias de vigência"
+    ],
+    "provas": [
+     "Relatórios de medição apropriada por unidade consumidora",
+     "Faturas que evidenciem a aplicação conforme cálculo"
+    ],
+    "ancora": {
+     "trecho": "deve aplicar o fator ECR correspondente sobre o benefício bruto nos dias de vigência de cada fator ECR.",
+     "dispositivo": "Art. 310-A, § 2º",
+     "conferido": true
+    }
+   },
+   "2923c47a3aab978d": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Identificar amanhã de manhã unidades participantes do SCEE e coletar dados de energia compensada e faturamento",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Calcular o limite em que o valor monetário do faturamento seja maior ou igual ao custo de disponibilidade acrescido do valor do ECR",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 3,
+      "acao": "Considerar a energia compensada nas faturas até o limite calculado e aplicar no sistema de faturamento",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 4,
+      "acao": "Guardar cálculos, justificativas e faturas para comprovação",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Considerar energia compensada além do limite estabelecido (\"a energia compensada deve ser considerada até o limite\")",
+     "Deixar de comparar o valor monetário do faturamento com o custo de disponibilidade acrescido do valor do ECR"
+    ],
+    "provas": [
+     "Lista de consumidores participantes do SCEE",
+     "Cálculo demonstrando limite (faturamento vs custo de disponibilidade + ECR)",
+     "Faturas mostrando consideração da energia compensada até o limite"
+    ],
+    "ancora": {
+     "trecho": "a energia compensada deve ser considerada até o limite",
+     "dispositivo": "Art. 310-A, § 3º",
+     "conferido": true
+    }
+   },
+   "51d019afeb5f3b23": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Confirmar amanhã de manhã os fatores ECR vigentes para o ciclo de faturamento atual",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Utilizar os fatores ECR vigentes no cálculo de revisão de faturamento ou recuperação de receita",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 3,
+      "acao": "Registrar e arquivar evidências dos fatores considerados nas revisões e recuperações",
+      "area": "Regulatório"
+     },
+     {
+      "n": 4,
+      "acao": "Salvar logs do sistema com os fatores ECR aplicados em cada ciclo",
+      "area": "TI/Sistemas"
+     }
+    ],
+    "evitar": [
+     "Não considerar os fatores ECR vigentes em cada ciclo de faturamento para revisão ou recuperação de receita (\"deve considerar os fatores ECR vigentes em cada ciclo de faturamento\")",
+     "Utilizar fatores desatualizados ao calcular revisões ou recuperações"
+    ],
+    "provas": [
+     "Registro oficial dos fatores ECR vigentes por ciclo",
+     "Logs do sistema mostrando quais fatores foram usados em cada cálculo"
+    ],
+    "ancora": {
+     "trecho": "deve considerar os fatores ECR vigentes em cada ciclo de faturamento",
+     "dispositivo": "Art. 310-B",
+     "conferido": true
+    }
+   },
+   "53e5b8d54ba2ade5": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Verificar amanhã de manhã o valor monetário relativo ao faturamento referido no § 1º e comparar com custo de disponibilidade.",
+      "area": "Comercial/Faturamento"
+     },
+     {
+      "n": 2,
+      "acao": "Confirmar e calcular o limite até o qual deve ser considerada, conforme comparação e observando o art. 310-A, § 3º.",
+      "area": "Financeiro"
+     },
+     {
+      "n": 3,
+      "acao": "Registrar por escrito a conclusão, indicando valores, fundamento legal (art. 310-A, § 3º) e responsável pela análise.",
+      "area": "Regulatório"
+     },
+     {
+      "n": 4,
+      "acao": "Comunicar resultado às áreas afetadas e arquivar evidências para auditoria e comprovação.",
+      "area": "Comunicação/Atendimento"
+     }
+    ],
+    "evitar": [
+     "Considerar além do limite quando o valor monetário do faturamento for inferior ao custo de disponibilidade.",
+     "Deixar de observar o art. 310-A, § 3º ao definir o limite.",
+     "Não documentar a comparação entre o valor do faturamento (§ 1º) e o custo de disponibilidade."
+    ],
+    "provas": [
+     "Registro escrito com referência ao art. 310-A, § 3º e identificação do responsável pela decisão.",
+     "Comunicado ou protocolo enviado às áreas afetadas e arquivo das evidências."
+    ],
+    "ancora": {
+     "trecho": "até o limite em que o valor monetário relativo ao faturamento de que trata o § 1º",
+     "dispositivo": "Art. 655-I, inciso I",
+     "conferido": true
+    }
+   },
+   "2e1991ac0a126d5a": {
+    "passos": [
+     {
+      "n": 1,
+      "acao": "Confirmar amanhã de manhã encerramento do período transitório e registrar evidência da verificação.",
+      "area": "Regulatório"
+     },
+     {
+      "n": 2,
+      "acao": "Atualizar fluxos estruturados de dados mantidos entre ONS e ANEEL para incorporar as informações do artigo.",
+      "area": "TI/Sistemas"
+     },
+     {
+      "n": 3,
+      "acao": "Executar testes de transmissão e recebimento nos fluxos atualizados e validar integração com o ONS.",
+      "area": "Operação/Manutenção"
+     },
+     {
+      "n": 4,
+      "acao": "Guardar protocolos de envio e recebimento e cópias das comunicações dirigidas à ANEEL.",
+      "area": "Regulatório"
+     }
+    ],
+    "evitar": [
+     "Não incorporar as informações aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL.",
+     "Manter as informações fora dos fluxos estruturados mantidos entre ONS e ANEEL.",
+     "Continuar sem registrar o encerramento do período transitório antes de incorporar as informações."
+    ],
+    "provas": [
+     "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+     "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+    ],
+    "ancora": {
+     "trecho": "as informações de que trata este artigo deverão ser incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL.",
+     "dispositivo": "Art. 8º, § 3º",
+     "conferido": true
+    }
+   }
   }
  },
  "resumos": {
@@ -6770,6 +7531,10 @@
   "ren1174": {
    "resumo": "Aprimora a regulação dos serviços de distribuição pela abertura de mercado para consumidores do Grupo A. Aplica-se à ANEEL, às distribuidoras e a entidades como CCEE e ONS.",
    "trecho_citado": "Aprimora a regulação dos serviços de distribuição em função da abertura de mercado para consumidores do Grupo A, e dá outras providências."
+  },
+  "ren1176": {
+   "resumo": "Regula o faturamento dos benefícios do Encargo Complementar de Recursos (ECR) e as informações mínimas para sua aplicação, transparência e acompanhamento. Aplica-se a distribuidoras, ao Operador Nacional do Sistema Elétrico (ONS), aos beneficiários e à ANEEL.",
+   "trecho_citado": "Estabelecer regras aplicáveis ao faturamento dos benefícios alcançados pelo Encargo Complementar de Recursos - ECR"
   }
  },
  "execucoes": [
@@ -6788,6 +7553,45 @@
    "chamadas": 33,
    "custo_usd": "0.3508",
    "descartados_na_validacao": 4,
+   "falhas": []
+  },
+  {
+   "data": "2026-12-12",
+   "modelo": "gpt-5-mini",
+   "versao_do_prompt": "gps-1",
+   "prompt_hash": "25defde8edf79689b075057df52e2ad31589f4af6ae86f2e3f9698d52f3001b7",
+   "preco_usd_por_milhao": {
+    "input": "0.275",
+    "output": "2.20",
+    "source": "https://azure.microsoft.com/pt-br/pricing/details/azure-openai/",
+    "date": "2026-11-17",
+    "currency": "USD"
+   },
+   "chamadas": 8,
+   "custo_usd": "0.0648",
+   "descartados_na_validacao": 1,
+   "falhas": [
+    {
+     "resumo": "ren1176",
+     "motivo": "citação não conferida"
+    }
+   ]
+  },
+  {
+   "data": "2026-12-12",
+   "modelo": "gpt-5-mini",
+   "versao_do_prompt": "gps-1",
+   "prompt_hash": "25defde8edf79689b075057df52e2ad31589f4af6ae86f2e3f9698d52f3001b7",
+   "preco_usd_por_milhao": {
+    "input": "0.275",
+    "output": "2.20",
+    "source": "https://azure.microsoft.com/pt-br/pricing/details/azure-openai/",
+    "date": "2026-11-17",
+    "currency": "USD"
+   },
+   "chamadas": 2,
+   "custo_usd": "0.0092",
+   "descartados_na_validacao": 0,
    "falhas": []
   }
  ]

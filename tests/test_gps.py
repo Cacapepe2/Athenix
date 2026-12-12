@@ -120,6 +120,7 @@ def test_gps_segue_o_contrato_e_a_ancora_esta_no_dever(slug):
         assert all(
             (gps.INFINITIVO.match(p["acao"]) or p["acao"] == gps.SEM_BASE)
             and "amanhã" not in p["acao"].lower()
+            and "matinal" not in p["acao"].lower()
             for p in d["passos"]
         )
         assert 1 <= len(d["evitar"]) <= 3 and 1 <= len(d["provas"]) <= 3
@@ -142,6 +143,6 @@ def test_indice_das_normas_segue_o_contrato():
         assert n["deveres"] == plano["resumo"]["aplicaveis"]
         assert re.match(r"\d{4}-\d{2}-\d{2}$", n["data_publicacao"])
         assert n["fonte_oficial"].startswith(
-            ("https://www.in.gov.br/", "https://www2.aneel.gov.br/")
+            ("https://www.in.gov.br/", "https://pesquisa.in.gov.br/", "https://www2.aneel.gov.br/")
         )
         assert n["resumo_rotulo"] == (gps.ROTULO_RESUMO if n["resumo"] else None)

@@ -96,6 +96,25 @@ def espacos(texto):
 _PONTILHADO_FIM = r"\s*(?:\.\s*){%d,}[”\"]*\s*(?:\((?:NR|AC)\))?\s*$"
 
 
+# Título de seção ou subseção que a extração colou no fim do dispositivo anterior ("…linguagem clara e
+# adequada. Informações Detalhadas"): de 1 a 6 palavras com inicial maiúscula (preposições à parte),
+# depois do ponto final da frase e sem pontuação própria.
+_CONECTIVO = r"(?:d[aeo]s?|e|em|n[ao]s?|para|com|por|ao?s?|à|às)"
+_CABECALHO_COLADO = re.compile(
+    rf"(?<=[.;:])\s+[A-ZÀ-Ý][\wÀ-ÿ\-]*(?:\s+(?:[A-ZÀ-Ý][\wÀ-ÿ\-]*|{_CONECTIVO})){{0,5}}\s*$"
+)
+
+
+def sem_cabecalho_colado(texto):
+    """Tira do fim o título de seção colado: o que sobra é um prefixo literal da fonte."""
+    return None if texto is None else _CABECALHO_COLADO.sub("", texto)
+
+
+def fim_limpo(texto):
+    """Sem pontilhado de preenchimento e sem título de seção colado no fim."""
+    return sem_cabecalho_colado(sem_pontilhado(texto))
+
+
 def sem_pontilhado(texto):
     """Tira o pontilhado de preenchimento do fim ("…migração. ......”(NR)"): o que sobra é um
     prefixo literal da fonte, terminado no ponto da frase."""

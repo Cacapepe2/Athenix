@@ -35,12 +35,13 @@ from athenix.normalizacao import espacos  # noqa: E402
 
 VERSAO = "gps-1"
 CONTEUDO = ROOT / "landing/src/content"
+# Normas publicadas no site: as do registro (athenix/data/normas_plano.json) que têm slug e arquivo.
 NORMAS = {
-    "rn1137": {"plano": "plano-rn1137.json", "fonte": ROOT / "tests/norma_poc/ren20251137.pdf"},
-    "ren1174": {
-        "plano": "plano-ren1174.json",
-        "fonte": ROOT / "tests/fontes_impacto/dou/dou_ren20261174.html",
-    },
+    n["slug"]: {"plano": f"plano-{n['slug']}.json", "fonte": ROOT / n["arquivo"]}
+    for n in json.loads((ROOT / "athenix/data/normas_plano.json").read_text(encoding="utf-8"))[
+        "normas"
+    ].values()
+    if n.get("slug") and n.get("arquivo")
 }
 CACHE = ROOT / "athenix/data/gps_cache.json"
 INDICE = CONTEUDO / "normas-index.json"
@@ -263,7 +264,7 @@ def resumo_ancorado(resumo, texto, minimo=0.75):
     return " ".join(frases)
 
 
-AMANHA = re.compile(r",?\s*\bamanhã(?:\s+(?:de|pela)\s+manhã)?\b,?", re.I)
+AMANHA = re.compile(r",?\s*\bamanhã(?:\s+(?:de|pela)\s+manhã)?\b,?|\s+\bmatina(?:l|is)\b", re.I)
 
 
 def limpar(entrada):
@@ -422,7 +423,12 @@ def publicar():
         plano = carregar_plano(slug)
         ids = {o["id"] for o in plano["obrigacoes"]}
         deveres = {i: limpar(v) for i, v in cache["normas"].get(slug, {}).items() if i in ids}
-        if deveres:
+        anterior = CONTEUDO / f"gps-{slug}.json"
+        igual = (
+            anterior.exists()
+            and json.loads(anterior.read_text(encoding="utf-8"))["deveres"] == deveres
+        )
+        if deveres and not igual:  # sem mudança: não regrava (nem muda o gerado_em)
             gps = {"norma": slug, "gerado_em": agora, "modelo": ultima.get("modelo"), "rotulo": ROTULO,
                    "deveres": dict(sorted(deveres.items()))}  # fmt: skip
             (CONTEUDO / f"gps-{slug}.json").write_text(
@@ -440,7 +446,7 @@ def publicar():
             "resumo": resumo["resumo"] if resumo else None,
             "resumo_rotulo": ROTULO_RESUMO if resumo else None,
             "arquivo_plano": cfg["plano"],
-            "arquivo_gps": f"gps-{slug}.json",
+            "arquivo_gps": f"gps-{slug}.json" if (CONTEUDO / f"gps-{slug}.json").exists() else None,
             "fonte_oficial": plano["norma"].get("url"),
         })  # fmt: skip
         print(f"{slug}: GPS de {len(deveres)} de {len(ids)} deveres")
