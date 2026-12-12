@@ -67,8 +67,9 @@ npm run dev -- --host 127.0.0.1
 ```
 
 Abra `http://127.0.0.1:5173/demo/executivo?norma=ren1176`. O site lê JSONs versionados;
-o botão de anexar PDF da demonstração pública não processa arquivos. O processamento acontece
-localmente pelo comando Python ou pela API autenticada. Build: `npm run build`; testes: `npm test`.
+o botão de anexar PDF em `/demo/inicio` usa uma função Python na Vercel e mostra o resultado na
+mesma página. Limites: 2 MB, 60 páginas, sem chamada nova de IA e sem persistência do documento.
+Detalhes: [UPLOAD_PUBLICO.md](docs/UPLOAD_PUBLICO.md). Build: `npm run build`; testes: `npm test`.
 
 ### Radar, GPS, FAQ e modo palco
 
@@ -103,7 +104,7 @@ O que existe e o que funciona, com a saída dos comandos: [docs/INVENTARIO_TECNI
 
 | | Número | De onde vem |
 | :-- | :-- | :-- |
-| Testes automatizados | **652 coletados em Python (6 dependem de dados privados) + 152 no site** | `python -m pytest -q`; `npm test`; confira o resultado do commit atual no CI |
+| Testes automatizados | **655 coletados em Python (6 dependem de dados privados) + 152 no site** | `python -m pytest -q`; `npm test`; confira o resultado do commit atual no CI |
 | CI | Ubuntu, Windows e macOS configurados; resultado depende do commit | `.github/workflows/ci.yml` |
 | Trava do gabarito | **29 de 29 casos** (9 de vigência e transição da REN 1.174), citações corretas 0,9961, sem regressão | `python scripts/avaliar.py --rotulo local --comparar tests/baseline/metricas_v2.json` |
 | Citações conferidas contra o arquivo oficial, com outro extrator | **588 de 588** (RN 1.137: 228; REN 1.174: 308; REN 1.176: 52) | `python scripts/demo/conferir_citacoes.py`; inclui deveres e demais dispositivos, não mede acerto da classificação |

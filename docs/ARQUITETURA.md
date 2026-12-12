@@ -164,8 +164,10 @@ sobe o app FastAPI num banco SQLite descartável, envia o arquivo e lê as obrig
 - `athenix/palco.py`: lê arquivo oficial ou matéria dos ZIPs já baixados, registra a norma,
   executa o motor e publica GPS/FAQ/índice a partir do cache. IA nova exige `--executar` e teto.
   Não inicia o servidor do site, não faz merge nem deploy. Instruções em [PALCO.md](PALCO.md).
-- O site público é estático: motor local → JSONs versionados → build React/Vite → Vercel.
-  Anexar PDF na Home informa sobre a versão local; não é upload para uma API hospedada.
+- As três normas preparadas seguem motor local → JSONs versionados → build React/Vite → Vercel.
+  O upload na Home usa `landing/api/processar.py`, função Python que reaproveita o mesmo motor,
+  em diretório temporário, e devolve o plano para exibição imediata. Limites e trade-offs em
+  [UPLOAD_PUBLICO.md](UPLOAD_PUBLICO.md). Não há nova chamada de IA ou banco de uploads.
   Sistemas e time ilustrativos da Home não representam integrações ou clientes reais.
 
 ## Decisões de projeto

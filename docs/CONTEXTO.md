@@ -15,7 +15,7 @@ identificado no texto vem antes do sugerido. "Confirmado" fica reservado à revi
 
 ## Estado (12/12/2026)
 - Base desta atualização: `main` em `ca94f97`, com #68, #77, #78, #76 e #79 incluídos.
-  Três normas publicadas, radar INLABS local, GPS e FAQ em cache. Suíte: 652 testes Python
+  Três normas publicadas, radar INLABS local, GPS e FAQ em cache. Suíte: 655 testes Python
   coletados (6 dependem de dados privados), 152 do site; gabarito 29/29 (trava v2).
   Não confundir quantidade coletada com testes aprovados: conferir o CI do commit atual.
 - `/demo` completa (plano por tema, cenário preliminar x só identificados no texto, diagnóstico

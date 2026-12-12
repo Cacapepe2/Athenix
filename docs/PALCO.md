@@ -1,5 +1,14 @@
 # Demonstração no palco (até dez minutos)
 
+## Upload no site público
+
+O botão Anexar norma em `/demo/inicio` agora envia um PDF ao motor Python na Vercel e exibe
+deveres, prazos e citações na mesma página, com download do JSON. Aceita até 2 MB e 60 páginas,
+sem nova chamada de IA. O arquivo é temporário; use somente normas públicas com texto selecionável.
+Não adiciona automaticamente a norma às três executivas preparadas e não gera GPS/FAQ novos.
+Ensaie na Vercel antes do palco: o limite de processamento é 45s, não uma promessa de tempo para
+qualquer PDF. A alternativa local ensaiada continua descrita abaixo. [Detalhes](UPLOAD_PUBLICO.md).
+
 Use a REN 1.176 já preparada para mostrar processamento real e navegação no mesmo computador.
 Não dependa de rede, credenciais ou chamadas novas de IA durante a apresentação. O ensaio anterior
 levou 616 s a frio com IA (já passa de dez minutos) e 20,8 s com cache. Tempos variam por máquina.
@@ -45,7 +54,7 @@ anteriormente. Não apresente o cache como geração nova de IA ou como uma norm
 
 ## E se quiser anexar outra norma na hora?
 
-O botão "Anexar norma" do site público apenas informa sobre a versão local: não processa o arquivo.
+O botão "Anexar norma" do site público processa o PDF nos limites descritos acima.
 Para um PDF/HTML oficial novo, o motor pode gerar JSON pelo comando abaixo, sem IA paga:
 
 ```powershell

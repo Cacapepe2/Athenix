@@ -1,4 +1,11 @@
 {
+  "functions": {
+    "api/processar.py": {
+      "maxDuration": 60,
+      "includeFiles": "motor.zip",
+      "excludeFiles": "{node_modules/**,dist/**,dist-ssr/**,src/**,public/**}"
+    }
+  },
   "routes": [
     { "src": "^/demo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1174" }], "dest": "/normas/ren1174/plano.html" },
     { "src": "^/demo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1176" }], "dest": "/normas/ren1176/plano.html" },
