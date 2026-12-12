@@ -26,8 +26,8 @@ export function Audience() {
             {audience.roles.map((r, i) => (
               <motion.li
                 key={r.title}
-                initial={{ opacity: 0, x: 30 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '0px 0px -10% 0px' }}
                 transition={{ duration: 0.8, ease, delay: i * 0.07 }}
                 className="group relative grid gap-1 border-t border-line py-6 last:border-b sm:grid-cols-[0.85fr_1.15fr] sm:gap-8"

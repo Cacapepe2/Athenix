@@ -32,7 +32,7 @@ function Chip({ label, i, n, p, k }: { label: string; i: number; n: number; p: M
       className="absolute top-1/2 left-1/2 -mt-[17px] -ml-[110px] flex h-[34px] w-[220px] items-center gap-2.5 rounded-lg border border-line bg-white px-3 text-[0.8rem] text-obsidian "
     >
       <FileText aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-bronze-deep" strokeWidth={1.8} />
-      <span className="truncate">{label}</span>
+      <span className="min-w-0 leading-tight">{label}</span>
     </motion.li>
   )
 }
