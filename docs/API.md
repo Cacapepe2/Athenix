@@ -39,7 +39,7 @@ recusada (403).
 
 | Método | Rota | O que faz |
 | :-- | :-- | :-- |
-| GET | `/health` | Estado e modo de IA efetivo (sem autenticação) |
+| GET | `/health` | Estado, versão e modo de IA efetivo, sem autenticação; não diz se há chave de IA configurada |
 | POST | `/api/login` | `{"username", "password"}` → cookie de sessão + `{"csrf", "username", "role"}` |
 | POST | `/api/documents` | Envio multipart (`file`, `title`, `origin`, `role=norm`) → `{"id", "sha256", "reused"}`; enfileira a estruturação |
 | GET | `/api/documents/{id}` | Documento + extração (páginas, unidades, datas, remissões); 400 "ainda não estruturado" enquanto a fila trabalha |

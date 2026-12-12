@@ -21,20 +21,24 @@ ação dividido por área, com prazo, valor em risco e o que guardar como prova.
 Começa pelo setor elétrico (normas da ANEEL, perfil de distribuidora). É um MVP técnico: funciona
 de ponta a ponta em duas normas reais, ainda sem validação comercial nem revisão jurídica humana.
 
-## Como rodar em 3 comandos
+## Como rodar em 5 minutos
 
-Precisa de Python 3.11 ou mais recente e Git. Sem chave de API, sem conta, sem variável de ambiente.
+Precisa de Python 3.11 ou mais recente e Git. Sem chave de API, sem conta, sem variável de ambiente: o
+`.env` é opcional e só serve para a IA paga e para o radar do DOU (copie `.env.example`, que só tem
+valores fictícios).
 
 ```bash
 git clone https://github.com/Cacapepe2/Athenix.git && cd Athenix
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
 
-python -m pip install -r requirements-dev.lock       # 1. instalar  (~40 s)
-python -m pytest -q                                  # 2. testar    (~2 min)
+python -m pip install -r requirements-dev.lock       # 1. instalar  (~40 s; versões fixadas)
+python -m pytest -q                                  # 2. testar    (~3 min)
 python -m athenix processar tests/norma_poc/ren20251137.pdf --saida plano.json   # 3. processar (~15 s)
 ```
 
-Saída do passo 3 (conferida em 22/11/2026 na `main` em `2859688`):
+Conferido do zero em 12/12/2026 (Windows, Python 3.13, clone limpo): 5 min 43 s no total, dos quais
+~2 min de clone e criação do venv, 38 s de instalação, 2 min 50 s de testes e 16 s do passo 3. Saída do
+passo 3 (igual na `main` em `c45c1a5`):
 
 ```text
 Athenix · processar ren20251137.pdf para distribuidora
@@ -46,8 +50,8 @@ Athenix · processar ren20251137.pdf para distribuidora
   5. Temas: 8 · plano gravado em plano.json
 ```
 
-No CI o passo 2 dá `602 passed, 6 skipped`: os 6 dependem de dados locais que não vão para o Git
-(CSV de autos, votos da ANEEL); com esses dados presentes, `608 passed`. As 19 vencidas do passo 3 são
+No passo 2, 6 testes dependem de dados locais que não vão para o Git (CSV de autos, votos da ANEEL) e
+ficam pulados sem eles; o resto passa. As 19 vencidas do passo 3 são
 8 obrigações e 11 itens de detalhe. A segunda norma:
 `python -m athenix processar tests/fontes_impacto/dou/dou_ren20261174.html --saida plano.json`.
 

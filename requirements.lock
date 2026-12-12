@@ -27,7 +27,7 @@ pydantic==2.14.2
 pydantic_core==2.50.2
 pypdfium2==5.14.0
 python-multipart==0.0.33
-soupsieve==2.10
+soupsieve==4.0.0
 SQLAlchemy==2.1.8
 starlette==1.10.0
 typing-inspection==0.4.5
