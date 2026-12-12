@@ -65,7 +65,7 @@ export const business = {
     { title: 'IA sempre marcada', text: 'Onde a regra não alcança, a sugestão da IA aparece identificada e aguarda revisão humana.' },
   ],
   proofTitle: 'Quem já ouvimos',
-  proof: 'Ouvimos 9 profissionais do setor elétrico e entrevistamos gestores de regulação.',
+  proof: 'Ouvimos profissionais do setor elétrico e entrevistamos gestores de regulação.',
   quote: 'Acompanhar as normas é fácil. O difícil é implementar na rotina gerencial da empresa.',
   quoteBy: 'gestor de regulação de uma grande distribuidora',
   note: 'Iniciativa em validação: ainda sem piloto pago nem revisão jurídica humana. Não constitui parecer jurídico.',
