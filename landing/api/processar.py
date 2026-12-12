@@ -24,6 +24,8 @@ TRAVA = threading.Lock()
 def processar(conteudo, nome):
     import pdfplumber
 
+    if not 0 < len(conteudo) <= MAX_BYTES:
+        raise ValueError("Envie um PDF de até 2 MB.")
     if not conteudo.startswith(b"%PDF-"):
         raise ValueError("Envie um PDF com texto da norma oficial.")
     with pdfplumber.open(io.BytesIO(conteudo)) as pdf:
@@ -32,9 +34,13 @@ def processar(conteudo, nome):
     pacote = Path(__file__).resolve().parents[1] / "motor.zip"
     sha_pacote = hashlib.sha256(pacote.read_bytes()).hexdigest()[:16]
     motor = Path(tempfile.gettempdir()) / f"athenix-motor-{sha_pacote}"
-    if not (motor / "athenix/plano.py").exists():
+    if not (motor / ".completo").is_file():
         with zipfile.ZipFile(pacote) as z:
+            for membro in z.infolist():
+                if not (motor / membro.filename).resolve().is_relative_to(motor.resolve()):
+                    raise ValueError("Pacote do motor inválido.")
             z.extractall(motor)  # Pacote produzido pelo build, nunca um ZIP enviado pelo usuário.
+        (motor / ".completo").write_text(sha_pacote, encoding="ascii")
     sha = hashlib.sha256(conteudo).hexdigest()
     arquivo_nome = f"anexada_{sha[:16]}.pdf"
     registro = json.loads((motor / "athenix/data/normas_plano.json").read_text(encoding="utf-8"))
@@ -46,12 +52,18 @@ def processar(conteudo, nome):
     with tempfile.TemporaryDirectory(prefix="athenix-upload-") as pasta:
         entrada, saida = Path(pasta) / arquivo_nome, Path(pasta) / "plano.json"
         entrada.write_bytes(conteudo)
-        env = {
-            **os.environ,
-            "ATHENIX_AI_MODE": "off",
-            "PYTHONUTF8": "1",
-            "PYTHONPATH": os.pathsep.join(p for p in sys.path if p),
-        }
+        # O subprocesso não precisa herdar chaves, tokens ou credenciais da hospedagem.
+        env = {k: v for k, v in os.environ.items() if k in {
+            "PATH", "SYSTEMROOT", "WINDIR", "HOME", "TMPDIR", "TEMP", "TMP",
+            "LD_LIBRARY_PATH", "PYTHONHOME", "LANG", "LC_ALL",
+        }}  # fmt: skip
+        env.update(
+            {
+                "ATHENIX_AI_MODE": "off",
+                "PYTHONUTF8": "1",
+                "PYTHONPATH": os.pathsep.join(p for p in sys.path if p),
+            }
+        )
         r = subprocess.run(
             [
                 sys.executable,
@@ -95,6 +107,15 @@ class handler(BaseHTTPRequestHandler):
         ):
             self.responder(403, {"erro": "Abra o site para anexar a norma."})
             return
+        if (
+            self.headers.get("Transfer-Encoding")
+            or len(self.headers.get_all("Content-Length", [])) != 1
+        ):
+            self.responder(400, {"erro": "Envio inválido. Selecione novamente o PDF."})
+            return
+        if self.headers.get("Content-Encoding", "identity").lower() != "identity":
+            self.responder(415, {"erro": "Envie o PDF original, sem compressão adicional."})
+            return
         try:
             tamanho = int(self.headers.get("Content-Length", "0"))
         except ValueError:
@@ -119,9 +140,19 @@ class handler(BaseHTTPRequestHandler):
             return
         inicio = time.monotonic()
         try:
-            resultado = processar(
-                self.rfile.read(tamanho), unquote(self.headers.get("X-Filename", "norma.pdf"))[:180]
+            conteudo = self.rfile.read(tamanho)
+            if len(conteudo) != tamanho:
+                self.responder(
+                    400, {"erro": "O PDF chegou incompleto. Selecione o arquivo novamente."}
+                )
+                return
+            nome = (
+                unquote(self.headers.get("X-Filename", "norma.pdf"))
+                .replace("\\", "/")
+                .rsplit("/", 1)[-1]
             )
+            nome = "".join(c for c in nome if c.isprintable())[:180] or "norma.pdf"
+            resultado = processar(conteudo, nome)
             resultado["segundos"] = round(time.monotonic() - inicio, 1)
             self.responder(200, resultado)
         except subprocess.TimeoutExpired:
