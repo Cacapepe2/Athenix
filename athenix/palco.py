@@ -2,7 +2,7 @@
 de cada etapa. Sem --executar não há chamada de IA: só o motor e a estimativa de custo.
 
     python -m athenix.palco --inlabs 24649656
-    python -m athenix.palco --inlabs 24649656 --executar --teto-usd 0.19
+    python -m athenix.palco --inlabs 24649656 --executar --teto-usd 0.55
     python -m athenix.palco --pdf caminho/da/norma.pdf --slug ren1200 --nome "REN ANEEL 1.200/2027"
 
 Etapas: texto oficial (ZIP do INLABS já baixado por scripts/inlabs_radar.py), registro da norma
@@ -155,6 +155,11 @@ def main():
     ap.add_argument("--nome", help="com --pdf: nome da norma no site")
     ap.add_argument("--executar", action="store_true", help="faz as chamadas de IA (pagas)")
     ap.add_argument("--teto-usd", default="0", help="teto do palco para a IA, somando as etapas")
+    ap.add_argument(
+        "--refazer-falhas",
+        action="store_true",
+        help="pede de novo à IA o que a validação reprovou (pago); sem isso, norma já tentada não chama",
+    )
     a = ap.parse_args()
 
     etapas, gasto, teto = [], Decimal(0), Decimal(a.teto_usd)
@@ -223,8 +228,9 @@ def main():
     resumo = json.loads(plano.read_text(encoding="utf-8"))["resumo"]
     print(f"  {resumo['aplicaveis']} deveres da distribuidora")
 
-    gps_feito = ja_no_cache("gps_cache.json", slug) and ja_no_cache(
-        "gps_cache.json", slug, "resumos"
+    # Norma já tentada não chama de novo (o que a validação reprovou só volta com --refazer-falhas).
+    gps_feito = ja_no_cache("gps_cache.json", slug) and (
+        not a.refazer_falhas or ja_no_cache("gps_cache.json", slug, "resumos")
     )
     etapa_ia("GPS e resumo (IA)", ["scripts/gerar_gps.py", "--norma", slug], gps_feito)
     etapa_ia(

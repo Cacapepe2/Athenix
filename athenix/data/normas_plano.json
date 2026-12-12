@@ -40,7 +40,8 @@
    "data_rotulo": "publicada em",
    "slug": "ren1176",
    "numero": "1.176",
-   "arquivo": "tests/fontes_impacto/dou/dou_ren20261176.html"
+   "arquivo": "tests/fontes_impacto/dou/dou_ren20261176.html",
+   "ia": "ia_cache_dou_ren20261176.json"
   }
  }
 }

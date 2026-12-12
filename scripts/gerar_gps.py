@@ -264,7 +264,7 @@ def resumo_ancorado(resumo, texto, minimo=0.75):
     return " ".join(frases)
 
 
-AMANHA = re.compile(r",?\s*\bamanhã(?:\s+(?:de|pela)\s+manhã)?\b,?", re.I)
+AMANHA = re.compile(r",?\s*\bamanhã(?:\s+(?:de|pela)\s+manhã)?\b,?|\s+\bmatina(?:l|is)\b", re.I)
 
 
 def limpar(entrada):

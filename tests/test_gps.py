@@ -120,6 +120,7 @@ def test_gps_segue_o_contrato_e_a_ancora_esta_no_dever(slug):
         assert all(
             (gps.INFINITIVO.match(p["acao"]) or p["acao"] == gps.SEM_BASE)
             and "amanhã" not in p["acao"].lower()
+            and "matinal" not in p["acao"].lower()
             for p in d["passos"]
         )
         assert 1 <= len(d["evitar"]) <= 3 and 1 <= len(d["provas"]) <= 3

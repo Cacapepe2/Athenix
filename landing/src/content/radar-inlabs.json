@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T11:32:41-03:00",
+ "gerado_em": "2026-12-12T11:52:08-03:00",
  "janela_dias": 30,
  "fonte": "DOU Seção 1 via INLABS",
  "atos": [
@@ -82,7 +82,7 @@
    "data_publicacao": "2026-11-23",
    "ementa": "Estabelece regras de faturamento e de prestação de informações para aplicação do Encargo Complementar de Recursos - ECR, instituído pela Lei nº 15.269, de 24 de novembro de 2025, e dá outras disposições.",
    "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
-   "ja_processada": false
+   "ja_processada": true
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "gerado_por": "scripts/exportar_plano_demo.py",
- "commit_origem": "5f3ff7d",
+ "commit_origem": "d320a63",
  "gerado_em": "2026-12-12",
  "aviso": "Estimativa com base nas premissas listadas, não constitui parecer jurídico.",
  "norma": {
@@ -17,7 +17,13 @@
   "origem_base": "Ordem de grandeza da Receita Operacional Líquida anual de distribuidoras de médio porte em demonstrações financeiras públicas de 2024 (cerca de R$ 4,5 bilhões a R$ 10,7 bilhões, segundo notícias sobre os balanços consultadas em 17/11/2026). Valor arredondado; não conferido nos balanços originais.",
   "data_referencia": "2026-11-17"
  },
- "ia": null,
+ "ia": {
+  "aviso": "Sugestões da IA. Aguardam revisão humana. No modo só identificados no texto não entram no cálculo; no cenário preliminar entram no valor do tema, sempre marcadas como sugeridas.",
+  "modelo": "gpt-5-mini",
+  "reasoning": "medium",
+  "criterio_titulos": "Sem títulos de IA para esta norma.",
+  "criterio_enquadramentos": "Só a primeira sugestão (a mais provável) de cada obrigação, com dispositivo da lista e justificativa não vazia; nada é confirmado."
+ },
  "referencia_escala": {
   "rotulo": "Referência de escala, não estimativa por obrigação",
   "segmento": "distribuição",
@@ -69,7 +75,58 @@
    }
   ],
   "origem_faixas": "Faixa ilustrativa, definida pela Athenix: ordens de grandeza arredondadas de receita operacional líquida anual, sem conferência em balanços de empresas.",
-  "conferencia": []
+  "conferencia": [
+   {
+    "base": 1000000000.0,
+    "faturamento": null,
+    "obrigacao": "05a6998d24ee6f00",
+    "maximo_reais": 1250000.0,
+    "com_atenuante_reais": {
+     "espontanea": 62500.00000000006,
+     "ate_tn": 625000.0
+    }
+   },
+   {
+    "base": 5000000000.0,
+    "faturamento": null,
+    "obrigacao": "05a6998d24ee6f00",
+    "maximo_reais": 6250000.0,
+    "com_atenuante_reais": {
+     "espontanea": 312500.0000000003,
+     "ate_tn": 3125000.0
+    }
+   },
+   {
+    "base": 10000000000.0,
+    "faturamento": null,
+    "obrigacao": "05a6998d24ee6f00",
+    "maximo_reais": 12500000.0,
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
+   {
+    "base": 20000000000.0,
+    "faturamento": null,
+    "obrigacao": "05a6998d24ee6f00",
+    "maximo_reais": 25000000.0,
+    "com_atenuante_reais": {
+     "espontanea": 1250000.0000000012,
+     "ate_tn": 12500000.0
+    }
+   },
+   {
+    "base": 5000000000.0,
+    "faturamento": 500000000.0,
+    "obrigacao": "05a6998d24ee6f00",
+    "maximo_reais": 6250000.0,
+    "com_atenuante_reais": {
+     "espontanea": 312500.0000000003,
+     "ate_tn": 3125000.0
+    }
+   }
+  ]
  },
  "transicao": null,
  "resumo": {
@@ -94,35 +151,26 @@
  "decisoes": {
   "principais": [
    {
-    "tema": "capítulo_v_3",
-    "nome": "Capítulo V: Das regras definitivas de faturamento",
-    "exposicao_pct": null,
-    "origem": null,
-    "prazo": {
-     "obrigacao": "05a6998d24ee6f00",
-     "data": "2027-06-30",
-     "texto": "Vence em 30/06/2027",
-     "dias": 225,
-     "provisorio": true,
-     "condicional": false,
-     "base": null,
-     "situacao": "depois"
-    },
-    "obrigacoes_vencidas": 0
-   },
-   {
-    "tema": "capítulo_vii_5",
-    "nome": "Capítulo VII: Das alterações na resolução normativa nº 1.000, de 7 de dezembro de 2021, para o regime definitivo",
-    "exposicao_pct": null,
-    "origem": null,
+    "tema": "capítulo_iii_1",
+    "nome": "Capítulo III: Das informações à aneel",
+    "exposicao_pct": 1.0,
+    "origem": "sugerido",
     "prazo": null,
     "obrigacoes_vencidas": 0
    },
    {
-    "tema": "capítulo_iii_1",
-    "nome": "Capítulo III: Das informações à aneel",
-    "exposicao_pct": null,
-    "origem": null,
+    "tema": "capítulo_iv_2",
+    "nome": "Capítulo IV: Do faturamento e das informações no segmento de transmissão",
+    "exposicao_pct": 0.5,
+    "origem": "sugerido",
+    "prazo": null,
+    "obrigacoes_vencidas": 0
+   },
+   {
+    "tema": "outros",
+    "nome": "Disposições gerais e outras",
+    "exposicao_pct": 0.5,
+    "origem": "sugerido",
     "prazo": null,
     "obrigacoes_vencidas": 0
    }
@@ -133,115 +181,6 @@
   }
  },
  "temas": [
-  {
-   "id": "capítulo_v_3",
-   "nome": "Capítulo V: Das regras definitivas de faturamento",
-   "fontes": [],
-   "n": 4,
-   "contagem": {
-    "vencida": 0,
-    "90dias": 0,
-    "depois": 3,
-    "recorrente": 0,
-    "evento": 0,
-    "sem_prazo": 1
-   },
-   "prazo_mais_urgente": {
-    "obrigacao": "05a6998d24ee6f00",
-    "data": "2027-06-30",
-    "texto": "Vence em 30/06/2027",
-    "dias": 225,
-    "provisorio": true,
-    "condicional": false,
-    "base": null,
-    "situacao": "depois"
-   },
-   "na_fila": 0,
-   "a_confirmar": 4,
-   "grupos": [],
-   "grupo_mais_grave": null,
-   "infracoes": [],
-   "faixa": null,
-   "faixa_preliminar": null,
-   "grupos_sugeridos": [],
-   "ia": null,
-   "evidencias": [],
-   "guardar": [
-    {
-     "id": "protocolos",
-     "n": 2
-    },
-    {
-     "id": "indisponibilidade",
-     "n": 1
-    },
-    {
-     "id": "aneel",
-     "n": 1
-    }
-   ],
-   "excludentes": [],
-   "causa_externa": "argumento a confirmar com advogado",
-   "principais": [
-    "05a6998d24ee6f00",
-    "c1076f85edb4b547",
-    "f1963ea2e05d716c",
-    "9177265c295547b4"
-   ],
-   "obrigacoes": [
-    "05a6998d24ee6f00",
-    "c1076f85edb4b547",
-    "9177265c295547b4",
-    "f1963ea2e05d716c"
-   ],
-   "dependencias_no_texto": []
-  },
-  {
-   "id": "capítulo_vii_5",
-   "nome": "Capítulo VII: Das alterações na resolução normativa nº 1.000, de 7 de dezembro de 2021, para o regime definitivo",
-   "fontes": [],
-   "n": 9,
-   "contagem": {
-    "vencida": 0,
-    "90dias": 0,
-    "depois": 0,
-    "recorrente": 0,
-    "evento": 0,
-    "sem_prazo": 9
-   },
-   "prazo_mais_urgente": null,
-   "na_fila": 0,
-   "a_confirmar": 9,
-   "grupos": [],
-   "grupo_mais_grave": null,
-   "infracoes": [],
-   "faixa": null,
-   "faixa_preliminar": null,
-   "grupos_sugeridos": [],
-   "ia": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludentes": [],
-   "causa_externa": "argumento a confirmar com advogado",
-   "principais": [
-    "9375ce78c8814d1b",
-    "51d019afeb5f3b23",
-    "fd20633e846b83f8",
-    "9f48115175665ebb"
-   ],
-   "obrigacoes": [
-    "fd20633e846b83f8",
-    "9f48115175665ebb",
-    "9d4f138001c60d8a",
-    "23aa6653c3a59f83",
-    "0d6f353d4b41c315",
-    "9375ce78c8814d1b",
-    "2923c47a3aab978d",
-    "51d019afeb5f3b23",
-    "53e5b8d54ba2ade5"
-   ],
-   "dependencias_no_texto": []
-  },
   {
    "id": "capítulo_iii_1",
    "nome": "Capítulo III: Das informações à aneel",
@@ -262,9 +201,41 @@
    "grupo_mais_grave": null,
    "infracoes": [],
    "faixa": null,
-   "faixa_preliminar": null,
-   "grupos_sugeridos": [],
-   "ia": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "IV"
+    ],
+    "teto_grupo_pct": 1.0,
+    "maximo_pct": {
+     "com_teto": 1.0,
+     "sem_teto": 1.0
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.050000000000000044,
+     "ate_tn": 0.5
+    },
+    "maximo_reais": {
+     "com_teto": 50000000.0,
+     "sem_teto": 50000000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 2500000.0000000023,
+     "ate_tn": 25000000.0
+    }
+   },
+   "grupos_sugeridos": [
+    "I",
+    "III",
+    "IV"
+   ],
+   "ia": {
+    "dispositivo": "Art. 9º, VI",
+    "n": 2,
+    "de": 4
+   },
    "evidencias": [
     {
      "id": "aneel",
@@ -325,9 +296,40 @@
    "grupo_mais_grave": null,
    "infracoes": [],
    "faixa": null,
-   "faixa_preliminar": null,
-   "grupos_sugeridos": [],
-   "ia": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "III"
+    ],
+    "teto_grupo_pct": 0.5,
+    "maximo_pct": {
+     "com_teto": 0.5,
+     "sem_teto": 0.5
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.025000000000000022,
+     "ate_tn": 0.25
+    },
+    "maximo_reais": {
+     "com_teto": 25000000.0,
+     "sem_teto": 25000000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 1250000.0000000012,
+     "ate_tn": 12500000.0
+    }
+   },
+   "grupos_sugeridos": [
+    "II",
+    "III"
+   ],
+   "ia": {
+    "dispositivo": "Art. 11, V",
+    "n": 1,
+    "de": 2
+   },
    "evidencias": [],
    "guardar": [
     {
@@ -352,41 +354,6 @@
    "dependencias_no_texto": []
   },
   {
-   "id": "capítulo_vi_4",
-   "nome": "Capítulo VI: Das alterações na resolução normativa nº 956, de 7 de dezembro de 2021, para o regime definitivo",
-   "fontes": [],
-   "n": 1,
-   "contagem": {
-    "vencida": 0,
-    "90dias": 0,
-    "depois": 0,
-    "recorrente": 0,
-    "evento": 0,
-    "sem_prazo": 1
-   },
-   "prazo_mais_urgente": null,
-   "na_fila": 0,
-   "a_confirmar": 1,
-   "grupos": [],
-   "grupo_mais_grave": null,
-   "infracoes": [],
-   "faixa": null,
-   "faixa_preliminar": null,
-   "grupos_sugeridos": [],
-   "ia": null,
-   "evidencias": [],
-   "guardar": [],
-   "excludentes": [],
-   "causa_externa": "argumento a confirmar com advogado",
-   "principais": [
-    "703df6d57b209d87"
-   ],
-   "obrigacoes": [
-    "703df6d57b209d87"
-   ],
-   "dependencias_no_texto": []
-  },
-  {
    "id": "outros",
    "nome": "Disposições gerais e outras",
    "fontes": [],
@@ -406,9 +373,39 @@
    "grupo_mais_grave": null,
    "infracoes": [],
    "faixa": null,
-   "faixa_preliminar": null,
-   "grupos_sugeridos": [],
-   "ia": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "III"
+    ],
+    "teto_grupo_pct": 0.5,
+    "maximo_pct": {
+     "com_teto": 0.5,
+     "sem_teto": 0.5
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.025000000000000022,
+     "ate_tn": 0.25
+    },
+    "maximo_reais": {
+     "com_teto": 25000000.0,
+     "sem_teto": 25000000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 1250000.0000000012,
+     "ate_tn": 12500000.0
+    }
+   },
+   "grupos_sugeridos": [
+    "III"
+   ],
+   "ia": {
+    "dispositivo": "Art. 11, XIV",
+    "n": 1,
+    "de": 1
+   },
    "evidencias": [],
    "guardar": [],
    "excludentes": [],
@@ -420,15 +417,250 @@
     "245135ba35bb0edb"
    ],
    "dependencias_no_texto": []
+  },
+  {
+   "id": "capítulo_v_3",
+   "nome": "Capítulo V: Das regras definitivas de faturamento",
+   "fontes": [],
+   "n": 4,
+   "contagem": {
+    "vencida": 0,
+    "90dias": 0,
+    "depois": 3,
+    "recorrente": 0,
+    "evento": 0,
+    "sem_prazo": 1
+   },
+   "prazo_mais_urgente": {
+    "obrigacao": "05a6998d24ee6f00",
+    "data": "2027-06-30",
+    "texto": "Vence em 30/06/2027",
+    "dias": 225,
+    "provisorio": true,
+    "condicional": false,
+    "base": null,
+    "situacao": "depois"
+   },
+   "na_fila": 0,
+   "a_confirmar": 4,
+   "grupos": [],
+   "grupo_mais_grave": null,
+   "infracoes": [],
+   "faixa": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
+   "grupos_sugeridos": [
+    "I",
+    "II"
+   ],
+   "ia": {
+    "dispositivo": "Art. 9º, III",
+    "n": 3,
+    "de": 4
+   },
+   "evidencias": [],
+   "guardar": [
+    {
+     "id": "protocolos",
+     "n": 2
+    },
+    {
+     "id": "indisponibilidade",
+     "n": 1
+    },
+    {
+     "id": "aneel",
+     "n": 1
+    }
+   ],
+   "excludentes": [],
+   "causa_externa": "argumento a confirmar com advogado",
+   "principais": [
+    "05a6998d24ee6f00",
+    "c1076f85edb4b547",
+    "f1963ea2e05d716c",
+    "9177265c295547b4"
+   ],
+   "obrigacoes": [
+    "05a6998d24ee6f00",
+    "c1076f85edb4b547",
+    "9177265c295547b4",
+    "f1963ea2e05d716c"
+   ],
+   "dependencias_no_texto": []
+  },
+  {
+   "id": "capítulo_vii_5",
+   "nome": "Capítulo VII: Das alterações na resolução normativa nº 1.000, de 7 de dezembro de 2021, para o regime definitivo",
+   "fontes": [],
+   "n": 9,
+   "contagem": {
+    "vencida": 0,
+    "90dias": 0,
+    "depois": 0,
+    "recorrente": 0,
+    "evento": 0,
+    "sem_prazo": 9
+   },
+   "prazo_mais_urgente": null,
+   "na_fila": 0,
+   "a_confirmar": 9,
+   "grupos": [],
+   "grupo_mais_grave": null,
+   "infracoes": [],
+   "faixa": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
+   "grupos_sugeridos": [
+    "II"
+   ],
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "n": 9,
+    "de": 9
+   },
+   "evidencias": [],
+   "guardar": [],
+   "excludentes": [],
+   "causa_externa": "argumento a confirmar com advogado",
+   "principais": [
+    "9375ce78c8814d1b",
+    "51d019afeb5f3b23",
+    "fd20633e846b83f8",
+    "9f48115175665ebb"
+   ],
+   "obrigacoes": [
+    "fd20633e846b83f8",
+    "9f48115175665ebb",
+    "9d4f138001c60d8a",
+    "23aa6653c3a59f83",
+    "0d6f353d4b41c315",
+    "9375ce78c8814d1b",
+    "2923c47a3aab978d",
+    "51d019afeb5f3b23",
+    "53e5b8d54ba2ade5"
+   ],
+   "dependencias_no_texto": []
+  },
+  {
+   "id": "capítulo_vi_4",
+   "nome": "Capítulo VI: Das alterações na resolução normativa nº 956, de 7 de dezembro de 2021, para o regime definitivo",
+   "fontes": [],
+   "n": 1,
+   "contagem": {
+    "vencida": 0,
+    "90dias": 0,
+    "depois": 0,
+    "recorrente": 0,
+    "evento": 0,
+    "sem_prazo": 1
+   },
+   "prazo_mais_urgente": null,
+   "na_fila": 0,
+   "a_confirmar": 1,
+   "grupos": [],
+   "grupo_mais_grave": null,
+   "infracoes": [],
+   "faixa": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
+   "grupos_sugeridos": [
+    "II"
+   ],
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "n": 1,
+    "de": 1
+   },
+   "evidencias": [],
+   "guardar": [],
+   "excludentes": [],
+   "causa_externa": "argumento a confirmar com advogado",
+   "principais": [
+    "703df6d57b209d87"
+   ],
+   "obrigacoes": [
+    "703df6d57b209d87"
+   ],
+   "dependencias_no_texto": []
   }
  ],
  "ordem_inicial": [
-  "capítulo_v_3",
-  "capítulo_vii_5",
   "capítulo_iii_1",
   "capítulo_iv_2",
-  "capítulo_vi_4",
-  "outros"
+  "outros",
+  "capítulo_v_3",
+  "capítulo_vii_5",
+  "capítulo_vi_4"
  ],
  "obrigacoes": [
   {
@@ -460,9 +692,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 9º, III",
+    "grupo": "I",
+    "justificativa": "A obrigação determina que as distribuidoras \"incorporar de forma estruturada ao faturamento as informações relativas à aplicação do ECR\", e a infração descreve \"deixar de prestar informações aos consumidores ou usuários\"; deixar de incluir essas informações na fatura configura omissão na prestação de informação aos consumidores.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "I"
+    ],
+    "teto_grupo_pct": 0.125,
+    "maximo_pct": {
+     "com_teto": 0.125,
+     "sem_teto": 0.125
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.0062500000000000056,
+     "ate_tn": 0.0625
+    },
+    "maximo_reais": {
+     "com_teto": 6250000.0,
+     "sem_teto": 6250000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 312500.0000000003,
+     "ate_tn": 3125000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -516,9 +777,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 9º, III",
+    "grupo": "I",
+    "justificativa": "A obrigação exige que a fatura permita identificação clara da base de incidência, do fator e do valor do ECR, informação essencial para a compreensão do encargo; omitir ou tornar incompreensível esses dados configura deixar de prestar informações aos consumidores, nos termos do Art. 9º, III.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "I"
+    ],
+    "teto_grupo_pct": 0.125,
+    "maximo_pct": {
+     "com_teto": 0.125,
+     "sem_teto": 0.125
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.0062500000000000056,
+     "ate_tn": 0.0625
+    },
+    "maximo_reais": {
+     "com_teto": 6250000.0,
+     "sem_teto": 6250000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 312500.0000000003,
+     "ate_tn": 3125000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -570,9 +860,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 9º, III",
+    "grupo": "I",
+    "justificativa": "A obrigação exige que os canais digitais disponibilizem \"memória de cálculo, histórico dos fatores aplicados e demais elementos necessários à conferência pelo consumidor\"; a omissão dessas informações configura não prestar informações ao consumidor quando solicitado, conforme o dispositivo que pune \"deixar de prestar informações aos consumidores ou usuários, quando solicitado\".",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "I"
+    ],
+    "teto_grupo_pct": 0.125,
+    "maximo_pct": {
+     "com_teto": 0.125,
+     "sem_teto": 0.125
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.0062500000000000056,
+     "ate_tn": 0.0625
+    },
+    "maximo_reais": {
+     "com_teto": 6250000.0,
+     "sem_teto": 6250000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 312500.0000000003,
+     "ate_tn": 3125000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -626,9 +945,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 11, XIV",
+    "grupo": "III",
+    "justificativa": "A obrigação exige que distribuidoras e o ONS apliquem o Fator ECR vigente conforme a resolução desde a data de início de sua vigência; deixar de aplicar o Fator ECR constitui não cumprimento do disposto em resoluções da ANEEL.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "III"
+    ],
+    "teto_grupo_pct": 0.5,
+    "maximo_pct": {
+     "com_teto": 0.5,
+     "sem_teto": 0.5
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.025000000000000022,
+     "ate_tn": 0.25
+    },
+    "maximo_reais": {
+     "com_teto": 25000000.0,
+     "sem_teto": 25000000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 1250000.0000000012,
+     "ate_tn": 12500000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -680,9 +1028,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 9º, VI",
+    "grupo": "I",
+    "justificativa": "A obrigação exige que as distribuidoras encaminhem à ANEEL as informações necessárias à apuração do ECR por meio dos sistemas definidos pela Agência; a infração descreve justamente ‘deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL, nos prazos e nas condições estabelecidas’, correspondendo diretamente ao não envio dessas informações.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "I"
+    ],
+    "teto_grupo_pct": 0.125,
+    "maximo_pct": {
+     "com_teto": 0.125,
+     "sem_teto": 0.125
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.0062500000000000056,
+     "ate_tn": 0.0625
+    },
+    "maximo_reais": {
+     "com_teto": 6250000.0,
+     "sem_teto": 6250000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 312500.0000000003,
+     "ate_tn": 3125000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -743,9 +1120,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 9º, VI",
+    "grupo": "I",
+    "justificativa": "A obrigação prevê que \"as informações deverão ser suficientes para permitir a reprodução da apuração [e] a rastreabilidade dos valores\"; o Art. 9º, VI descreve a conduta de \"deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL\" — se as informações necessárias à reprodução e rastreabilidade não forem fornecidas, enquadra‑se esse dispositivo.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "I"
+    ],
+    "teto_grupo_pct": 0.125,
+    "maximo_pct": {
+     "com_teto": 0.125,
+     "sem_teto": 0.125
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.0062500000000000056,
+     "ate_tn": 0.0625
+    },
+    "maximo_reais": {
+     "com_teto": 6250000.0,
+     "sem_teto": 6250000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 312500.0000000003,
+     "ate_tn": 3125000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -799,9 +1205,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 12, XX",
+    "grupo": "IV",
+    "justificativa": "O §2º exige utilizar, sempre que possível, campos, domínios e estruturas de dados já existentes na aplicação do ECR; o Art. 12, XX pune o descumprimento de disposições relativas à implantação, adequação, operação, envio, recebimento e tratamento de dados, alinhando-se diretamente à obrigação de adotar as estruturas de dados previstas.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "IV"
+    ],
+    "teto_grupo_pct": 1.0,
+    "maximo_pct": {
+     "com_teto": 1.0,
+     "sem_teto": 1.0
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.050000000000000044,
+     "ate_tn": 0.5
+    },
+    "maximo_reais": {
+     "com_teto": 50000000.0,
+     "sem_teto": 50000000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 2500000.0000000023,
+     "ate_tn": 25000000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -853,9 +1288,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 11, XXII",
+    "grupo": "III",
+    "justificativa": "A obrigação exige integridade e consistência das informações declaradas e correção de inconsistências; o Art. 11, XXII pune o envio à ANEEL de documento ou informação com conteúdo incorreto que resulte em prejuízo, correspondendo diretamente ao descumprimento da integridade/consistência.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "III"
+    ],
+    "teto_grupo_pct": 0.5,
+    "maximo_pct": {
+     "com_teto": 0.5,
+     "sem_teto": 0.5
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.025000000000000022,
+     "ate_tn": 0.25
+    },
+    "maximo_reais": {
+     "com_teto": 25000000.0,
+     "sem_teto": 25000000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 1250000.0000000012,
+     "ate_tn": 12500000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -909,9 +1373,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 11, V",
+    "grupo": "III",
+    "justificativa": "A obrigação exige que o conjunto de dados permita identificação, por usuário e competência, de base de cálculo, benefício bruto, Fator ECR, valor do ECR e benefício líquido — trata‑se de informações de natureza econômica/financeira; o Art. 11, V tipifica deixar de enviar ou disponibilizar à ANEEL documentos ou informações econômicas e financeiras, encaixando‑se no descumprimento.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "III"
+    ],
+    "teto_grupo_pct": 0.5,
+    "maximo_pct": {
+     "com_teto": 0.5,
+     "sem_teto": 0.5
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.025000000000000022,
+     "ate_tn": 0.25
+    },
+    "maximo_reais": {
+     "com_teto": 25000000.0,
+     "sem_teto": 25000000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 1250000.0000000012,
+     "ate_tn": 12500000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -963,9 +1456,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XX",
+    "grupo": "II",
+    "justificativa": "A obrigação determina que, encerrado o período transitório, as informações sejam incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL; o Art. 10, XX tipifica ‘deixar de enviar ou disponibilizar à ANEEL informações ou documentos, nos prazos e nas condições estabelecidas na legislação’, o que abrange o não encaminhamento dessas informações via os fluxos exigidos.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1020,9 +1542,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XX",
+    "grupo": "II",
+    "justificativa": "A obrigação determina que as informações necessárias ao acompanhamento do ECR integrem fluxos regulares e estruturados entre os agentes e a ANEEL; deixar de enviar ou disponibilizar à ANEEL essas informações, nos prazos e condições estabelecidos, enquadra-se no texto do Art. 10, XX (deixar de enviar ou disponibilizar informações ou documentos).",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1077,9 +1628,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação exige que, na fatura, sejam apresentados separadamente benefício bruto, fator ECR e valor do encargo; o dispositivo pune realizar faturamento em desacordo com a legislação — a não inclusão desses elementos configura faturamento em desacordo.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1131,9 +1711,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação determina que a distribuidora deve aplicar o Encargo Complementar de Recursos (ECR) no faturamento dos consumidores; o dispositivo tipifica realizar leitura ou faturamento em desacordo com a legislação, o que se enquadra ao não aplicar o encargo previsto.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1185,9 +1794,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação determina que a distribuidora “deve aplicar o Encargo Complementar de Recursos ... no faturamento de consumidores”, de modo que a não aplicação ou aplicação incorreta do encargo constitui faturamento em desacordo com a legislação, enquadrando-se no dispositivo que pune leitura ou faturamento em desacordo com a legislação.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1239,9 +1877,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação determina que a distribuidora aplique o Encargo Complementar de Recursos (ECR) no faturamento de consumidores beneficiários; a omissão nessa aplicação resulta em faturamento em desacordo com a legislação, conduta prevista no Art. 10, XVIII.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1293,9 +1960,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação determina que a distribuidora deve aplicar o Encargo Complementar de Recursos (ECR) no faturamento de consumidores que recebem os benefícios; não incluir ou incluir incorretamente esse encargo configura efetivamente realizar faturamento em desacordo com a legislação, que é o teor do dispositivo.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1347,9 +2043,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação exige que, nos ciclos de faturamento com alteração do fator ECR, seja utilizado um fator proporcional aos dias de vigência de cada fator. A infração ‘realizar leitura ou faturamento em desacordo com a legislação’ descreve a conduta de efetuar faturamento sem observar esse procedimento legal de proporcionalização.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1401,9 +2126,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação exige que a distribuidora aplique o fator ECR sobre o benefício bruto nos dias de vigência, o que é um procedimento de faturamento; deixar de aplicar esse fator configura realizar faturamento em desacordo com a legislação (texto da infração).",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1455,9 +2209,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "O §3º define um critério obrigatório de consideração da energia compensada no faturamento (limite até o valor monetário ser ≥ custo de disponibilidade + ECR); não aplicar esse critério implicaria realizar faturamento em desacordo com a legislação.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1509,9 +2292,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação prevê que a distribuidora considere os fatores ECR vigentes em cada ciclo de faturamento para fins de cálculo de revisão de faturamento ou de recuperação de receita; deixar de observar esses fatores implica realizar o faturamento/revisão em desacordo com a legislação, enquadrando-se na descrição de \"realizar leitura ou faturamento em desacordo com a legislação\".",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1563,9 +2375,38 @@
    "calculo": "verificar",
    "posicao_fila": null,
    "enquadramento": [],
-   "ia": null,
+   "ia": {
+    "dispositivo": "Art. 10, XVIII",
+    "grupo": "II",
+    "justificativa": "A obrigação menciona diretamente o “valor monetário relativo ao faturamento”, portanto o descumprimento pode se enquadrar em ‘realizar leitura ou faturamento em desacordo com a legislação’, já que faturar além do limite referido (ou em desconformidade com art. 310‑A, §3º) é forma específica de faturamento irregular.",
+    "duvida": null
+   },
    "grupo": null,
-   "faixa_preliminar": null,
+   "faixa_preliminar": {
+    "grupos": [
+     "II"
+    ],
+    "teto_grupo_pct": 0.25,
+    "maximo_pct": {
+     "com_teto": 0.25,
+     "sem_teto": 0.25
+    },
+    "teto_legal_pct": 3.0,
+    "teto_legal_lei_pct": 3.0,
+    "teto_legal_subestimado": true,
+    "com_atenuante_pct": {
+     "espontanea": 0.012500000000000011,
+     "ate_tn": 0.125
+    },
+    "maximo_reais": {
+     "com_teto": 12500000.0,
+     "sem_teto": 12500000.0
+    },
+    "com_atenuante_reais": {
+     "espontanea": 625000.0000000006,
+     "ate_tn": 6250000.0
+    }
+   },
    "faixa": null,
    "premissas": [],
    "motivo_sem_calculo": null,
@@ -1903,7 +2744,96 @@
    "dispositivo": "Art. 16"
   }
  ],
- "infracoes": {},
+ "infracoes": {
+  "Art. 11, XIV": {
+   "grupo": "III",
+   "trecho": "XIV - deixar de cumprir ao disposto em resoluções da ANEEL;",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  },
+  "Art. 9º, VI": {
+   "grupo": "I",
+   "trecho": "VI - deixar de enviar ou disponibilizar informações ou documentos solicitados pela ANEEL, nos prazos e nas condições estabelecidas;",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  },
+  "Art. 12, XX": {
+   "grupo": "IV",
+   "trecho": "XX - descumprir as disposições regulamentares ou contratuais relativas à implantação, adequação, operação, envio, recebimento e tratamento de dados do sistema de monitoramento remoto de grandezas elétricas e consumo de combustível em usina beneficiada pela sistemática de rateio da Conta de Consumo de Combustíveis Fósseis - CCC ou pela Conta de Desenvolvimento Energético - CDE, incluindo o Sistema de Coleta de Dados Operacionais - SCD;",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  },
+  "Art. 11, XXII": {
+   "grupo": "III",
+   "trecho": "XXII - enviar à ANEEL documento ou informação com conteúdo incorreto, resultando em prejuízo às decisões da Agência ou à divulgação de informações.",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  },
+  "Art. 11, V": {
+   "grupo": "III",
+   "trecho": "V - deixar de enviar ou disponibilizar à ANEEL, nos prazos e nas condições estabelecidas na legislação, documentos ou informações econômicas e financeiras;",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  },
+  "Art. 10, XX": {
+   "grupo": "II",
+   "trecho": "XX - deixar de enviar ou disponibilizar à ANEEL informações ou documentos, nos prazos e nas condições estabelecidas na legislação.",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  },
+  "Art. 9º, III": {
+   "grupo": "I",
+   "trecho": "III - deixar de prestar informações aos consumidores ou usuários, quando solicitado ou conforme determinado nas disposições legais, regulamentares ou contratuais;",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  },
+  "Art. 10, XVIII": {
+   "grupo": "II",
+   "trecho": "XVIII - realizar leitura ou faturamento em desacordo com a legislação;",
+   "origem_da_redacao": "redação original",
+   "fonte": {
+    "titulo": "REN 846/2019 (texto compilado oficial até a RN 1.137/2025)",
+    "arquivo": "tests/fontes_impacto/atren2019846.pdf",
+    "sha256": "efe4e35fb41aa1306846677ffc32a0c2a150ee6ac44aafe5f15e475e6ad05ad9"
+   },
+   "conferido_na_fonte": true
+  }
+ },
  "linha_do_tempo": {
   "vencida": [],
   "90dias": [],
@@ -2118,6 +3048,36 @@
   "tipo_so_regra": "só pela regra · segunda leitura da IA não feita",
   "tipo_a_revisar": "tipo a revisar",
   "manuais": {
+   "enviar_informacao_aneel": {
+    "nome": "Enviar informação à ANEEL",
+    "ideias_cumprimento": [
+     "Montar calendário interno com antecedência sobre o prazo de cada envio.",
+     "Definir quem prepara, quem confere e quem envia.",
+     "Enviar com folga e guardar o protocolo do sistema da ANEEL.",
+     "Ter plano alternativo se o sistema estiver indisponível (registro da tentativa e contato formal)."
+    ],
+    "evidencias": [
+     "Protocolo do envio gerado pelo sistema da ANEEL.",
+     "Arquivo enviado e conferência interna.",
+     "Registro de indisponibilidade do sistema, se houver (captura de tela com data e hora)."
+    ],
+    "status": "rascunho — revisar"
+   },
+   "apurar_calcular_indicador": {
+    "nome": "Apurar ou calcular indicador",
+    "ideias_cumprimento": [
+     "Documentar a fórmula, as fontes de dado e o período de apuração.",
+     "Reproduzir o cálculo de forma independente antes de enviar.",
+     "Automatizar a coleta e guardar os dados brutos do período.",
+     "Definir regra para dado faltante ou corrigido depois."
+    ],
+    "evidencias": [
+     "Memória de cálculo e dados brutos do período.",
+     "Versão da fórmula e quem a validou.",
+     "Comparação com a apuração anterior e justificativa de variações."
+    ],
+    "status": "rascunho — revisar"
+   },
    "estrutura_atendimento_contingencia": {
     "nome": "Manter estrutura de atendimento ou contingência",
     "ideias_cumprimento": [
@@ -2175,36 +3135,6 @@
      "Registro de recebimento com data e hora.",
      "Resposta enviada e comprovante.",
      "Relatório de prazos cumpridos e vencidos."
-    ],
-    "status": "rascunho — revisar"
-   },
-   "enviar_informacao_aneel": {
-    "nome": "Enviar informação à ANEEL",
-    "ideias_cumprimento": [
-     "Montar calendário interno com antecedência sobre o prazo de cada envio.",
-     "Definir quem prepara, quem confere e quem envia.",
-     "Enviar com folga e guardar o protocolo do sistema da ANEEL.",
-     "Ter plano alternativo se o sistema estiver indisponível (registro da tentativa e contato formal)."
-    ],
-    "evidencias": [
-     "Protocolo do envio gerado pelo sistema da ANEEL.",
-     "Arquivo enviado e conferência interna.",
-     "Registro de indisponibilidade do sistema, se houver (captura de tela com data e hora)."
-    ],
-    "status": "rascunho — revisar"
-   },
-   "apurar_calcular_indicador": {
-    "nome": "Apurar ou calcular indicador",
-    "ideias_cumprimento": [
-     "Documentar a fórmula, as fontes de dado e o período de apuração.",
-     "Reproduzir o cálculo de forma independente antes de enviar.",
-     "Automatizar a coleta e guardar os dados brutos do período.",
-     "Definir regra para dado faltante ou corrigido depois."
-    ],
-    "evidencias": [
-     "Memória de cálculo e dados brutos do período.",
-     "Versão da fórmula e quem a validou.",
-     "Comparação com a apuração anterior e justificativa de variações."
     ],
     "status": "rascunho — revisar"
    }
@@ -2313,11 +3243,12 @@
  },
  "rascunhos_aneel": [
   {
-   "id": "aneel-84ddc5a39cdd8b1a",
+   "id": "aneel-1a8434a6c8884e2a",
    "rotulo": "rascunho — revisar antes de enviar",
    "tipo": "enquadramento sem texto",
    "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
    "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 9º, III (Grupo I); aguarda revisão humana.",
     "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
    ],
    "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
@@ -2360,7 +3291,20 @@
       "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
      },
      "possiveis_esclarecimentos": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "aneel-6549811545153d13",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "enquadramento sem texto",
+   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
+   "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 11, XIV (Grupo III); aguarda revisão humana.",
+    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
     {
      "dispositivo": "Art. 2º",
      "trecho": "Art. 2º As distribuidoras e o Operador Nacional do Sistema Elétrico - ONS deverão aplicar o Fator ECR vigente aos benefícios abrangidos pelo mecanismo desde a data de início de sua vigência, observadas as regras específicas e transitórias previstas nesta Resolução.",
@@ -2373,7 +3317,20 @@
       "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
      },
      "possiveis_esclarecimentos": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "aneel-8d562394180f7730",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "enquadramento sem texto",
+   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
+   "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 9º, VI (Grupo I); aguarda revisão humana.",
+    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
     {
      "dispositivo": "Art. 5º",
      "trecho": "Art. 5º As distribuidoras deverão encaminhar à ANEEL as informações necessárias à apuração e ao acompanhamento do ECR por meio dos sistemas e estruturas de dados definidos pela Agência, inclusive o Sistema de Acompanhamento de Informações de Mercado para Regulação Econômica - SAMP, quando aplicável.",
@@ -2399,7 +3356,20 @@
       "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
      },
      "possiveis_esclarecimentos": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "aneel-a98a32b117dc81f6",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "enquadramento sem texto",
+   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
+   "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 12, XX (Grupo IV); aguarda revisão humana.",
+    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
     {
      "dispositivo": "Art. 5º, § 2º",
      "trecho": "§ 2º Deverão ser utilizados, sempre que possível, campos, domínios e estruturas de dados já existentes, sem prejuízo da inclusão das variáveis adicionais indispensáveis à aplicação do ECR.",
@@ -2412,7 +3382,20 @@
       "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
      },
      "possiveis_esclarecimentos": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "aneel-c1377136050599e9",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "enquadramento sem texto",
+   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
+   "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 11, XXII (Grupo III); aguarda revisão humana.",
+    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
     {
      "dispositivo": "Art. 5º, § 3º",
      "trecho": "§ 3º As distribuidoras são responsáveis pela integridade, consistência e tempestividade das informações declaradas e deverão promover a correção de eventuais inconsistências identificadas.",
@@ -2425,7 +3408,20 @@
       "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
      },
      "possiveis_esclarecimentos": []
-    },
+    }
+   ]
+  },
+  {
+   "id": "aneel-8c3508a7ad3a0ee6",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "sujeito incerto",
+   "duvida": "A responsabilidade pelo dever descrito deve ser atribuída à distribuidora, embora o sujeito não esteja expresso?",
+   "leituras_possiveis": [
+    "Hipótese usada no plano: dever da distribuidora, por ser norma dirigida às distribuidoras.",
+    "O dispositivo não nomeia o sujeito; a atribuição permanece sem confirmação até esclarecimento."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
     {
      "dispositivo": "Art. 8º, § 2º",
      "trecho": "§ 2º O conjunto de dados deverá permitir a identificação, por usuário e competência, da base de cálculo, do benefício bruto, do Fator ECR aplicado, do valor do ECR e do benefício líquido resultante, sem prejuízo de campos adicionais necessários à reprodução da apuração.",
@@ -2465,6 +3461,110 @@
      },
      "possiveis_esclarecimentos": []
     },
+    {
+     "dispositivo": "item 35, alínea d",
+     "trecho": "d) o valor do Encargo Complementar de Recursos - ECR, quando aplicável, conforme regulamentação específica.\". 35.1. .................................................................... 35.2. .................................................................... 35.3. Na hipótese de haver ECR na fatura, devem ser apresentados separadamente em quadro adicional os valores de: (i) benefício bruto; (ii) o fator ECR aplicado; e (iii) o valor do encargo.",
+     "itens": [
+      "703df6d57b209d87"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.176/2026",
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
+      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
+     },
+     "possiveis_esclarecimentos": []
+    },
+    {
+     "dispositivo": "Art. 655-I, inciso I",
+     "trecho": "I - deve ser considerada até o limite em que o valor monetário relativo ao faturamento de que trata o § 1º seja maior ou igual ao custo de disponibilidade, observado o art. 310-A, § 3º; e .........................................................................\".",
+     "itens": [
+      "53e5b8d54ba2ade5"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.176/2026",
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
+      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
+     },
+     "possiveis_esclarecimentos": []
+    }
+   ]
+  },
+  {
+   "id": "aneel-227d60eb7c261d9f",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "enquadramento sem texto",
+   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
+   "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 11, V (Grupo III); aguarda revisão humana.",
+    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
+    {
+     "dispositivo": "Art. 8º, § 2º",
+     "trecho": "§ 2º O conjunto de dados deverá permitir a identificação, por usuário e competência, da base de cálculo, do benefício bruto, do Fator ECR aplicado, do valor do ECR e do benefício líquido resultante, sem prejuízo de campos adicionais necessários à reprodução da apuração.",
+     "itens": [
+      "4c30b657ca81ee05"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.176/2026",
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
+      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
+     },
+     "possiveis_esclarecimentos": []
+    }
+   ]
+  },
+  {
+   "id": "aneel-ea8f6414c9dc1602",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "enquadramento sem texto",
+   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
+   "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 10, XX (Grupo II); aguarda revisão humana.",
+    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
+    {
+     "dispositivo": "Art. 8º, § 3º",
+     "trecho": "§ 3º Encerrado o período transitório, as informações de que trata este artigo deverão ser incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL.",
+     "itens": [
+      "2e1991ac0a126d5a"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.176/2026",
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
+      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
+     },
+     "possiveis_esclarecimentos": []
+    },
+    {
+     "dispositivo": "Art. 10",
+     "trecho": "Art. 10. No regime definitivo, as informações necessárias ao acompanhamento do ECR pela ANEEL deverão integrar os fluxos regulares e estruturados de dados mantidos entre os agentes e a Agência, observado o conteúdo mínimo necessário à apuração e à rastreabilidade do mecanismo.",
+     "itens": [
+      "f1963ea2e05d716c"
+     ],
+     "fonte": {
+      "titulo": "REN ANEEL 1.176/2026",
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
+      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
+     },
+     "possiveis_esclarecimentos": []
+    }
+   ]
+  },
+  {
+   "id": "aneel-7610bd6e1e293fb8",
+   "rotulo": "rascunho — revisar antes de enviar",
+   "tipo": "enquadramento sem texto",
+   "duvida": "Qual enquadramento da REN 846 se aplica ao dispositivo e qual fundamento sustenta essa leitura?",
+   "leituras_possiveis": [
+    "Sugestão já registrada pela IA: Art. 10, XVIII (Grupo II); aguarda revisão humana.",
+    "O texto da obrigação não identifica a infração; o enquadramento permanece em aberto."
+   ],
+   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
+   "referencias": [
     {
      "dispositivo": "item 35, alínea d",
      "trecho": "d) o valor do Encargo Complementar de Recursos - ECR, quando aplicável, conforme regulamentação específica.\". 35.1. .................................................................... 35.2. .................................................................... 35.3. Na hipótese de haver ECR na fatura, devem ser apresentados separadamente em quadro adicional os valores de: (i) benefício bruto; (ii) o fator ECR aplicado; e (iii) o valor do encargo.",
@@ -2574,84 +3674,6 @@
      "trecho": "Art. 310-B. A distribuidora deve considerar os fatores ECR vigentes em cada ciclo de faturamento para fins de cálculo de revisão de faturamento ou de recuperação de receita.\".",
      "itens": [
       "51d019afeb5f3b23"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.176/2026",
-      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
-      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 655-I, inciso I",
-     "trecho": "I - deve ser considerada até o limite em que o valor monetário relativo ao faturamento de que trata o § 1º seja maior ou igual ao custo de disponibilidade, observado o art. 310-A, § 3º; e .........................................................................\".",
-     "itens": [
-      "53e5b8d54ba2ade5"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.176/2026",
-      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
-      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
-     },
-     "possiveis_esclarecimentos": []
-    }
-   ]
-  },
-  {
-   "id": "aneel-8c3508a7ad3a0ee6",
-   "rotulo": "rascunho — revisar antes de enviar",
-   "tipo": "sujeito incerto",
-   "duvida": "A responsabilidade pelo dever descrito deve ser atribuída à distribuidora, embora o sujeito não esteja expresso?",
-   "leituras_possiveis": [
-    "Hipótese usada no plano: dever da distribuidora, por ser norma dirigida às distribuidoras.",
-    "O dispositivo não nomeia o sujeito; a atribuição permanece sem confirmação até esclarecimento."
-   ],
-   "limite": "As leituras normativas alternativas não estão determinadas nos dados; revisar a interpretação antes de enviar.",
-   "referencias": [
-    {
-     "dispositivo": "Art. 8º, § 2º",
-     "trecho": "§ 2º O conjunto de dados deverá permitir a identificação, por usuário e competência, da base de cálculo, do benefício bruto, do Fator ECR aplicado, do valor do ECR e do benefício líquido resultante, sem prejuízo de campos adicionais necessários à reprodução da apuração.",
-     "itens": [
-      "4c30b657ca81ee05"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.176/2026",
-      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
-      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 8º, § 3º",
-     "trecho": "§ 3º Encerrado o período transitório, as informações de que trata este artigo deverão ser incorporadas aos fluxos estruturados de dados mantidos entre o ONS e a ANEEL.",
-     "itens": [
-      "2e1991ac0a126d5a"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.176/2026",
-      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
-      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "Art. 10",
-     "trecho": "Art. 10. No regime definitivo, as informações necessárias ao acompanhamento do ECR pela ANEEL deverão integrar os fluxos regulares e estruturados de dados mantidos entre os agentes e a Agência, observado o conteúdo mínimo necessário à apuração e à rastreabilidade do mecanismo.",
-     "itens": [
-      "f1963ea2e05d716c"
-     ],
-     "fonte": {
-      "titulo": "REN ANEEL 1.176/2026",
-      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=515&pagina=132",
-      "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9"
-     },
-     "possiveis_esclarecimentos": []
-    },
-    {
-     "dispositivo": "item 35, alínea d",
-     "trecho": "d) o valor do Encargo Complementar de Recursos - ECR, quando aplicável, conforme regulamentação específica.\". 35.1. .................................................................... 35.2. .................................................................... 35.3. Na hipótese de haver ECR na fatura, devem ser apresentados separadamente em quadro adicional os valores de: (i) benefício bruto; (ii) o fator ECR aplicado; e (iii) o valor do encargo.",
-     "itens": [
-      "703df6d57b209d87"
      ],
      "fonte": {
       "titulo": "REN ANEEL 1.176/2026",
