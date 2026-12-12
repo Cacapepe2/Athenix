@@ -22,7 +22,7 @@ Regras determinísticas fazem a extração, os prazos e o cálculo: a mesma norm
 - REN 1.174: 59 deveres da distribuidora e mais 12 condicionais (só valem se a condição ocorrer).
 - REN 1.176 (Encargo Complementar de Recursos), publicada no Diário Oficial em 23/11/2026, processada pelo modo palco: 21 deveres; 616 s com as sugestões da IA a frio e 20,8 s com cache, sem nova chamada.
 - 588 de 588 citações conferidas no arquivo oficial (RN 1.137: 228; REN 1.174: 308; REN 1.176: 52).
-- 652 testes coletados automáticos do motor em Python, além dos do site.
+- 655 testes coletados automáticos do motor em Python, além dos do site.
 
 ## Novidades
 
