@@ -76,6 +76,11 @@ def processar(arquivo=None):
         with TestClient(create_app(settings)) as client:
             client.post("/api/login", json={"username": USUARIO, "password": senha})
             rows = client.get("/api/obligations").json()["items"]
+            if not rows:
+                raise SystemExit(
+                    f"{arquivo.name}: nenhum dispositivo com dever foi identificado no texto, então não há plano a"
+                    " montar. Confira se o arquivo traz o texto integral da norma (e não só a ementa ou um anexo)."
+                )
             doc = client.get(f"/api/documents/{rows[0]['document_id']}").json()
     extraction = doc["extraction"]
     plano.validar_bases_dos_prazos(

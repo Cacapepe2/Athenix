@@ -1,0 +1,27 @@
+{
+ "gerado_em": "2026-12-12T11:19:07-03:00",
+ "normas": [
+  {
+   "slug": "rn1137",
+   "nome": "RN ANEEL 1.137/2025",
+   "data_publicacao": "2025-10-30",
+   "deveres": 147,
+   "resumo": "Estabelece disposições para o aumento da resiliência do sistema de distribuição e de transmissão a eventos climáticos severos. Altera Resoluções Normativas anteriores e traz anexos com glossário, procedimentos, informações e obrigações.",
+   "resumo_rotulo": "Sugestão da IA",
+   "arquivo_plano": "plano-rn1137.json",
+   "arquivo_gps": "gps-rn1137.json",
+   "fonte_oficial": "https://www2.aneel.gov.br/cedoc/ren20251137.pdf"
+  },
+  {
+   "slug": "ren1174",
+   "nome": "REN ANEEL 1.174/2026",
+   "data_publicacao": "2026-11-04",
+   "deveres": 59,
+   "resumo": "Aprimora a regulação dos serviços de distribuição pela abertura de mercado para consumidores do Grupo A.",
+   "resumo_rotulo": "Sugestão da IA",
+   "arquivo_plano": "plano-ren1174.json",
+   "arquivo_gps": "gps-ren1174.json",
+   "fonte_oficial": "https://www.in.gov.br/web/dou/-/resolucao-normativa-n-1.174-de-27-de-outubro-de-2026-741542957"
+  }
+ ]
+}

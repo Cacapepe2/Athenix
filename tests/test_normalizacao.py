@@ -73,3 +73,19 @@ def test_acento_que_nao_compoe_nao_quebra_o_mapa():
     for texto in ("0्", "्", "á"):
         normal, mapa = normalizar(texto)
         assert len(mapa) == len(normal) and normalizar(normal)[0] == normal
+
+
+def test_sem_pontilhado_corta_o_preenchimento_do_fim():
+    from athenix.normalizacao import sem_pontilhado
+
+    # REN 1.174, id 0b3bd6ad5b32c8bd: o pontilhado do DOU entrava no título e no trecho citado.
+    assert (
+        sem_pontilhado('vigentes por ocasião da migração. ...................."')
+        == "vigentes por ocasião da migração."
+    )
+    assert sem_pontilhado("com os horários de atendimento. ..........”(NR)") == (
+        "com os horários de atendimento."
+    )
+    assert sem_pontilhado('para o subgrupo AS." ..........') == 'para o subgrupo AS."'
+    assert sem_pontilhado("Art. 13. Até 90 dias.") == "Art. 13. Até 90 dias."
+    assert sem_pontilhado(None) is None

@@ -1,0 +1,210 @@
+{
+ "norma": "rn1137",
+ "rotulo": "Respostas geradas por IA a partir do texto da norma; confira a citação",
+ "perguntas": [
+  {
+   "pergunta": "Qual é o prazo para revisar e publicar os planos de manejo vegetal, de comunicação e de contingência?",
+   "resposta": "A norma prevê um prazo específico para revisar e publicar esses planos. Esse prazo consta na regra de transição para revisão e publicação.",
+   "citacoes": [
+    {
+     "dever_id": null,
+     "dispositivo": "Art. 13, inciso I",
+     "trecho": "Até 90 (noventa) dias para revisar e publicar os planos de manejo vegetal, de comunicação e de contingência",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Onde devemos disponibilizar a versão mais atualizada dos planos de manejo vegetal e de comunicação?",
+   "resposta": "As versões mais atualizadas devem ser disponibilizadas no sítio eletrônico e nos postos de atendimento presencial. Devem ser acessíveis ao público com linguagem clara e adequada.",
+   "citacoes": [
+    {
+     "dever_id": "4bc7805026308769",
+     "dispositivo": "item 103",
+     "trecho": "disponibilizar a versão mais atualizada de seu plano de manejo vegetal em seu sítio eletrônico",
+     "conferido": true
+    },
+    {
+     "dever_id": "d0d9b13f247409a5",
+     "dispositivo": "item 108",
+     "trecho": "disponibilizar a versão mais atualizada de seu plano de comunicação em seu sítio eletrônico",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "O que comunicar aos consumidores após uma interrupção e em que prazo?",
+   "resposta": "É necessário informar a provável causa, a área afetada e o tempo previsto para normalização. Essa comunicação deve ser feita em até 15 minutos após o conhecimento da causa e em até 1 hora após o reconhecimento da ocorrência.",
+   "citacoes": [
+    {
+     "dever_id": "c3b421e728c88b65",
+     "dispositivo": "item 105",
+     "trecho": "comunicar aos consumidores, por meio dos canais disponíveis, a provável causa da interrupção",
+     "conferido": true
+    },
+    {
+     "dever_id": "c3b421e728c88b65",
+     "dispositivo": "item 105",
+     "trecho": "em até 15 (quinze) minutos após o conhecimento da causa",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Quais canais devem ser usados para o envio automático de mensagens aos consumidores?",
+   "resposta": "A comunicação obrigatória sobre interrupções deve ser realizada por SMS e aplicativos de mensagens. Essas mensagens devem ser automáticas aos consumidores afetados.",
+   "citacoes": [
+    {
+     "dever_id": "73f0657fc5edfaa2",
+     "dispositivo": "item 110",
+     "trecho": "por meio de SMS e aplicativos de mensagens",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Com que frequência deve ser atualizada a informação de unidades consumidoras afetadas no site?",
+   "resposta": "O número total de unidades consumidoras afetadas deve ser disponibilizado em sítio eletrônico. A atualização deve ocorrer a cada 30 minutos.",
+   "citacoes": [
+    {
+     "dever_id": "8bf769e8049238bf",
+     "dispositivo": "item 106",
+     "trecho": "disponibilizar em sítio eletrônico, com atualização a cada 30 minutos",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Quais dados devem constar sobre as ocorrências abertas na divulgação pública?",
+   "resposta": "Devem constar sinalização do status da ocorrência e a quantidade de unidades consumidoras interrompidas. Também deve constar o Consumidor Hora Interrompido (CHI) da ocorrência aberta e o total da área de atuação.",
+   "citacoes": [
+    {
+     "dever_id": "04807cfc5d8b19fd",
+     "dispositivo": "item 107, alínea e",
+     "trecho": "Sinalização do status da ocorrência aberta (Em preparação/Em Deslocamento/Em Execução)",
+     "conferido": true
+    },
+    {
+     "dever_id": "145e90e0d6e92fa1",
+     "dispositivo": "item 107, alínea f",
+     "trecho": "Quantidade de unidades consumidoras interrompidas da ocorrência aberta e o total da área de atuação",
+     "conferido": true
+    },
+    {
+     "dever_id": "4530929b6c0a1c85",
+     "dispositivo": "item 107, alínea h",
+     "trecho": "Consumidor Hora Interrompido (CHI) da ocorrência aberta e o total da área de atuação",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Devemos disponibilizar uma API para a ANEEL?",
+   "resposta": "A norma exige disponibilizar uma API ou outra solução tecnológica segura. A API deve permitir que a ANEEL extraia os dados de interrupção diretamente da fonte, observando segurança, disponibilidade e integridade.",
+   "citacoes": [
+    {
+     "dever_id": "36d97e25c9c45652",
+     "dispositivo": "item 113",
+     "trecho": "permitindo que a ANEEL extraia os dados de interrupção do fornecimento diretamente da fonte",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Por quanto tempo manter os registros das solicitações relacionadas ao manejo da vegetação?",
+   "resposta": "Os registros detalhados dessas solicitações devem ser mantidos por um período de cinco anos. O compartilhamento deve observar a Lei Geral de Proteção de Dados (LGPD).",
+   "citacoes": [
+    {
+     "dever_id": "cde0648e7a44c0f1",
+     "dispositivo": "item 104",
+     "trecho": "manter registro detalhado durante o período de 05 anos de todas as solicitações relacionadas ao serviço de manejo da vegetação",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Como devemos articular a comunicação com os poderes públicos e representantes oficiais?",
+   "resposta": "A distribuidora deve solicitar que os poderes públicos informem até dois representantes oficiais responsáveis pelo recebimento das comunicações. Também devem ser estabelecidos canais adicionais de comunicação exclusivos para atendimento a esses representantes.",
+   "citacoes": [
+    {
+     "dever_id": "dd9e67e41aa4ea38",
+     "dispositivo": "item 115",
+     "trecho": "solicitar aos Poderes Públicos municipal, estadual e distrital que informem previamente até dois representantes oficiais",
+     "conferido": true
+    },
+    {
+     "dever_id": "75085cea3e560534",
+     "dispositivo": "Art. 371-A",
+     "trecho": "estabelecer canais adicionais de comunicação exclusivos ao atendimento de órgão central e representantes designados dos poderes públicos",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Devemos enviar alertas meteorológicos à ANEEL?",
+   "resposta": "Sim. A norma prevê o envio regular à ANEEL dos alertas meteorológicos que justifiquem o acionamento do plano de contingência.",
+   "citacoes": [
+    {
+     "dever_id": "7f63a33087eca2b1",
+     "dispositivo": "item 23-M",
+     "trecho": "enviar regularmente à ANEEL os alertas meteorológicos que justifiquem o acionamento de plano de contingência",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Quais elementos mínimos devem constar no plano de contingência?",
+   "resposta": "O plano de contingência deve garantir a continuidade do fornecimento e minimizar impactos das contingências. Deve conter os nomes e telefones de contato dos responsáveis.",
+   "citacoes": [
+    {
+     "dever_id": "b7c2d81bf787af70",
+     "dispositivo": "item 140",
+     "trecho": "garantir a continuidade do fornecimento de energia elétrica, minimizar os impactos das contingências e responder a eventos críticos",
+     "conferido": true
+    },
+    {
+     "dever_id": "5a66534ae45af0c6",
+     "dispositivo": "item 141",
+     "trecho": "O plano de contingência deve conter os nomes e telefones de contato dos responsáveis",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Com que periodicidade devem ser realizados treinamentos e simulados?",
+   "resposta": "A realização de simulados ou disponibilização de treinamentos atualizados deve ser feita com periodicidade máxima de um ano. A mesma periodicidade se aplica aos agentes designados pelo Poder Público quando indicado.",
+   "citacoes": [
+    {
+     "dever_id": "a1b6115028690bc1",
+     "dispositivo": "item 145",
+     "trecho": "A realização de simulados ou disponibilização de treinamentos atualizados deve ser feita com periodicidade máxima de um ano.",
+     "conferido": true
+    },
+    {
+     "dever_id": "9248ddd0d9436761",
+     "dispositivo": "item 145, alínea b",
+     "trecho": "A disponibilização de treinamentos atualizados, também deve ser fornecida na mesma periodicidade máxima para os agentes designados pelo Poder Público.",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Como são feitas as compensações ao consumidor por interrupções em Situação de Emergência (DISE)?",
+   "resposta": "A distribuidora deve calcular a compensação e efetuar o crédito na fatura apresentada em até 2 meses após o período de apuração. Há previsão específica de compensação para interrupções em Situação de Emergência que superem o limite do DISE.",
+   "citacoes": [
+    {
+     "dever_id": "fa76d96bea74ec08",
+     "dispositivo": "item 219",
+     "trecho": "calcular a compensação ao consumidor ou central geradora, inclusive aqueles conectados em DIT, e efetuar o crédito na fatura apresentada em até 2 meses após o período de apuração.",
+     "conferido": true
+    },
+    {
+     "dever_id": "1c9deb8e873af795",
+     "dispositivo": "item 220-A",
+     "trecho": "A distribuidora deve efetuar uma compensação ao consumidor ou central geradora de média ou baixa tensão para cada interrupção ocorrida em Situação de Emergência que superar o limite do indicador DISE.",
+     "conferido": true
+    }
+   ]
+  }
+ ]
+}

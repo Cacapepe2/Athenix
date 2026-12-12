@@ -1,7 +1,7 @@
 {
  "gerado_por": "scripts/exportar_plano_demo.py",
- "commit_origem": "b8ea695",
- "gerado_em": "2026-11-23",
+ "commit_origem": "43b261d",
+ "gerado_em": "2026-12-12",
  "aviso": "Estimativa com base nas premissas listadas, não constitui parecer jurídico.",
  "norma": {
   "titulo": "RN ANEEL 1.137/2025",
@@ -15845,7 +15845,7 @@
    "id": "94541d2019cf4f5c",
    "titulo": "Entregar e manter atualizado junto aos poderes públicos municipal, distrital e…",
    "titulo_origem": "regra",
-   "titulo_completo": "Entregar e manter atualizado junto aos poderes públicos municipal, distrital e estadual a relação dos canais exclusivos e as informações de contato dos representantes institucionais estabelecidos com os horários de atendimento. ....................................................................................................”(NR)",
+   "titulo_completo": "Entregar e manter atualizado junto aos poderes públicos municipal, distrital e estadual a relação dos canais exclusivos e as informações de contato dos representantes institucionais estabelecidos com os horários de atendimento.",
    "sujeito_implicito": false,
    "titulo_curto": "Canais exclusivos para poderes públicos",
    "evite": null,
@@ -15856,7 +15856,7 @@
    "unidade": "u0271",
    "principal": "u0271",
    "detalhe": false,
-   "trecho": "§ 7º A distribuidora deve entregar e manter atualizado junto aos poderes públicos municipal, distrital e estadual a relação dos canais exclusivos e as informações de contato dos representantes institucionais estabelecidos com os horários de atendimento. ....................................................................................................”(NR)",
+   "trecho": "§ 7º A distribuidora deve entregar e manter atualizado junto aos poderes públicos municipal, distrital e estadual a relação dos canais exclusivos e as informações de contato dos representantes institucionais estabelecidos com os horários de atendimento.",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
@@ -15938,7 +15938,7 @@
    "id": "d6664266cb6f2dc2",
    "titulo": "As cessões emergenciais de recursos humanos, equipamentos e materiais…",
    "titulo_origem": "regra",
-   "titulo_completo": "As cessões emergenciais de recursos humanos, equipamentos e materiais entre\ndistribuidoras e transmissoras e suas partes relacionadas devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação, não se tratando de rateio ou prestação de serviços, e preservando a individualidade das concessões. ....................................................................................................”(NR)",
+   "titulo_completo": "As cessões emergenciais de recursos humanos, equipamentos e materiais entre\ndistribuidoras e transmissoras e suas partes relacionadas devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação, não se tratando de rateio ou prestação de serviços, e preservando a individualidade das concessões.",
    "sujeito_implicito": false,
    "titulo_curto": "Reembolso em cessões emergenciais",
    "evite": null,
@@ -15949,7 +15949,7 @@
    "unidade": "u0297",
    "principal": "u0294",
    "detalhe": true,
-   "trecho": "c) As cessões emergenciais de recursos humanos, equipamentos e materiais entre distribuidoras e transmissoras e suas partes relacionadas devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação, não se tratando de rateio ou prestação de serviços, e preservando a individualidade das concessões. ....................................................................................................”(NR)",
+   "trecho": "c) As cessões emergenciais de recursos humanos, equipamentos e materiais entre distribuidoras e transmissoras e suas partes relacionadas devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação, não se tratando de rateio ou prestação de serviços, e preservando a individualidade das concessões.",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
@@ -21170,7 +21170,7 @@
    "referencias": [
     {
      "dispositivo": "Art. 371-A, § 7º",
-     "trecho": "§ 7º A distribuidora deve entregar e manter atualizado junto aos poderes públicos municipal, distrital e estadual a relação dos canais exclusivos e as informações de contato dos representantes institucionais estabelecidos com os horários de atendimento. ....................................................................................................”(NR)",
+     "trecho": "§ 7º A distribuidora deve entregar e manter atualizado junto aos poderes públicos municipal, distrital e estadual a relação dos canais exclusivos e as informações de contato dos representantes institucionais estabelecidos com os horários de atendimento.",
      "itens": [
       "94541d2019cf4f5c"
      ],
@@ -21196,7 +21196,7 @@
    "referencias": [
     {
      "dispositivo": "Art. 19, inciso XIII, alínea c",
-     "trecho": "c) As cessões emergenciais de recursos humanos, equipamentos e materiais entre distribuidoras e transmissoras e suas partes relacionadas devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação, não se tratando de rateio ou prestação de serviços, e preservando a individualidade das concessões. ....................................................................................................”(NR)",
+     "trecho": "c) As cessões emergenciais de recursos humanos, equipamentos e materiais entre distribuidoras e transmissoras e suas partes relacionadas devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação, não se tratando de rateio ou prestação de serviços, e preservando a individualidade das concessões.",
      "itens": [
       "d6664266cb6f2dc2"
      ],

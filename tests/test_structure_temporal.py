@@ -173,3 +173,26 @@ def test_mixed_separators_and_numbers_are_not_dates():
 def test_conflicting_dates_do_not_select_first():
     dates = [{"kind": "publication", "date": d} for d in ("2026-11-04", "2026-11-05")]
     assert rules("20 dias da publicação", "u", dates)[0]["date"] is None
+
+
+def test_assinatura_do_ato_fecha_o_ultimo_dispositivo():
+    # REN 1.174 no DOU: o nome de quem assina vinha colado ao Art. 18, III, e entrava na citação.
+    texto = (
+        "Art. 18. Esta Resolução entra em vigor na data de sua publicação e produz efeitos:\n"
+        "III - na data de sua publicação, quanto aos demais dispositivos.\n"
+        "SANDOVAL DE ARAÚJO FEITOSA NETO\n"
+        "ANEXO I Submódulos de Procedimentos de Comercialização\n"
+    )
+    units, _ = segment(texto, [])
+    inciso = next(u for u in units if u["kind"] == "clause")
+    assert inciso["text"].strip().endswith("quanto aos demais dispositivos.")
+    assinatura = next(u for u in units if u["label"] == "Assinatura")
+    assert assinatura["kind"] == "unstructured"
+    anexo = next(u for u in units if u["kind"] == "annex")
+    assert anexo["parent"] != assinatura["id"]
+
+
+def test_titulo_em_maiusculas_nao_e_assinatura():
+    texto = "CAPÍTULO I\nDAS DISPOSIÇÕES GERAIS\nArt. 1º Esta Resolução estabelece regras.\n"
+    units, _ = segment(texto, [])
+    assert not any(u["label"] == "Assinatura" for u in units)

@@ -89,11 +89,11 @@ Tempo total: 14.9 s
   As 19 vencidas são 8 obrigações e 11 itens de detalhe delas. "Sem data" (126) = 105 sem prazo no
   texto + 21 que dependem de um evento.
 
-  REN 1.174: 167 lidos · 75 deveres · 92 outros (dos quais 10 deveres condicionais, separados) · 0
-  vencidas · 1 nos próximos 90 dias · 1 recorrente · 43 sem data · 0 identificados no texto · 75 a
-  confirmar (69 com sugestão da IA) · 5 temas · 10,6 s. Sujeito implícito (a revisar): RN 63 de 147,
-  REN 37 de 75. Marcos de transição (REN): 21 adequação até 03/05/2027, 2 até 04/11/2027, 7 vigência
-  a partir de 03/05/2027, 1 a partir de 02/02/2027, 44 em vigor desde 04/11/2026, 0 a confirmar. Por evento: RN 21 (inclui o item 105, até 15 min / 1 h), REN 1. Tempos de 3 execuções em
+  REN 1.174: 167 lidos · 59 deveres · 108 outros (dos quais 12 deveres condicionais, separados) · 0
+  vencidas · 1 nos próximos 90 dias · 1 recorrente · 35 sem data · 0 identificados no texto · 59 a
+  confirmar (53 com sugestão da IA) · 4 temas · 10,2 s. Sujeito implícito (a revisar): RN 63 de 147,
+  REN 21 de 59. Marcos de transição (REN): 18 adequação até 03/05/2027, 2 até 04/11/2027, 2 vigência
+  a partir de 03/05/2027, 1 a partir de 02/02/2027, 36 em vigor desde 04/11/2026, 0 a confirmar. Por evento: RN 21 (inclui o item 105, até 15 min / 1 h), REN 1. Tempos de 3 execuções em
   [pitch/metricas.md](pitch/metricas.md).
 
 ## IA híbrida

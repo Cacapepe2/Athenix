@@ -80,5 +80,7 @@ def test_sandbox_texto_real_sujeito_modalidade_e_deveres_fora_da_exposicao():
         assert o["id"] not in {d["id"] for d in p["obrigacoes"]}
         assert all(o["id"] not in t["obrigacoes"] for t in p["temas"])
     # A regra geral também alcança o Art. 166, § 6º, I: prazos menores são faculdade.
-    assert len(condicionais) == 10
-    assert p["resumo"]["aplicaveis"] == 75  # 85 - 9 do sandbox - 1 de prazos opcionais.
+    # + 2 de oferta opcional (§ 6º e Art. 629, § 9º: "se oferecer o serviço").
+    assert len(condicionais) == 12
+    # 85 - 9 do sandbox - 1 de prazos opcionais = 75; - 16 da revisão do sujeito (test_sujeito_gabarito).
+    assert p["resumo"]["aplicaveis"] == 59

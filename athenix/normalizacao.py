@@ -93,6 +93,18 @@ def espacos(texto):
     return " ".join((texto or "").split())
 
 
+_PONTILHADO_FIM = r"\s*(?:\.\s*){%d,}[”\"]*\s*(?:\((?:NR|AC)\))?\s*$"
+
+
+def sem_pontilhado(texto):
+    """Tira o pontilhado de preenchimento do fim ("…migração. ......”(NR)"): o que sobra é um
+    prefixo literal da fonte, terminado no ponto da frase."""
+    if texto is None:
+        return None
+    t = re.sub(r"(?<=[^.\s]\.)" + _PONTILHADO_FIM % 3, "", texto)
+    return re.sub(r"(?<=[^.\s])" + _PONTILHADO_FIM % 4, "", t)
+
+
 def intervalo_original(mapa, inicio, fim):
     """Intervalo [início, fim) no texto original de um trecho [inicio, fim) do texto normalizado."""
     return mapa[inicio], mapa[fim - 1] + 1

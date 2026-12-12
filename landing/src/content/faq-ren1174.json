@@ -1,0 +1,222 @@
+{
+ "norma": "ren1174",
+ "rotulo": "Respostas geradas por IA a partir do texto da norma; confira a citação",
+ "perguntas": [
+  {
+   "pergunta": "O que a distribuidora deve fazer ao receber a comunicação da opção do consumidor?",
+   "resposta": "A distribuidora deve fornecer protocolo ao receber a comunicação. Também deve disponibilizar interface padronizada no atendimento na internet para o exercício da opção.",
+   "citacoes": [
+    {
+     "dever_id": "8ca5f1def5e87ce5",
+     "dispositivo": "Art. 166, § 3º",
+     "trecho": "§ 3º A distribuidora deve fornecer protocolo quando receber a comunicação da opção do consumidor de que trata o caput.",
+     "conferido": true
+    },
+    {
+     "dever_id": "f4bb99990831d27a",
+     "dispositivo": "Art. 166, § 1º",
+     "trecho": "A distribuidora deve disponibilizar no espaço reservado para atendimento na internet",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Podemos cobrar do consumidor pela migração na modalidade regular?",
+   "resposta": "Não, nenhuma cobrança deve ser realizada no caso de migração na modalidade regular. Assim, não se deve aplicar valores ao consumidor nessa hipótese.",
+   "citacoes": [
+    {
+     "dever_id": "93230d4b3dad607f",
+     "dispositivo": "Art. 142, inciso IV, alínea a",
+     "trecho": "nenhuma cobrança deve ser realizada no caso de migração na modalidade regular;",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Como se calcula e quando se cobra o faturamento em migração antecipada?",
+   "resposta": "No caso de migração antecipada, o valor a faturar pelos meses faltantes deve ser calculado pela média dos doze últimos consumos e pelas tarifas vigentes. A cobrança pelo encerramento antecipado do CCER só é feita quando o mês efetivo for anterior ao prazo regular, e deve constar na fatura no prazo de até 90 dias da efetiva migração.",
+   "citacoes": [
+    {
+     "dever_id": "0b3bd6ad5b32c8bd",
+     "dispositivo": "Art. 142, inciso IV, alínea b",
+     "trecho": "calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis",
+     "conferido": true
+    },
+    {
+     "dever_id": "096251809e2f4fba",
+     "dispositivo": "Art. 166, § 7º, inciso II",
+     "trecho": "na fatura emitida pela distribuidora, no prazo de até 90 dias da efetiva migração",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "O que ocorre se a migração for indeferida pela distribuidora?",
+   "resposta": "Se a migração for indeferida, a solicitação do consumidor será encerrada pela distribuidora. Nesse caso, não ocorrerá o encerramento do CCER.",
+   "citacoes": [
+    {
+     "dever_id": "a0b9d489bb8af5f3",
+     "dispositivo": "Art. 166-A, § 4º",
+     "trecho": "§ 4º Indeferida a migração, a solicitação feita pelo consumidor conforme art. 166 será encerrada pela distribuidora, não ocorrendo o encerramento do CCER.",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Se o consumidor desistir do processo de migração, o CCER é mantido e podemos cobrar custos?",
+   "resposta": "Em caso de desistência da migração, o CCER será mantido. A distribuidora deve efetuar a cobrança no faturamento, na forma prevista no art. 325, dos custos relacionados ao processo de migração.",
+   "citacoes": [
+    {
+     "dever_id": "f0fd6378ea9db150",
+     "dispositivo": "Art. 167-A, Parágrafo único",
+     "trecho": "o CCER será mantido, devendo a distribuidora efetuar a cobrança no faturamento, na forma prevista no art. 325, dos seguintes custos, desde que relacionados ao processo de migração:",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Se a migração não se concluir por motivo atribuível à distribuidora, podemos faturar o consumo previsto?",
+   "resposta": "Não, se o atraso for por motivo atribuível à distribuidora, após o prazo previsto ela não poderá faturar o consumo previsto no art. 293 pelos ciclos em que o atraso persistir. Isso vigora até a efetiva migração do consumidor.",
+   "citacoes": [
+    {
+     "dever_id": "8a0223ac7c168448",
+     "dispositivo": "Art. 167-C",
+     "trecho": "a distribuidora não poderá faturar o consumo de energia elétrica previsto no art. 293 pelos ciclos de faturamento em que o atraso persistir até a efetiva migração.",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Que documentação técnica a distribuidora deve apresentar em caso de inviabilidade técnica para migração?",
+   "resposta": "A distribuidora deve apresentar descritivo detalhado e justificativas das inviabilidades técnicas. Também deve indicar as providências de adaptação, regularização ou substituição nas instalações de entrada de energia.",
+   "citacoes": [
+    {
+     "dever_id": "8ceadb0f8fb6a1b2",
+     "dispositivo": "Art. 166-A, § 3º, inciso I",
+     "trecho": "descritivo detalhado e justificativas das inviabilidades técnicas;",
+     "conferido": true
+    },
+    {
+     "dever_id": "c0a868f1dc449059",
+     "dispositivo": "Art. 166-A, § 3º, inciso II",
+     "trecho": "indicação das providências de adaptação, regularização ou substituição nas instalações de entrada de energia",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Quem deve informar permanentemente o público sobre o funcionamento do ACL?",
+   "resposta": "A comunicação sobre o funcionamento do ACL é prevista como dever de outro agente e deve ser feita de forma permanente na página da CCEE na internet. A obrigação inclui informar consumidores, demais usuários e o público em geral sobre o funcionamento do ACL.",
+   "citacoes": [
+    {
+     "dever_id": null,
+     "dispositivo": "Art. 159-B, inciso I",
+     "trecho": "informação ao consumidor, aos demais usuários e ao público em geral sobre o funcionamento do Ambiente de Contratação Livre - ACL;",
+     "conferido": true
+    },
+    {
+     "dever_id": null,
+     "dispositivo": "Art. 159-B, § 1º",
+     "trecho": "deve ser realizada de forma permanente na página da CCEE na internet",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Como devemos notificar o consumidor sobre atraso no processo de migração?",
+   "resposta": "A distribuidora deve notificar o consumidor sobre o atraso e a possibilidade de encerramento do processo de migração a partir do término do prazo aplicável. A notificação pode ser impressa em destaque na própria fatura.",
+   "citacoes": [
+    {
+     "dever_id": "710f9b643c7508e6",
+     "dispositivo": "Art. 167-B, inciso I",
+     "trecho": "notificar o consumidor sobre o atraso e a possibilidade de encerramento do processo de migração a partir do término do prazo do inciso III, podendo a notificação ser impressa em destaque na própria fatura",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "O que acontece se decorrerem dois ciclos de faturamento sem manifestação do consumidor?",
+   "resposta": "Decorridos dois ciclos de faturamento conforme art. 168, deve-se considerar a desistência tácita do consumidor do processo de migração. Nessa situação, aplica-se o art. 167-A e o processo é finalizado.",
+   "citacoes": [
+    {
+     "dever_id": "fd91bb7aa7e0a252",
+     "dispositivo": "Art. 167-B, inciso III",
+     "trecho": "decorridos dois ciclos de faturamento conforme art. 168, considerar a desistência tácita do consumidor do processo de migração, aplicar o art. 167-A e finalizar o processo.",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "As opções oferecidas ao consumidor devem gerar custos no faturamento?",
+   "resposta": "A adoção de uma das opções deve ser comprovadamente e previamente autorizada pelo consumidor, mediante manifestação voluntária. As opções devem ser disponibilizadas gratuitamente ao consumidor, não podendo representar custo adicional no faturamento.",
+   "citacoes": [
+    {
+     "dever_id": "542b07c93c1a9898",
+     "dispositivo": "§ 2º",
+     "trecho": "deve ser comprovadamente e previamente autorizada, mediante manifestação voluntária do consumidor.",
+     "conferido": true
+    },
+    {
+     "dever_id": "4a15738dfbb6bcee",
+     "dispositivo": "§ 3º",
+     "trecho": "As opções previstas no caput devem ser disponibilizadas gratuitamente ao consumidor, não podendo representar custo adicional no faturamento.",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Como devemos identificar nosso segmento de atuação nas comunicações e materiais?",
+   "resposta": "A distribuidora deve identificar de forma nítida e inequívoca seu segmento de atuação incluindo visivelmente o termo relativo à atividade de distribuição nas informações e materiais. Além disso, distribuidoras e comercializadoras do mesmo grupo econômico devem assegurar clareza e distinção em suas comunicações, vedada ambiguidade.",
+   "citacoes": [
+    {
+     "dever_id": "17605232023781dd",
+     "dispositivo": "Art. 172-C",
+     "trecho": "deverá identificar de forma nítida e inequívoca seu segmento de atuação com a inclusão visível do termo relativo à atividade de distribuição",
+     "conferido": true
+    },
+    {
+     "dever_id": "1829ab6332d473ce",
+     "dispositivo": "Art. 3º-A",
+     "trecho": "devem assegurar clareza e distinção em suas comunicações, sendo vedados quaisquer tipos de ambiguidade",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Quando a distribuidora pode efetivar o retorno de um consumidor ao ACR?",
+   "resposta": "A efetivação para retorno ao ACR somente será realizada pela distribuidora após notificação pela CCEE. É vedado à distribuidora efetivar o retorno de um consumidor cuja solicitação tenha ocorrido exclusivamente à distribuidora, salvo no modelo simplificado previsto no Submódulo 1.8.",
+   "citacoes": [
+    {
+     "dever_id": "16f2c52f324abe9d",
+     "dispositivo": "Art. 170, § 5º",
+     "trecho": "§ 5º A efetivação para retorno ao ACR somente será realizada pela distribuidora após notificação pela CCEE",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Se entregarmos a fatura de forma digital, há arquivo adicional obrigatório a enviar?",
+   "resposta": "Sim. No caso de entrega de forma digital, a distribuidora deve enviar adicionalmente ao consumidor e demais usuários o arquivo da nota fiscal de energia elétrica eletrônica.",
+   "citacoes": [
+    {
+     "dever_id": "f2d3efb9e62de56b",
+     "dispositivo": "Art. 333, § 4º",
+     "trecho": "§ 4º No caso de entrega de forma digital, a distribuidora deve enviar adicionalmente ao consumidor e demais usuários o arquivo da nota fiscal de energia elétrica eletrônica",
+     "conferido": true
+    }
+   ]
+  },
+  {
+   "pergunta": "Qual a multa aplicada por cobrar serviços não previstos na legislação?",
+   "resposta": "A multa para cobrar serviços não previstos ou valores diversos pode ser de até R$ 50 milhões por infração. O enquadramento é preliminar. O valor é calculado sobre a base ilustrativa de R$ 5 bilhões, sem somar infrações.",
+   "citacoes": [
+    {
+     "dever_id": null,
+     "dispositivo": "REN 846, Art. 12, XIV",
+     "trecho": "XIV - cobrar dos consumidores ou usuários serviços não previstos na legislação ou valores diversos dos estabelecidos na legislação;",
+     "conferido": true
+    }
+   ]
+  }
+ ]
+}
