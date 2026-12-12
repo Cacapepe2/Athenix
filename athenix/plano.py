@@ -132,7 +132,7 @@ SUJEITO_ANEEL = re.compile(r"^\W*(?:a\s+)?(?:ag[êe]ncia|aneel)\b", re.I)
 # continua na contagem da distribuidora.
 SUJEITO_OUTRO_AGENTE = re.compile(
     r"^\W*(?:[oa]s?\s+)?(?:ccee\b|c[âa]mara de comercializa|ons\b|operador nacional|sandbox|"
-    r"representante da comercializa|(?:agente\s+)?comercializador|gerador|autoprodutor|"
+    r"representante da comercializa|(?:agente\s+)?comercializador|agente de comercializa|gerador|autoprodutor|"
     r"consumidor|interessado|(?:primeira\s+)?reuni[ãa]o|grupo de trabalho|institui[çc][õo]es participantes)",
     re.I,
 )
@@ -148,9 +148,28 @@ SUJEITO_TERCEIRO = re.compile(r"\b(?:consumidor(?:es)?|usu[áa]rios?)\b", re.I)
 # Complemento agentivo: "deve ser realizada por consumidor", "pela CCEE": quem age é OUTRO agente.
 AGENTE_NO_CAPUT = re.compile(
     r"\b(?:por|pel[oa]s?)\s+(?:o\s+|a\s+|os\s+|as\s+)?(?:consumidor(?:es)?|ccee\b|"
-    r"c[âa]mara de comercializa|sandbox|comercializador(?:es)?|representante da comercializa)",
+    r"c[âa]mara de comercializa|sandbox|comercializador(?:es)?|representante da comercializa)"
+    # "deverão ser inicialmente submetidas ao representante da comercialização varejista" (REN 1.174, art. 21-A).
+    r"|\bsubmetid[oa]s?\s+(?:[a-zà-ú]+\s+)?(?:ao|à)\s+(?:representante da comercializa|ccee\b)",
     re.I,
 )
+# Inciso de um pai que enumera unidades consumidoras ("não se aplicam a unidade consumidora:") e cujo dever
+# está numa oração relativa ("…, que previamente à … deve retornar"): quem age é o consumidor.
+PAI_ENUMERA_CONSUMIDOR = re.compile(
+    r"(?:unidades?\s+consumidoras?|consumidor(?:es)?)\s*:\s*$", re.I
+)
+DEVER_RELATIVO = re.compile(r"\bque\b[^;]{0,160}?\bdev(?:e|em|erá|erão)\b", re.I)
+# "a distribuidora ... fica autorizada a efetuar": autorização é faculdade, não dever.
+AUTORIZADA = re.compile(r"\bficam?\s+autorizad[oa]s?\b", re.I)
+# "O oferecimento ... é opcional e, se realizado, deve ser feito com isonomia"; "caso seja oferecida, ... deve":
+# dever só de quem oferecer o serviço (como os do sandbox).
+OFERTA_OPCIONAL = re.compile(r"\bé\s+opcional\b|\bcaso\s+sej[ae]m?\s+oferecid[oa]s?\b", re.I)
+# Cabeçalho que só introduz a enumeração ("devem ser observadas as seguintes disposições:"): os deveres estão nos
+# filhos; o cabeçalho não tem ação própria.
+CABECALHO = re.compile(
+    r"\bdevem\s+ser\s+observad[oa]s\s+(?:as\s+|os\s+)?seguintes\s+\w+\s*:\s*$", re.I
+)
+MOTIVO_CABECALHO = MOTIVO_SEM_DEVER + ": cabeçalho que só introduz as disposições seguintes"
 
 
 def ancorar_pendentes(rows, extraction):
@@ -235,6 +254,48 @@ def _sujeito_efetivo(row, caput):
     return sujeito
 
 
+def agente_herdado(row, caput="", pai=""):
+    """Outro agente de quem o dispositivo herda o sujeito, quando o próprio é impessoal ("A comunicação prevista
+    neste artigo deve…") ou falta (inciso que começa por verbo): o do caput ("A CCEE deve elaborar…", "O
+    consumidor potencialmente livre… deve:") ou, sem caput deôntico, o consumidor do pai que enumera unidades
+    consumidoras. None quando a distribuidora aparece como sujeito ou agindo."""
+    sujeito = _sujeito_efetivo(row, caput)
+    if (
+        SUJEITO_DISTRIBUIDORA.search(sujeito)
+        or SUJEITO_ANEEL.match(sujeito)
+        or SUJEITO_EMISSOR.match(sujeito)
+        or _distribuidora_age(row, caput)
+    ):
+        return None
+    if caput and pai and espacos(pai) != caput:
+        return None  # o caput deôntico é de um avô (art. 166, § 7º, I): o pai não nomeia o agente
+    if caput:
+        do_caput = proposals.subject_of(caput)
+        if (
+            do_caput == "não identificado"
+        ):  # sujeito longo demais para subject_of: o início do caput
+            do_caput = proposals.LEADING_LABEL.sub("", caput)[:120]
+        if SUJEITO_OUTRO_AGENTE.match(do_caput) and not SUJEITO_DISTRIBUIDORA.search(do_caput):
+            return " ".join(do_caput.split()[:8])
+        return None
+    acao = espacos(row.get("action", ""))
+    if pai and PAI_ENUMERA_CONSUMIDOR.search(espacos(pai)) and DEVER_RELATIVO.search(acao):
+        return "unidade consumidora (do dispositivo pai)"
+    return None
+
+
+def oferta_opcional(unidade):
+    """Dever condicional do próprio dispositivo: vale só se a distribuidora oferecer o serviço."""
+    texto = espacos(unidade["text"]) if unidade else ""
+    if OFERTA_OPCIONAL.search(texto):
+        return {
+            "unidade": unidade["id"],
+            "trecho": texto,
+            "texto": "Dever condicional: se oferecer o serviço",
+        }
+    return None
+
+
 def _distribuidora_age(row, caput):
     texto = f"{caput} {row.get('action', '')}"
     return re.search(
@@ -257,7 +318,7 @@ def sujeito_implicito(row, caput=""):
     )
 
 
-def natureza(row, caput=""):
+def natureza(row, caput="", pai=""):
     """Natureza do dispositivo pelo SUJEITO e pela MODALIDADE da oração principal (modality vem de
     proposals.modality): "dever" da distribuidora; "competencia_aneel" quando o sujeito é a Agência;
     "direito_de_terceiro" quando consumidor ou usuário é o sujeito de uma permissão; "faculdade" para
@@ -275,9 +336,18 @@ def natureza(row, caput=""):
         return "regra_de_transicao"
     if SUJEITO_ANEEL.match(sujeito) or SUJEITO_EMISSOR.match(sujeito):
         return "competencia_aneel"
-    if row.get("modality") == "permission":
+    acao = espacos(row.get("action", ""))
+    if CABECALHO.search(acao):
+        return "sem_dever_identificado"
+    autorizada = AUTORIZADA.search(acao)
+    if autorizada and not proposals.DUTY.search(acao[: autorizada.start()]):
+        if SUJEITO_DISTRIBUIDORA.search(acao[: autorizada.start()]):
+            return "faculdade"  # "a distribuidora ... fica autorizada a efetuar o faturamento"
+    if row.get("modality") == "permission" or (
+        autorizada and not proposals.DUTY.search(acao[: autorizada.start()])
+    ):
         return "direito_de_terceiro" if SUJEITO_TERCEIRO.search(sujeito) else "faculdade"
-    if SUJEITO_OUTRO_AGENTE.match(sujeito):
+    if SUJEITO_OUTRO_AGENTE.match(sujeito) or agente_herdado(row, caput, pai):
         return "dever_de_outro_agente"
     # Sujeito impessoal ("A solicitação de redução...") mas o caput diz quem age: "por consumidor livre".
     texto = f"{caput} {row.get('action', '')}"
@@ -711,7 +781,6 @@ def montar(
     fila = {id(i): n for n, i in enumerate(resultado["ranking"], start=1)}
     verificar = {id(i) for i in resultado["verificar"]}
     obrigacoes, infracoes, outros = [], {}, []
-    sem_dever_linhas = []
 
     for item in resultado["itens"]:
         if not item["aplicavel"]:
@@ -720,19 +789,30 @@ def montar(
         item["chave"] = chave(row)
         ancora = next((a for a in row.get("anchors", []) if a.get("state") == "verified"), None)
         unidade = by_id.get(ancora["unit_id"]) if ancora else None
-        nat = natureza(row, caput_do_dispositivo(unidade, by_id))
-        condicao = faculdade_do_dispositivo(unidade, by_id) if nat == "dever" else None
+        caput = caput_do_dispositivo(unidade, by_id)
+        pai = (by_id.get(unidade.get("parent")) or {}).get("text", "") if unidade else ""
+        nat = natureza(row, caput, pai)
+        condicao = (
+            faculdade_do_dispositivo(unidade, by_id) or oferta_opcional(unidade)
+            if nat == "dever"
+            else None
+        )
+        herdado = agente_herdado(row, caput, pai) if nat == "dever_de_outro_agente" else None
         if condicao:
             nat = "dever_condicional"
-        if nat == "sem_dever_identificado":
-            sem_dever_linhas.append({
+        if (
+            nat == "sem_dever_identificado"
+        ):  # cabeçalho: entra em "Outros dispositivos", com o motivo
+            outros.append({
                 "id": item["chave"],
                 "natureza": nat,
                 "rotulo": NOMES_NATUREZA[nat],
                 "sujeito": espacos(row.get("subject", "")),
                 "unidade": unidade["id"] if unidade else None,
                 "trecho": espacos(ancora["quote"]) if ancora else None,
-                "motivo": MOTIVO_SEM_DEVER + ": o sujeito não é a distribuidora (nem pelo caput)",
+                "motivo": MOTIVO_CABECALHO
+                if CABECALHO.search(espacos(row.get("action", "")))
+                else MOTIVO_SEM_DEVER + ": o sujeito não é a distribuidora (nem pelo caput)",
             })  # fmt: skip
             continue
         if nat != "dever":
@@ -740,7 +820,8 @@ def montar(
                 "id": item["chave"],
                 "natureza": nat,
                 "rotulo": NOMES_NATUREZA[nat],
-                "sujeito": espacos(row.get("subject", "")),
+                # Sujeito herdado (caput ou dispositivo pai) quando o próprio é impessoal: é o motivo de sair da conta.
+                "sujeito": f"{herdado} (herdado)" if herdado else espacos(row.get("subject", "")),
                 "unidade": unidade["id"] if unidade else None,
                 "trecho": sem_pontilhado(espacos(ancora["quote"])) if ancora else None,
                 "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
@@ -852,7 +933,7 @@ def montar(
             o["posicao_fila"] or 999,
         )
     )
-    sem_dever = sem_dever_linhas + sem_dever_identificado(units, resultado)
+    sem_dever = sem_dever_identificado(units, resultado)
     ids = [o["id"] for o in obrigacoes] + [o["id"] for o in outros] + [o["id"] for o in sem_dever]
     assert len(set(ids)) == len(ids), "chave de obrigação repetida: o id estável não é único"
     temas = [_tema(t, obrigacoes, fontes_temas.get(t["id"], []), cfg) for t in cfg["temas"]]

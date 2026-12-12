@@ -127,14 +127,14 @@ def test_ren_1174_unidade_sem_artigo_no_bloco_tem_artigo_inferido_pela_posicao(r
     e, marcos, _ = ren1174
     inferidos = [
         m for m in marcos.values() if m.get("inferencia")
-    ]  # 25 unidades; 6 delas são deveres
+    ]  # 25 unidades; 5 delas são deveres (o caput do 655-Y é cabeçalho)
     p = json.loads((ROOT / "landing/src/content/plano-ren1174.json").read_text(encoding="utf-8"))
     assert (
         sum(
             "inferido pela posição" in ((o["marco"] or {}).get("nota") or "")
             for o in p["obrigacoes"]
         )
-        == 6
+        == 5
     )
     assert {(m["tipo"], m["data"]) for m in inferidos} == {("em_vigor", "2026-11-04")}
     notas = {(o["marco"] or {}).get("nota") for o in p["obrigacoes"]}
