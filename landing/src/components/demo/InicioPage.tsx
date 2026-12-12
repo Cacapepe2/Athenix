@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Download, Paperclip, Search } from 'lucide-react'
 import { LayoutDemo } from './LayoutDemo'
+import { FAQS, urlPerguntas } from '../plano/FaqNorma'
 import { LogoMark } from '../ui/Logo'
 import { useHoje } from '../../hooks/useHoje'
 import { dataBR, HOJE, SIM_INICIAL, type NormaId, type PlanoDados } from '../../content/plano'
@@ -70,11 +71,17 @@ export function InicioPage() {
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(260px,1fr))]">
           {NORMAS_DEMO.map((n) => {
             const seguindo = !fora.includes(n.slug)
+            const faq = FAQS[n.slug as NormaId]
             return <li key={n.slug} className="cartao flex flex-col gap-2 p-4">
               <a href={urlPlanoCompleto(n.slug as NormaId)} className="inline-flex min-h-11 items-center text-lg leading-tight font-bold underline underline-offset-4">{n.nome}</a>
               <span className="text-sm">{n.rotuloData} {dataBR(n.data)} · <strong>{n.deveres}</strong> deveres</span>
               {!seguindo && <span className="text-sm font-semibold">Fora do acompanhamento</span>}
               {n.resumo && <p className="text-sm"><span className="font-semibold text-bronze-deep">{n.resumo.rotulo}:</span> {n.resumo.texto}</p>}
+              {faq && <div className="text-sm">
+                <h3 className="font-semibold">Perguntas frequentes</h3>
+                <ul className="mt-1 list-disc pl-5">{faq.perguntas.slice(0, 3).map((p) => <li key={p.pergunta}>{p.pergunta}</li>)}</ul>
+                <a href={urlPerguntas(n.slug as NormaId)} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver todas<span className="sr-only"> as perguntas sobre {n.nome}</span></a>
+              </div>}
               <button type="button" className="botao mt-auto" onClick={() => setFora(seguindo ? [...fora, n.slug] : fora.filter((x) => x !== n.slug))}>
                 {seguindo ? 'Desacompanhar' : 'Voltar a acompanhar'}<span className="sr-only"> {n.nome}</span>
               </button>
