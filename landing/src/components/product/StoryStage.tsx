@@ -36,7 +36,7 @@ export function StoryStage({ step }: { step: number }) {
       className="flex h-full flex-col overflow-hidden  border border-line bg-white/75 backdrop-blur"
     >
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b border-line px-4 py-3 sm:px-5">
-        <span className="truncate text-[0.72rem] text-ink-soft">
+        <span className="min-w-0 text-[0.72rem] text-ink-soft">
           <span className="font-semibold text-obsidian">Athenix</span> · RN ANEEL 1.137/2025
         </span>
         <span className="flex items-center gap-2">
@@ -60,7 +60,7 @@ export function StoryStage({ step }: { step: number }) {
                 animate={{ opacity: 1, y: 0, rotate: 0, scale: 1 }}
                 exit={{ opacity: 0, x: -40, transition: { duration: 0.35 } }}
                 transition={{ duration: 0.9, ease }}
-                className={`relative min-h-0 overflow-hidden [mask-image:linear-gradient(black_80%,transparent)] ${
+                className={`relative min-h-0 overflow-y-auto ${
                   step === 0 ? 'mx-auto w-full max-w-md' : ''
                 } ${step === 2 ? 'max-sm:hidden' : ''}`}
               >
@@ -106,7 +106,7 @@ export function StoryStage({ step }: { step: number }) {
                         {c.title}
                         <span className="text-[0.66rem] font-normal text-bronze-deep">{articleById(c.articleId).label}</span>
                       </p>
-                      <p className="mt-1 line-clamp-3 text-[0.74rem] leading-snug text-ink-soft">{c.detail}</p>
+                      <p className="mt-1 text-[0.74rem] leading-snug text-ink-soft">{c.detail}</p>
                     </motion.li>
                   ))}
                 </ul>
@@ -179,10 +179,10 @@ export function StoryStage({ step }: { step: number }) {
                 <div className="mt-3 overflow-hidden rounded-xl border border-line bg-white">
                   {priorities.map((o, r) => (
                     <div key={o.id} className="border-b border-line/70 px-3 py-1.5 last:border-0 sm:py-2.5">
-                      <div className="flex flex-wrap items-center justify-between gap-x-2 text-[0.72rem] sm:flex-nowrap">
+                      <div className="flex flex-wrap items-center justify-between gap-x-2 text-[0.72rem]">
                         <span className="flex min-w-0 items-center gap-2 font-medium text-obsidian">
                           <Badge articleId={o.articleId} />
-                          <span className="sm:truncate">{o.short}</span>
+                          <span>{o.short}</span>
                         </span>
                         <span className="shrink-0 text-ink-soft max-sm:pl-8">de advertência até {brl(o.impact.max)}</span>
                       </div>

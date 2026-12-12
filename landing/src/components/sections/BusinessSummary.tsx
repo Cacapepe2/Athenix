@@ -25,7 +25,7 @@ export function BusinessSummary() {
         </div>
 
         {/* Grade com filetes de 1px: um painel único em vez de cartões soltos */}
-        <ol className="mt-10 grid gap-px overflow-hidden border border-line bg-line md:grid-cols-3">
+        <ol className="mt-10 grid gap-px border border-line bg-line md:grid-cols-3">
           {business.steps.map((item, i) => {
             const Icon = icons[i]
             return (

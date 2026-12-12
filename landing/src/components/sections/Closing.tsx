@@ -55,10 +55,10 @@ export function Closing() {
             <p className="max-w-xl">{closing.footer.disclaimer}</p>
           </div>
           <nav aria-label="Rodapé">
-            <ul className="grid grid-cols-2 gap-x-8 gap-y-2 text-[0.82rem] text-ivory/60 md:grid-cols-1">
+            <ul className="grid grid-cols-2 gap-x-8 text-[0.82rem] text-ivory/60 md:grid-cols-1">
               {nav.links.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="transition-colors hover:text-ivory">
+                  <a href={l.href} className="inline-flex min-h-11 items-center transition-colors hover:text-ivory md:min-h-0 md:py-1">
                     {l.label}
                   </a>
                 </li>
