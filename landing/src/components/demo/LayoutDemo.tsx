@@ -7,15 +7,17 @@ import { NORMAS, tituloCurto, urlDetalhe } from '../../content/executivo'
 import { buscarNaNorma } from '../../content/busca'
 
 export type PaginaDemo = 'inicio' | 'executivo' | 'plano'
-const ITENS: { id: PaginaDemo; href: string; rotulo: string }[] = [
+const ITENS: { id: PaginaDemo | 'site'; href: string; rotulo: string }[] = [
   { id: 'inicio', href: '/demo/inicio', rotulo: 'Home' },
   { id: 'executivo', href: '/demo/executivo', rotulo: 'Visão executiva' },
   { id: 'plano', href: '/demo', rotulo: 'Plano completo' },
+  { id: 'site', href: '/', rotulo: 'Site' },
 ]
 
 /** Layout das páginas da demo: sidebar fixa (menu recolhível no celular) e o conteúdo ao lado.
  *  `children` traz o próprio <header>/<main> da página. A marca Athenix mora só aqui (no celular, na barra recolhida). */
 export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: ReactNode }) {
+  const norma = atual === 'plano' ? normaDaUrl() : 'rn1137'
   const [aberto, setAberto] = useState(false)
   return <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)] print:block">
     <div className="z-30 border-b-[length:var(--borda-forte)] border-obsidian bg-white lg:sticky lg:top-0 lg:h-screen lg:border-r-[length:var(--borda-forte)] lg:border-b-0 print:hidden">
@@ -29,7 +31,7 @@ export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: R
         <nav aria-label="Menu da demonstração">
           <a href="/" className="mb-6 hidden min-h-11 items-center gap-2 text-xl font-bold lg:inline-flex"><LogoMark />Athenix</a>
           <ul className="flex flex-col gap-1">
-            {ITENS.map((i) => <li key={i.id}><a href={i.href} aria-current={i.id === atual ? 'page' : undefined} className="menu-topico px-2">{i.rotulo}</a></li>)}
+            {ITENS.map((i) => <li key={i.id}><a href={norma !== 'rn1137' && (i.id === 'executivo' || i.id === 'plano') ? i.href + '?norma=' + norma : i.href} aria-current={i.id === atual ? 'page' : undefined} className="menu-topico px-2">{i.rotulo}</a></li>)}
           </ul>
         </nav>
         <Duvidas />

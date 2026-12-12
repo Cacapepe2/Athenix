@@ -16,7 +16,6 @@ const indice = Object.values(import.meta.glob<IndiceNormas>('../../content/norma
 const radar = Object.values(import.meta.glob<RadarInlabs>('../../content/radar-inlabs.json', { eager: true, import: 'default' }))[0]
 const NORMAS_DEMO = normasDaDemo(indice, import.meta.glob<PlanoDados>('../../content/plano-*.json', { eager: true, import: 'default' }))
 
-const BOAS_VINDAS = 'Bem-vindo. Aqui você confere a conexão da Athenix com seus sistemas, as normas que acompanhamos para você, as que recomendamos, seu time e quem responde por cada área, e o que está em execução ou atrasado. A Visão executiva e o Plano completo estão no menu ao lado.'
 const mailto = `mailto:${contact.email}?subject=${encodeURIComponent(contact.subject)}`
 
 /** Estado guardado só no navegador (lido depois da montagem, para não quebrar a hidratação). */
@@ -66,7 +65,11 @@ export function InicioPage() {
     </header>
     <main id="conteudo" className="mx-auto flex max-w-[1100px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
       <h1 className="sr-only">Home da demonstração Athenix</h1>
-      <p className="text-[15px] leading-snug">{BOAS_VINDAS}</p>
+      <p className="max-w-[85ch] text-base leading-relaxed [&_strong]:text-acento-escuro">
+        Bem-vindo. Aqui você confere a <strong>conexão dos sistemas</strong> e as <strong>normas acompanhadas e recomendadas</strong>.
+        Veja também <strong>quem responde por cada área</strong> do seu time e quais tarefas estão <strong>em execução ou atrasadas</strong>.
+        No menu, acesse a Visão executiva e o Plano completo.
+      </p>
       <p className="cartao -mt-6 bg-status-pendente p-4 text-[15px] leading-snug text-obsidian"><strong>Demonstração com dados fictícios.</strong> {AVISO_FICTICIO}</p>
 
       <Secao id="normas" titulo="Normas que a Athenix acompanha para você">
@@ -86,7 +89,7 @@ export function InicioPage() {
                 <ul className="mt-1 list-disc pl-5">{faq.perguntas.slice(0, 3).map((p) => <li key={p.pergunta}>{p.pergunta}</li>)}</ul>
                 <a href={urlPerguntas(n.slug as NormaId)} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver todas<span className="sr-only"> as perguntas sobre {n.nome}</span></a>
               </div>}
-              <button type="button" className="botao mt-auto" onClick={() => setFora(seguindo ? [...fora, n.slug] : fora.filter((x) => x !== n.slug))}>
+              <button type="button" className={seguindo ? "botao botao-remover mt-auto" : "botao mt-auto"} onClick={() => setFora(seguindo ? [...fora, n.slug] : fora.filter((x) => x !== n.slug))}>
                 {seguindo ? 'Desacompanhar' : 'Voltar a acompanhar'}<span className="sr-only"> {n.nome}</span>
               </button>
             </li>
@@ -119,7 +122,7 @@ export function InicioPage() {
               <span>Conectado desde {dataBR(s.desde)} (data fictícia)</span>
               <span>Status: <Status s={on ? 'Ativo' : 'Desativado'} /></span>
               {s.id === 'sharepoint' && <button type="button" className="botao" onClick={() => baixar('tarefas-todas-as-areas.csv', `﻿${tarefasCsv(blocos, null)}`, 'text/csv;charset=utf-8')}><Download aria-hidden="true" className="h-4 w-4" />Exportar tarefas para o SharePoint</button>}
-              <button type="button" className="botao" onClick={() => setLigados({ ...ligados, [s.id]: !on })}>{on ? 'Desativar' : 'Ativar'}<span className="sr-only"> {s.sistema}</span></button>
+              <button type="button" className={on ? "botao botao-remover" : "botao"} onClick={() => setLigados({ ...ligados, [s.id]: !on })}>{on ? 'Desativar' : 'Ativar'}<span className="sr-only"> {s.sistema}</span></button>
             </li>
           })}
         </ul>

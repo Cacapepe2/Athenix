@@ -23,7 +23,7 @@ import { extrasDoCsv } from '../../content/relatorio'
 import { recomendacoesDoTema } from '../../content/recomendacoes'
 import { ABERTURA_PERGUNTAS, perguntasParaOJuridico } from '../../content/perguntas'
 import { CRITERIO_PRONTIDAO, fraseProntidao, prontidao } from '../../content/prontidao'
-import { contagemDeEnquadramentos, destaqueDaNorma, idDaObrigacao, NORMAS, tabelaDeGrupos, textoMaiorMulta, textoPrazoDoTema, urlPlanoCompleto } from '../../content/executivo'
+import { contagemDeEnquadramentos, destaqueDaNorma, idDaObrigacao, NORMAS, tabelaDeGrupos, textoMaiorMulta, textoPrazoDoTema } from '../../content/executivo'
 import { rotuloDoGrupo } from '../../content/gravidade'
 import {
   brl, brlCurto, comAtenuantePct, csvPlano, dataBR, decisoesDaSemana, exposicaoTema, lacuna, lerReais, manchete, NOTA_ADVERTENCIA, HOJE, textoVencidas, textoVencidasComDetalhe, nomeDiag,
@@ -34,8 +34,6 @@ import {
 /** Nome da norma aberta (RN 1.137 ou, com ?norma=, REN 1.174). */
 const ROTULO_NORMA = NORMAS.find((n) => n.id === normaDaUrl())!.rotulo
 const r = plano.resumo
-/** A visão executiva da mesma norma (/demo/executivo, ou com ?norma=). */
-const URL_EXECUTIVO = normaDaUrl() === 'rn1137' ? '/demo/executivo' : `/demo/executivo?norma=${normaDaUrl()}`
 const semData = r.por_situacao.evento + r.por_situacao.sem_prazo
 const kicker = 'text-xs font-semibold text-bronze-deep '
 const PRELIMINAR = 'cenário preliminar: inclui sugestões aguardando confirmação'
@@ -180,10 +178,9 @@ export function PlanoPage() {
   ]
 
   return <LayoutDemo atual="plano"><RespostasProvider norma={normaDaUrl()}><Cenario.Provider value={{ sim, modo, relatorio: () => setImprimindo(true) }}>
-    <header className="border-b border-line bg-ivory print:hidden"><div className="mx-auto flex max-w-7xl flex-wrap items-center justify-end gap-x-4 gap-y-3 px-4 py-4 sm:px-8"><nav aria-label="Páginas da demonstração" className="flex flex-wrap items-center gap-2">{itemUnico && <a href={urlPlanoCompleto(normaDaUrl())} className="botao">← Plano completo</a>}<a href={URL_EXECUTIVO} className="botao">← Visão executiva</a><a href="/" className="botao">← Voltar ao site</a></nav></div></header>
-    {itemUnico ? <ItemUnico o={itemUnico} /> : <div className="mx-auto max-w-[1440px] px-4 pt-6 sm:px-8 sm:pt-10 xl:grid xl:grid-cols-[256px_minmax(0,1fr)] xl:items-start xl:gap-10 print:block">
+    {itemUnico ? <ItemUnico o={itemUnico} /> : <div className="mx-auto max-w-[1440px] px-4 sm:px-8">
     <MenuLateral grupos={menu} />
-    <main id="plano" className={`min-w-0 space-y-14 pt-6 pb-8 md:pb-28 xl:pt-0 print:pb-10 ${soDiagnostico ? 'so-diagnostico' : ''} ${imprimindo ? 'so-relatorio' : ''}`}>
+    <main id="plano" className={`min-w-0 space-y-14 pt-6 pb-8 md:pb-28 print:pb-10 ${soDiagnostico ? 'so-diagnostico' : ''} ${imprimindo ? 'so-relatorio' : ''}`}>
       <section id="visao-geral" aria-labelledby="titulo-plano" className="space-y-6">
         <p className={kicker}>Plano de ação gerado pelo Athenix a partir do texto oficial da {ROTULO_NORMA} · {plano.perfil.rotulo.toLowerCase()} (não é empresa real) · valores ilustrativos</p>
         <Porte setSim={setSim} />

@@ -232,6 +232,14 @@
   border-color: var(--cor-destaque-texto);
   color: var(--cor-texto-invertido);
 }
+.botao-remover {
+  color: var(--cor-destaque-texto);
+  border-color: currentColor;
+  background: color-mix(in srgb, var(--cor-destaque) 8%, white);
+}
+.botao-remover:hover {
+  background: color-mix(in srgb, var(--cor-destaque) 15%, white);
+}
 .botao-limpar {
   display: inline-flex;
   min-height: 32px;
@@ -319,18 +327,23 @@
   font-weight: 700;
   line-height: 1.2;
 }
-/* Celular e tablet: o botão acompanha a rolagem e os tópicos abrem por cima da página. */
+.menu-lateral {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-linha-suave);
+}
+.menu-lateral + #plano [id] {
+  scroll-margin-top: 5rem;
+}
 @media (max-width: 79.99rem) {
   .filtro {
     min-height: 44px; /* alvo de toque no celular */
     font-size: 13px;
   }
   .menu-lateral {
-    position: sticky;
-    top: 0;
-    z-index: 20;
     padding: 8px 0;
-    background: var(--cor-fundo);
   }
   .menu-topicos {
     position: absolute;
@@ -347,11 +360,27 @@
   .menu-abrir {
     display: none;
   }
-  .menu-lateral {
-    position: sticky;
-    top: 24px;
-    max-height: calc(100vh - 96px);
+  .menu-sub {
+    position: absolute;
+    top: 100%;
+    width: 21rem;
+    background: var(--cor-fundo);
+  }
+  .menu-topicos > li:nth-last-child(-n+2) .menu-sub {
+    right: 0;
+  }
+  .menu-sub[data-aberto="true"] {
+    border: 1px solid var(--cor-linha-suave);
+    border-radius: var(--raio-card);
+    box-shadow: var(--sombra-menu);
+  }
+  .menu-sub > div {
+    max-height: min(65vh, 36rem);
     overflow-y: auto;
+    padding-inline: 12px;
+  }
+  .menu-sub a:hover {
+    background: var(--cor-hover);
   }
 }
 
