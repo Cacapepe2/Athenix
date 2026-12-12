@@ -62,6 +62,14 @@
    "fonte": "oficial (DOU, matéria em HTML, baixada em 17/11/2026)"
   },
   {
+   "id": "ren20261176",
+   "arquivo": "dou/dou_ren20261176.html",
+   "sha256": "30a17c1db510c7597ca8263e70cb2689d9b22e8a2c0acd95f93499e9555c1fb9",
+   "ato": "Resolução Normativa nº 1.176, de 17 de novembro de 2026",
+   "publicacao_original": "DOU de 23/11/2026, edição 219, seção 1, p. 132",
+   "fonte": "oficial (DOU, matéria em XML do INLABS gravada no formato da página, 12/12/2026)"
+  },
+  {
    "id": "lei9427",
    "arquivo": "l9427cons.htm",
    "sha256": "ff948e3442edc619d98a3256fc6988a7c3d0dc21b27e25444a56a701082ac91b",

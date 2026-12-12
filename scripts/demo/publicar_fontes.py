@@ -38,12 +38,16 @@ def documentos():
         }
     )
     docs = {d["sha256"]: d for d in impacto.carregar()["fontes"].values()}
-    for norma in ("rn1137", "ren1174"):
+    for norma in ("rn1137", "ren1174", "ren1176"):
         p = json.loads(
             (ROOT / f"landing/src/content/plano-{norma}.json").read_text(encoding="utf-8")
         )
         for d in p.get("comparacao_anterior", {}).get("fontes", {}).values():
             docs[d["sha256"]] = d
+        sha = p["norma"]["sha256"]  # norma publicada só pelo catálogo (sem parâmetro da REN 846)
+        if sha not in docs and sha in aprovados:
+            docs[sha] = {"sha256": sha, "titulo": p["norma"]["titulo"],
+                         "arquivo": aprovados[sha].relative_to(ROOT).as_posix()}  # fmt: skip
     pasta = ROOT / "tests/fontes_impacto/esclarecimentos"
     for d in json.loads((pasta / "fontes.json").read_text(encoding="utf-8"))["documentos"]:
         aprovados[d["sha256"]] = pasta / d["arquivo"]
@@ -136,7 +140,7 @@ def compilar():
     saida = {"documentos": {}, "citacoes": {}, "infracoes_demo": {}}
     cache = {}
     vistos = set()
-    for norma in ("rn1137", "ren1174"):
+    for norma in ("rn1137", "ren1174", "ren1176"):
         p = json.loads(
             (ROOT / f"landing/src/content/plano-{norma}.json").read_text(encoding="utf-8")
         )
