@@ -1,7 +1,7 @@
 {
  "gerado_por": "scripts/exportar_plano_demo.py",
- "commit_origem": "b8ea695",
- "gerado_em": "2026-11-23",
+ "commit_origem": "bb39444",
+ "gerado_em": "2026-12-12",
  "aviso": "Estimativa com base nas premissas listadas, não constitui parecer jurídico.",
  "norma": {
   "titulo": "REN ANEEL 1.174/2026",
@@ -210,7 +210,7 @@
     "data": "2026-11-04",
     "demais": true,
     "outro_agente": false,
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "alvos_a_confirmar": []
    }
   ],
@@ -991,7 +991,7 @@
    "id": "0b3bd6ad5b32c8bd",
    "titulo": "O valor correspondente ao faturamento dos meses que faltam para o prazo regular de…",
    "titulo_origem": "regra",
-   "titulo_completo": "O valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+   "titulo_completo": "O valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
    "sujeito_implicito": true,
    "titulo_curto": "Calcular faturamento migração antecipada",
    "evite": null,
@@ -1002,7 +1002,7 @@
    "unidade": "u0029",
    "principal": "u0027",
    "detalhe": true,
-   "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+   "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
    "situacao": "depois",
    "marco": {
     "tipo": "adequacao",
@@ -2739,7 +2739,7 @@
    "titulo_curto": null,
    "evite": null,
    "recomendacoes": [],
-   "contexto": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade. ...................",
+   "contexto": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade.",
    "tema": "capítulo_ii_1",
    "motivo_tema": "Capítulo da norma",
    "unidade": "u0129",
@@ -3690,7 +3690,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -3796,7 +3796,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -3888,7 +3888,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -3956,7 +3956,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4024,7 +4024,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4116,7 +4116,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4196,7 +4196,7 @@
    "id": "6a16e3400ab43199",
    "titulo": "Observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de…",
    "titulo_origem": "regra",
-   "titulo_completo": "Observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização. .........................................................................\"(NR)",
+   "titulo_completo": "Observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização.",
    "sujeito_implicito": false,
    "titulo_curto": "Cumprir prazos previstos no procedimento",
    "evite": {
@@ -4215,13 +4215,13 @@
    "unidade": "u0018",
    "principal": "u0018",
    "detalhe": false,
-   "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização. .........................................................................\"(NR)",
+   "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização.",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4319,7 +4319,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4416,7 +4416,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4527,7 +4527,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4623,7 +4623,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4728,7 +4728,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4814,13 +4814,13 @@
    "unidade": "u0050",
    "principal": "u0050",
    "detalhe": false,
-   "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\" .........................................................................",
+   "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\"",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -4912,7 +4912,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5002,13 +5002,13 @@
    "unidade": "u0120",
    "principal": "u0120",
    "detalhe": false,
-   "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas; .........................................................................",
+   "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas;",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5098,13 +5098,13 @@
    "unidade": "u0121",
    "principal": "u0121",
    "detalhe": false,
-   "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI; .........................................................................",
+   "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI;",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5200,7 +5200,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5267,7 +5267,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5363,7 +5363,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
     "candidatos": null
    },
@@ -5462,7 +5462,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
     "candidatos": null
    },
@@ -5556,7 +5556,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
     "candidatos": null
    },
@@ -5650,7 +5650,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (342-A); a confirmar",
     "candidatos": null
    },
@@ -5740,7 +5740,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5830,7 +5830,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -5925,7 +5925,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6015,7 +6015,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6109,7 +6109,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (655-Y); a confirmar",
     "candidatos": null
    },
@@ -6201,7 +6201,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": "artigo da REN 1.000 inferido pela posição no texto (655-Y); a confirmar",
     "candidatos": null
    },
@@ -6291,7 +6291,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6395,7 +6395,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6497,7 +6497,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6574,7 +6574,7 @@
    "id": "728895c11bbe26d8",
    "titulo": "Enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF,…",
    "titulo_origem": "regra",
-   "titulo_completo": "Enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores. .........................................................................\" (NR)",
+   "titulo_completo": "Enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores.",
    "sujeito_implicito": false,
    "titulo_curto": "Comunicar composição societária trimestralmente",
    "evite": {
@@ -6588,13 +6588,13 @@
    "unidade": "u0258",
    "principal": "u0258",
    "detalhe": false,
-   "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores. .........................................................................\" (NR)",
+   "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores.",
    "situacao": "sem_prazo",
    "marco": {
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6699,7 +6699,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6789,7 +6789,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6886,7 +6886,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -6981,7 +6981,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7073,7 +7073,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7174,7 +7174,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7264,7 +7264,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7366,7 +7366,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7468,7 +7468,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7570,7 +7570,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7660,7 +7660,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -7750,7 +7750,7 @@
     "tipo": "em_vigor",
     "data": "2026-11-04",
     "dispositivo": "Art. 18, III",
-    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+    "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
     "nota": null,
     "candidatos": null
    },
@@ -8077,7 +8077,7 @@
    "rotulo": "Dever de outro agente (não é da distribuidora)",
    "sujeito": "O consumidor livre ou especial",
    "unidade": "u0124",
-   "trecho": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade. .........................................................................",
+   "trecho": "\"Art. 170. O consumidor livre ou especial deve formalizar junto à distribuidora, com antecedência mínima de 5 anos, seu interesse em adquirir energia elétrica da distribuidora para cobertura das necessidades de energia e potência das unidades consumidoras de sua responsabilidade.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 170"
   },
@@ -8167,7 +8167,7 @@
    "rotulo": "Faculdade (pode, não deve)",
    "sujeito": "Os créditos de energia",
    "unidade": "u0180",
-   "trecho": "III - migração para o Ambiente de Contratação Livre - ACL. .........................................................................\" (NR)",
+   "trecho": "III - migração para o Ambiente de Contratação Livre - ACL.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 655-M, inciso III"
   },
@@ -8337,7 +8337,7 @@
    "rotulo": "Faculdade (pode, não deve)",
    "sujeito": "o contrato original",
    "unidade": "u0264",
-   "trecho": "§ 1º Desde que anuído previamente pela ANEEL e não envolva compartilhamento entre distribuidora e comercializadora, inclusive outro agente que atue no varejo, o contrato original poderá ser prorrogado mediante requerimento protocolado pelas interessadas em data anterior ao término de sua vigência, no qual demonstrem inequivocamente a vantagem operacional, econômica e financeira da prorrogação para os Agentes contratantes, sendo que a ANEEL poderá condicionar a prorrogação à aceitação de novas regras acerca da matéria. .........................................................................\" (NR)",
+   "trecho": "§ 1º Desde que anuído previamente pela ANEEL e não envolva compartilhamento entre distribuidora e comercializadora, inclusive outro agente que atue no varejo, o contrato original poderá ser prorrogado mediante requerimento protocolado pelas interessadas em data anterior ao término de sua vigência, no qual demonstrem inequivocamente a vantagem operacional, econômica e financeira da prorrogação para os Agentes contratantes, sendo que a ANEEL poderá condicionar a prorrogação à aceitação de novas regras acerca da matéria.",
    "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
    "dispositivo": "Art. 16, § 1º"
   },
@@ -10208,12 +10208,12 @@
    "dispositivo": "Art. 18, inciso II"
   },
   {
-   "id": "sd-cdd15fb36d78",
+   "id": "sd-1942c4f42e75",
    "natureza": "sem_dever_identificado",
    "rotulo": "Sem dever identificado",
    "sujeito": "",
    "unidade": "u0366",
-   "trecho": "III - na data de sua publicação, quanto aos demais dispositivos. SANDOVAL DE ARAÚJO FEITOSA NETO",
+   "trecho": "III - na data de sua publicação, quanto aos demais dispositivos.",
    "motivo": "sem dever identificado",
    "dispositivo": "Art. 18, inciso III"
   }
@@ -10990,7 +10990,7 @@
     },
     {
      "dispositivo": "Art. 142, inciso IV, alínea b",
-     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
      "itens": [
       "0b3bd6ad5b32c8bd"
      ],
@@ -11211,7 +11211,7 @@
     },
     {
      "dispositivo": "Art. 160, § 4º, inciso II",
-     "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\" .........................................................................",
+     "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\"",
      "itens": [
       "8174eb909c2b034a"
      ],
@@ -11237,7 +11237,7 @@
     },
     {
      "dispositivo": "Art. 168, inciso I",
-     "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas; .........................................................................",
+     "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas;",
      "itens": [
       "256d3b52eb869bf7"
      ],
@@ -11250,7 +11250,7 @@
     },
     {
      "dispositivo": "Art. 168, inciso III",
-     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI; .........................................................................",
+     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI;",
      "itens": [
       "feb344531c216efe"
      ],
@@ -11536,7 +11536,7 @@
    "referencias": [
     {
      "dispositivo": "Art. 142, inciso IV, alínea b",
-     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração. .........................................................................\"",
+     "trecho": "b) em caso de migração na modalidade antecipada, o valor correspondente ao faturamento dos meses que faltam para o prazo regular de migração deve ser calculado considerando a média dos 12 últimos consumos de energia elétrica disponíveis anteriores ao encerramento e a tarifa de energia e a bandeira tarifária vigentes por ocasião da migração.",
      "itens": [
       "0b3bd6ad5b32c8bd"
      ],
@@ -11601,7 +11601,7 @@
     },
     {
      "dispositivo": "Art. 168, inciso I",
-     "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas; .........................................................................",
+     "trecho": "I - a distribuidora, em substituição à suspensão do fornecimento, fica autorizada a efetuar o faturamento e a cobrança mensal de energia elétrica para ressarcimento das repercussões financeiras incorridas;",
      "itens": [
       "256d3b52eb869bf7"
      ],
@@ -11614,7 +11614,7 @@
     },
     {
      "dispositivo": "Art. 168, inciso III",
-     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI; .........................................................................",
+     "trecho": "III - o pagamento do valor do inciso II é devido enquanto presentes as condições de aplicação dispostas no caput, observado o inciso VI;",
      "itens": [
       "feb344531c216efe"
      ],
@@ -12367,7 +12367,7 @@
     },
     {
      "dispositivo": "Art. 96-A, § 1º",
-     "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização. .........................................................................\"(NR)",
+     "trecho": "§ 1º A distribuidora deve observar os prazos dispostos no art. 166-A e no Submódulo 1.8 dos Procedimentos de Comercialização.",
      "itens": [
       "6a16e3400ab43199"
      ],
@@ -12380,7 +12380,7 @@
     },
     {
      "dispositivo": "Art. 4º",
-     "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores. .........................................................................\" (NR)",
+     "trecho": "\"Art. 4º O concessionário, permissionário ou autorizado de energia elétrica deverá enviar à Superintendência de Fiscalização Econômica, Financeira e de Mercado - SFF, da ANEEL, na concretização da operação de transferência acionária e periodicamente, no último dia de cada trimestre civil, informação atualizada relativa à respectiva composição societária; identificado o grupo de controle e explicitando todas as participações societárias diretas e indiretas dos respectivos controladores.",
      "itens": [
       "728895c11bbe26d8"
      ],
@@ -12471,7 +12471,7 @@
    "referencias": [
     {
      "dispositivo": "Art. 160, § 4º, inciso II",
-     "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\" .........................................................................",
+     "trecho": "II - do grupo B, atendido por sistema subterrâneo de distribuição e que tenha o direito de optar pela mudança para o subgrupo AS do grupo A, que previamente à formalização da opção de migração para o ACL deve alterar para o subgrupo AS.\"",
      "itens": [
       "8174eb909c2b034a"
      ],

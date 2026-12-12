@@ -19,7 +19,7 @@ from .db import digest
 from .evidence import verify
 from .enquadramento import chave as chave_texto
 from .enquadramento import infracoes_validas
-from .normalizacao import espacos
+from .normalizacao import espacos, sem_pontilhado
 
 DATA = Path(__file__).parent / "data"
 TEMAS = DATA / "plano_temas.json"
@@ -742,7 +742,7 @@ def montar(
                 "rotulo": NOMES_NATUREZA[nat],
                 "sujeito": espacos(row.get("subject", "")),
                 "unidade": unidade["id"] if unidade else None,
-                "trecho": espacos(ancora["quote"]) if ancora else None,
+                "trecho": sem_pontilhado(espacos(ancora["quote"])) if ancora else None,
                 "motivo": "Não é dever da distribuidora: não entra na contagem nem no cálculo de multa.",
                 **({"condicao": condicao, "rotulo": condicao["texto"],
                     "motivo": "Dever da distribuidora apenas se exercer a faculdade do caput; fora da exposição principal."}
@@ -765,6 +765,7 @@ def montar(
                 titulo = (
                     contextual if len(contextual) <= 88 else contextual[:85].rsplit(" ", 1)[0] + "…"
                 )
+        titulo, completo = sem_pontilhado(titulo), sem_pontilhado(completo)
         pedacos = [espacos(row.get("action", ""))] + [
             espacos(e.get("quote", "")) for e in row.get("evidence", [])
         ]
@@ -799,7 +800,7 @@ def montar(
             "evite": (evite or {}).get(item["chave"]),
             # Ações específicas sugeridas pela IA para ESTE dispositivo (validadas: citam o próprio texto).
             "recomendacoes": (recomendacoes or {}).get(item["chave"], []),
-            "contexto": caput_do_dispositivo(unidade, by_id)[:300],  # caput do inciso/parágrafo, para o leitor e a IA
+            "contexto": sem_pontilhado(caput_do_dispositivo(unidade, by_id)[:300]),  # caput do inciso/parágrafo, para o leitor e a IA
             "tema": tema,
             "motivo_tema": motivo_tema,
             "unidade": unidade["id"] if unidade else None,
@@ -807,7 +808,7 @@ def montar(
             # contam por principal ("N obrigações vencidas · M itens de detalhe").
             "principal": _principal(unidade, by_id),
             "detalhe": bool(unidade and unidade["kind"] == "letter" and unidade.get("parent")),
-            "trecho": espacos(ancora["quote"]) if ancora else None,
+            "trecho": sem_pontilhado(espacos(ancora["quote"])) if ancora else None,
             "situacao": situacao(item),
             # Marco da transição lido da própria norma (vigencia.py): adequação, vigência diferida, em vigor.
             "marco": _marco_do_dever(row),
