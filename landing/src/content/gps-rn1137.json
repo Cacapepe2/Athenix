@@ -1,0 +1,4829 @@
+{
+ "norma": "rn1137",
+ "gerado_em": "2026-12-12T11:19:07-03:00",
+ "modelo": "gpt-5-mini",
+ "rotulo": "Sugestão da IA, aguarda revisão humana",
+ "deveres": {
+  "002a92c57c58b27b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sistema o número total de unidades consumidoras afetadas",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Divulgar esse número total de unidades consumidoras afetadas aos consumidores",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar evidência da divulgação com data e hora",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não disponibilizar aos consumidores o número total de unidades afetadas",
+    "divulgar número incorreto sem verificação",
+    "não registrar evidências da divulgação"
+   ],
+   "provas": [
+    "Registro do número publicado aos consumidores com data e hora",
+    "Logs de sistema com contagem de unidades afetadas",
+    "Registro de atendimentos e comunicações externas sobre o número de unidades afetadas"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar aos consumidores o número total de unidades consumidoras afetadas por interrupções.",
+    "dispositivo": "item 23-C",
+    "conferido": true
+   }
+  },
+  "002b589ec9ac2f4f": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Separar dados e despesas por cedente, identificando a proporção de cada um",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Calcular e registrar a proporcionalidade na Cessão Emergencial e verificar individualidade das concessões",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Apresentar informações separadas por cedente no relatório e anexar cálculos e documentos",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não apresentar 'informações separadas por cedente' nem resguardar a 'proporcionalidade na Cessão Emergencial' e a 'individualidade das concessões'",
+    "Deixar de enviar relatório às áreas de fiscalização da ANEEL em até 60 dias após o fim da situação emergencial"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "informações separadas por cedente, resguardando a respectiva proporcionalidade na Cessão Emergencial e a individualidade das concessões",
+    "dispositivo": "item 132, alínea h",
+    "conferido": true
+   }
+  },
+  "03038d3317d5920c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se o número total está apresentado por tempo de interrupção no sítio eletrônico",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Identificar lacunas na apresentação por tempo de interrupção e solicitar definição das faixas às áreas competentes",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não apresentar o número total de unidades consumidoras afetadas por tempo de interrupção"
+   ],
+   "provas": [
+    "sem base no texto: confirmar com o regulatório"
+   ],
+   "ancora": {
+    "trecho": "o número total de unidades consumidoras afetadas deve ser apresentado por tempo de interrupção",
+    "dispositivo": "item 106",
+    "conferido": true
+   }
+  },
+  "046ed88cf4374559": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir responsáveis para iniciar desenvolvimento dos planos de ação por nível",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Definir responsabilidades e procedimentos específicos para cada nível de contingência",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir os planos de ação no plano de contingência e registrar versão datada",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não desenvolver planos de ação específicos para cada nível de contingência",
+    "Omitir responsabilidades e procedimentos a serem seguidos para cada nível"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Desenvolver planos de ação específicos para cada nível de contingência, incluindo as responsabilidades e os procedimentos a serem seguidos;",
+    "dispositivo": "item 144, alínea c",
+    "conferido": true
+   }
+  },
+  "0471327d7eda3834": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Publicar no sítio eletrônico o Plano de Contingência em área pública",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Disponibilizar versão impressa do plano nos postos de atendimento presencial",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Verificar e adequar linguagem para ficar clara e acessível ao público",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar e documentar qualquer indisponibilidade de canais com início, fim e causa",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "não publicar o Plano de Contingência no sítio eletrônico",
+    "não disponibilizar o plano nos postos de atendimento presencial",
+    "divulgar o plano com linguagem inadequada ou obscura"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar em sítio eletrônico e nos postos de atendimento presencial, com uso de linguagem clara e adequada, o seu Plano de Contingência.",
+    "dispositivo": "item 23-J",
+    "conferido": true
+   }
+  },
+  "04807cfc5d8b19fd": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio eletrônico se o status da ocorrência está sinalizado e capturar tela",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir no registro operacional se o status publicado corresponde ao status real da ocorrência",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Informar ao TI/Sistemas qualquer divergência ou indisponibilidade na sinalização publicada",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Omitir a sinalização do status da ocorrência (Em preparação/Em Deslocamento/Em Execução)",
+    "Publicar status incorreto que não corresponda à situação operacional",
+    "Deixar de atualizar o status no sítio eletrônico conforme exigido no caput"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "e) Sinalização do status da ocorrência aberta (Em preparação/Em Deslocamento/Em Execução);",
+    "dispositivo": "item 107, alínea e",
+    "conferido": true
+   }
+  },
+  "059e791026821b38": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar relatórios recentes de simulações e identificar itens de melhoria",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Priorizar e planejar ações corretivas para implementar melhorias detectadas em simulações e casos reais",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Acompanhar implementação das melhorias e avaliar impactos na efetividade do plano",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não realizar avaliações regulares do plano de contingência",
+    "Não implementar melhorias com base em simulações, testes ou experiências reais",
+    "Ignorar resultados que indiquem necessidade de aperfeiçoamento do plano"
+   ],
+   "provas": [
+    "Relatório das simulações ou testes, com participantes e data",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Realizar avaliações regulares do plano de contingência e implementar melhorias",
+    "dispositivo": "item 144, alínea h",
+    "conferido": true
+   }
+  },
+  "084c9e1b8f25feff": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Avaliar o impacto do tempo de cessão no atendimento aos consumidores da cedente.",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Ajustar escala ou solicitar reforço se a cessão comprometer significativamente o atendimento.",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar a análise de impacto e decisões em ordens de serviço ou comunicações formais.",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Permitir cessões que comprometam significativamente o atendimento aos consumidores da cedente.",
+    "Não avaliar o impacto do tempo de cessão sobre os serviços ao consumidor.",
+    "Não registrar decisões e medidas mitigadoras relativas ao tempo de cessão."
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras",
+    "Relatórios de impacto operacional e escalas de trabalho",
+    "Registros das medidas adotadas para mitigar impacto no atendimento"
+   ],
+   "ancora": {
+    "trecho": "O tempo de cessão das equipes não pode comprometer significativamente o atendimento aos consumidores da distribuidora cedente.",
+    "dispositivo": "item 137",
+    "conferido": true
+   }
+  },
+  "085a6edc407f11ca": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar que o plano prevê cumprimento das obrigações legais e regulamentares",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Realizar verificação regulatória do plano para identificar lacunas de conformidade",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar evidências de conformidade e aprovação regulatória no histórico do plano",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Descumprir obrigações legais e regulamentares previstas no princípio de responsabilidade",
+    "Falta de verificação regulatória e registro de conformidade"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "cumprir com as obrigações legais e regulamentares;",
+    "dispositivo": "item 142, alínea c",
+    "conferido": true
+   }
+  },
+  "091a033ee197530b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Notificar a equipe de campo para confirmar a delimitação geográfica afetada",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear e registrar no sistema as ruas, bairros e limites da área afetada",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar a comunicação aos consumidores com a delimitação geográfica confirmada",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Arquivar protocolo de envio com data, hora e número como evidência",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Deixar de informar a delimitação geográfica da interrupção",
+    "Informar área de forma genérica sem delimitação geográfica da interrupção"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "Área Afetada: delimitação geográfica da interrupção;",
+    "dispositivo": "item 109, alínea b",
+    "conferido": true
+   }
+  },
+  "09960ed39dc51125": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar versão, data de aprovação e assinaturas no documento do plano de contingência",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar ou atualizar metadados do documento (versão, data, aprovador e assinaturas) no controle documental",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Obter assinaturas dos responsáveis técnicos faltantes e anexar comprovação ao documento",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Disponibilizar cópia assinada para fiscalização e guardar histórico de revisões",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Ausência de versão, data de aprovação, identificação ou assinatura no plano de contingência",
+    "Não manter histórico de revisões e aprovação disponível para fiscalização"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "O plano de contingência deve possuir versão do documento, data de aprovação",
+    "dispositivo": "item 148",
+    "conferido": true
+   }
+  },
+  "09fc14322d39e994": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Somar compensações quando houver mais de uma violação no mesmo mês e preparar créditos correspondentes",
+     "area": "Comercial/Faturamento"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar memória de cálculo das compensações e comprovantes de crédito aplicados",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "realizar compensação por DICRI ou DISE em prejuízo de compensações por DIC, FIC e DMIC",
+    "não somar compensações quando houver mais de uma violação do DISE ou DICRI no mesmo mês"
+   ],
+   "provas": [
+    "Memória de cálculo das compensações e crédito ao consumidor"
+   ],
+   "ancora": {
+    "trecho": "a compensação deve ser realizada sem prejuízo das compensações por violação dos indicadores DIC, FIC e DMIC",
+    "dispositivo": "item 227, alínea d",
+    "conferido": true
+   }
+  },
+  "0a7ca3ffa419b877": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar existência e localização do dossiê individualizado na sede e identificar responsável",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Reunir documentos comprobatórios que evidenciem a neutralidade de custos e despesas reembolsados à cedente",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Organizar dossiê com índice e controle de acesso para facilitar requisições da fiscalização",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Arquivar e manter dossiê por até cinco anos após fim do evento emergencial",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de manter dossiê individualizado na sede conforme exigido",
+    "Não apresentar documentos que evidenciem a neutralidade de custos e despesas reembolsados",
+    "Impedir ou dificultar requisições da fiscalização por até cinco anos após o evento"
+   ],
+   "provas": [
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data",
+    "Dossiê contendo documentos comprobatórios organizados e assinados pelo responsável"
+   ],
+   "ancora": {
+    "trecho": "deverá manter dossiê individualizado em sua sede contendo os documentos comprobatórios",
+    "dispositivo": "Art. 19, inciso XIII, alínea b",
+    "conferido": true
+   }
+  },
+  "0b9113f77a4351b1": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar o cadastro de unidades com equipamentos de autonomia limitada e contatos de emergência",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar cadastro com identificação de serviços essenciais e equipamentos de sobrevida conforme registros",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Definir e documentar protocolos de comunicação e atendimento emergencial para mitigar efeitos de interrupções",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Coordenar atendimento emergencial com Operação para priorizar restabelecimento a unidades essenciais",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não possuir medidas para unidades cadastradas como usuários de autonomia limitada",
+    "Não manter cadastro ou comunicação adequados para unidades que prestam serviço essencial",
+    "Não dispor de atendimento emergencial para mitigar efeitos das interrupções"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Possuir medidas relacionadas ao tratamento para unidades consumidoras cadastradas como usuários de equipamentos de autonomia limitada (sobrevida)",
+    "dispositivo": "item 144, alínea i",
+    "conferido": true
+   }
+  },
+  "0c957f4631794730": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Realizar simulação breve com equipe operacional para testar resposta a contingência",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Programar treinamentos periódicos e simulações para preparar as equipes",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar relatório das simulações com participantes e data para validar lições aprendidas",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "deixar de realizar treinamentos periódicos e simulações para preparar as equipes",
+    "não registrar relatório das simulações com participantes e data"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Relatório das simulações ou testes, com participantes e data",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Realizar treinamentos periódicos e simulações para preparar as equipes para situações de contingência",
+    "dispositivo": "item 143, alínea f",
+    "conferido": true
+   }
+  },
+  "0eb8c29f185ec200": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe responsável para analisar alertas meteorológicos e decidir ajustes imediatos no plano",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear cenários e atualizar estratégias do plano conforme circunstâncias específicas de cada evento",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar decisões de ajuste e comunicar alterações às áreas envolvidas",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Revisar versões do plano e registrar histórico de mudanças aprovadas",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não garantir a capacidade de adaptação frente às mudanças nas condições climáticas e operacionais",
+    "não ajustar as estratégias conforme as circunstâncias específicas de cada evento"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "garantir a capacidade de adaptação frente às mudanças nas condições climáticas e operacionais",
+    "dispositivo": "item 142, alínea f",
+    "conferido": true
+   }
+  },
+  "11f1b97f51197a40": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar a versão vigente do plano, data e disponibilidade aos colaboradores",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar número da versão e data no documento quando houver alteração reconhecida",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar assinatura do responsável na versão atualizada e arquivar histórico de revisões",
+     "area": "Jurídico"
+    },
+    {
+     "n": 4,
+     "acao": "Publicar a versão atualizada nos canais internos e notificar colaboradores sobre a mudança",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Manter documentação do plano desatualizada ou indisponível aos colaboradores",
+    "Não registrar data, número da versão ou assinatura do responsável",
+    "Ausentar histórico de revisões do documento"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Manter a documentação do plano de contingência atualizada e disponível para todos os colaboradores",
+    "dispositivo": "item 144, alínea g",
+    "conferido": true
+   }
+  },
+  "12c8dc53c25f41a2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear contratos com unidades consumidoras com CCD e distribuidoras conectadas ao sistema",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Negociar ou atualizar cláusulas contratuais para estabelecer compensações por ponto de conexão conforme o Módulo",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar contratos assinados e comunicações com prestadores, ordens de serviço e outras distribuidoras",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "não estabelecer nas cláusulas contratuais as compensações por ponto de conexão",
+    "não obedecer aos critérios do Módulo ao definir compensações contratuais"
+   ],
+   "provas": [
+    "Memória de cálculo das compensações e crédito ao consumidor",
+    "Contrato ou instrumento assinado",
+    "Registro de indisponibilidade de sistemas e canais (início, fim, causa) e comunicações com prestadores"
+   ],
+   "ancora": {
+    "trecho": "as compensações associadas às violações dos limites de continuidade DIC, FIC, DMIC, DICRI e DISE por ponto de conexão",
+    "dispositivo": "item 226",
+    "conferido": true
+   }
+  },
+  "145e90e0d6e92fa1": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio eletrônico a quantidade de unidades consumidoras interrompidas e capturar tela",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Confrontar o número publicado com registros operacionais e documentar qualquer diferença",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar relatório operacional com o total da área de atuação e arquivar evidências",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não informar a quantidade de unidades consumidoras interrompidas da ocorrência aberta",
+    "Divulgar total da área de atuação diferente do registrado operacionalmente",
+    "Não atualizar a informação no sítio eletrônico conforme exigido no caput"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "f) Quantidade de unidades consumidoras interrompidas da ocorrência aberta e o total da área de atuação;",
+    "dispositivo": "item 107, alínea f",
+    "conferido": true
+   }
+  },
+  "151282e71a2cdaf5": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Agendar reunião para mapear colaboradores envolvidos e necessidades de treinamento",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Desenvolver e implementar programas de treinamento e capacitação contínuos para esses colaboradores",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar participações, conteúdos e versões datadas dos programas de treinamento",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não implementar programas de treinamento e capacitação contínuos para os colaboradores envolvidos",
+    "Deixar de registrar versões datadas dos programas e procedimentos"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Implementar programas de treinamento e capacitação contínuos para todos os colaboradores envolvidos na execução do plano de contingência;",
+    "dispositivo": "item 144, alínea e",
+    "conferido": true
+   }
+  },
+  "1895f0f6fbc68d32": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir representantes de departamentos para alinhar colaboração em contingência",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Estabelecer diretrizes de colaboração e fluxos de informação entre diferentes departamentos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir diretrizes interdepartamentais no plano e registrar versão datada com histórico de revisões",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não estabelecer diretrizes para a colaboração entre diferentes departamentos e áreas da empresa",
+    "Deixar de registrar versões datadas dos planos e procedimentos com histórico de mudanças"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Estabelecer diretrizes para a colaboração entre diferentes departamentos e áreas da empresa durante situações de contingência;",
+    "dispositivo": "item 143, alínea i",
+    "conferido": true
+   }
+  },
+  "189be3218a0cbccf": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear todas as outras despesas realizadas na operação emergencial",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Reunir comprovantes, notas e contratos correspondentes a essas outras despesas",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Detalhar cada despesa no relatório, incluindo justificativa operacional e valores envolvidos",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 4,
+     "acao": "Arquivar toda documentação comprobatória junto ao relatório para envio às áreas de fiscalização",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Deixar de apresentar 'documentação comprobatória' das outras despesas",
+    "Não fazer a 'discriminação detalhada de outras despesas realizadas na operação emergencial'"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "documentação comprobatória e discriminação detalhada de outras despesas realizadas na operação emergencial",
+    "dispositivo": "item 132, alínea f",
+    "conferido": true
+   }
+  },
+  "1b3991405c9d043c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Consolidar os dados das despesas e custos incorridos relativos à Cessão Emergencial",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Elaborar relatório contendo discriminação das despesas e outras informações pertinentes",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Enviar o relatório às áreas de fiscalização da ANEEL e guardar comprovantes de envio",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não enviar relatório às áreas de fiscalização da ANEEL",
+    "omitir discriminação das despesas ou custos incorridos relativos à Cessão Emergencial",
+    "não manter protocolos ou comprovantes de envio das comunicações"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "enviar às áreas de fiscalização da ANEEL relatório contendo discriminação das despesas ou custos incorridos a serem reembolsados à cedente",
+    "dispositivo": "item 23-A",
+    "conferido": true
+   }
+  },
+  "1c9deb8e873af795": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar interrupções em Situação de Emergência que possam superar o limite do DISE e listar consumidores média/baixa tensão",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Calcular compensação individual para cada interrupção que superar o limite do indicador DISE",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar memória de cálculo e encaminhar para Comercial/Faturamento efetuar os créditos",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "deixar de efetuar compensação ao consumidor ou central geradora de média ou baixa tensão",
+    "não calcular compensação para cada interrupção que superar o limite do DISE"
+   ],
+   "provas": [
+    "Memória de cálculo das compensações e crédito ao consumidor",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "deve efetuar uma compensação ao consumidor ou central geradora de média ou baixa tensão",
+    "dispositivo": "item 220-A",
+    "conferido": true
+   }
+  },
+  "1fe6934a9f4b19be": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar os canais oficiais e contatos do Poder Público para notificação de eventos críticos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Notificar imediatamente o Poder Público após identificar um evento crítico via canais oficiais previamente estabelecidos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolos, data, hora e interlocutor das notificações e manter as evidências correspondentes",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de notificar o Poder Público imediatamente após identificação de um evento crítico",
+    "Utilizar canais não oficiais em vez dos canais de comunicação oficiais previamente estabelecidos",
+    "Não registrar protocolos, data, hora ou interlocutor das notificações ao Poder Público"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "notificar o Poder Público imediatamente após a identificação de um evento crítico",
+    "dispositivo": "item 23-L",
+    "conferido": true
+   }
+  },
+  "2095e3040e47b7fe": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar que a data e hora de início de cada ocorrência estão publicadas no sítio eletrônico",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar e preservar os timestamps de início das ocorrências para comprovação e auditoria",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Garantir que a publicação dos timestamps seja atualizada a cada 30 minutos conforme caput",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não informar a data e hora de início da ocorrência aberta",
+    "divulgar timestamps incorretos ou sem registro de origem"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "Data e hora de início da ocorrência aberta;",
+    "dispositivo": "item 107, alínea c",
+    "conferido": true
+   }
+  },
+  "2bc3aa12a7581a25": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar disponibilidade de equipes e confirmar procedimentos de mobilização mesmo em feriados e dias não úteis",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Acionar equipes e recursos adicionais conforme o procedimento definido para o nível de contingência",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "deixar de definir procedimentos para a mobilização de equipes e recursos adicionais",
+    "não garantir a atuação mesmo em feriados e dias não úteis"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "garantindo a atuação mesmo em feriados e dias não úteis",
+    "dispositivo": "item 143, alínea c",
+    "conferido": true
+   }
+  },
+  "2bde82f330f7a375": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Levantar o número de substituições realizadas por conjunto elétrico e espécies adotadas",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Consolidar dados do programa de substituição de espécies e preparar inclusão no relatório anual",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Checar conformidade das espécies plantadas com planos municipais de arborização",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não incluir dados sobre o número de substituições por conjunto elétrico",
+    "Substituir árvores sem registrar espécies mais apropriadas conforme o programa"
+   ],
+   "provas": [
+    "Registros do programa de substituição com números de substituições por conjunto elétrico"
+   ],
+   "ancora": {
+    "trecho": "incluir dados sobre o número de substituição de árvores inadequadas por espécies mais apropriadas por conjunto elétrico;",
+    "dispositivo": "item 101, alínea e",
+    "conferido": true
+   }
+  },
+  "2be47277983ff641": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe de Regulação e RH para colher justificativas formais da opção pela cessão de pessoal",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Consolidar por escrito as razões apresentadas, ligando-as aos critérios operacionais e de disponibilidade",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Anexar contratos, ordens de serviço e comunicações que comprovem a opção pela utilização de recursos terceirizados",
+     "area": "Jurídico"
+    },
+    {
+     "n": 4,
+     "acao": "Incluir o conjunto de razões no relatório a ser enviado às áreas de fiscalização da ANEEL",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não justificar a opção pela utilização de recursos humanos de outras empresas",
+    "Não relacionar contratos ou comunicações que comprovem a decisão"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "apresentação das razões da opção pela utilização de recursos humanos pertencentes a outras empresas;",
+    "dispositivo": "item 132, alínea i",
+    "conferido": true
+   }
+  },
+  "2cab65c1fc58df50": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Publicar no sítio eletrônico as informações atuais sobre ocorrências abertas",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar qualquer indisponibilidade do site e abrir chamado ao fornecedor quando necessário",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Manter protocolos de envio e recebimento das comunicações relacionadas às ocorrências",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "não disponibilizar em sítio eletrônico informações relacionadas às ocorrências abertas",
+    "não registrar indisponibilidade de sistemas e canais",
+    "não manter protocolos de envio e recebimento das comunicações"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar em sítio eletrônico informações relacionadas às ocorrências abertas.",
+    "dispositivo": "item 23-D",
+    "conferido": true
+   }
+  },
+  "2d90cfedd6fa12bb": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar as disposições do Módulo 4 do PRODIST aplicáveis a atendimento",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Aplicar as disposições do Módulo 4 nas rotinas de tratamento de interrupções emergenciais",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar como as disposições do Módulo 4 foram observadas em cada incidente emergencial",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não observar as disposições relacionadas ao atendimento previstas no Módulo 4 do PRODIST"
+   ],
+   "provas": [
+    "Registro de procedimentos adotados conforme Módulo 4 do PRODIST",
+    "Relatórios de incidentes indicando aplicação das disposições do Módulo 4"
+   ],
+   "ancora": {
+    "trecho": "deve observar as disposições relacionadas ao atendimento previstas no Módulo 4 do PRODIST.",
+    "dispositivo": "Art. 371-A, § 6º",
+    "conferido": true
+   }
+  },
+  "305699368059edf8": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar se os planos vigentes na data da Resolução foram publicados no sítio eletrônico",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar captura de publicação e verificar conformidade com disposições legais aplicáveis",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Corrigir e publicar imediatamente qualquer plano vigente não disponibilizado, mantendo registro da ação",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não publicar no sítio eletrônico os planos de contingência vigentes na data da Resolução",
+    "Publicar sem respeitar disposições legais aplicáveis",
+    "Não manter registro da publicação disponível"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Registro de indisponibilidade de sistemas e canais, com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "Os planos de contingência em vigor na data desta Resolução devem ser publicados em seu sítio eletrônico na Internet",
+    "dispositivo": "Art. 13, Parágrafo único",
+    "conferido": true
+   }
+  },
+  "33074e8a1fe3ae59": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se a página com indicadores está publicada no sítio eletrônico e com data visível",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Consolidar os indicadores de continuidade do fornecimento para publicação conforme apuração disponível",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar cópias datadas das publicações e manter retenção conforme o dever exige",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Deixar de informar e manter, por até cinco anos, a qualidade na prestação do serviço de distribuição",
+    "Não permitir a avaliação do percentual de cumprimento dos limites de conjuntos elétricos",
+    "Omitir o valor global da distribuidora na informação publicada"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "informar e manter, por até cinco anos, em seu sítio eletrônico, a qualidade na prestação do serviço",
+    "dispositivo": "item 23-G",
+    "conferido": true
+   }
+  },
+  "33981a4c29c4c4db": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Solicitar currículos e certificados das equipes que serão cedidas.",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Validar experiência e capacitação com supervisores técnicos da distribuidora cedente.",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar aprovação ou rejeição das equipes em ordens de serviço ou posição contratual.",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Aceitar equipes sem capacitação e experiência compatíveis com as atividades.",
+    "Não verificar documentos que comprovem capacitação e experiência das equipes cedidas.",
+    "Alocar equipes não compatíveis com as atividades da distribuidora cedente."
+   ],
+   "provas": [
+    "Currículos e certificados de capacitação das equipes cedidas",
+    "Relatórios de validação técnica assinados por supervisores",
+    "Ordens de serviço ou contratos contendo aprovação das equipes"
+   ],
+   "ancora": {
+    "trecho": "As equipes cedidas devem possuir capacitação e experiência compatíveis com as atividades a serem desenvolvidas na distribuidora cedente.",
+    "dispositivo": "item 135",
+    "conferido": true
+   }
+  },
+  "36d97e25c9c45652": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar disponibilidade da API e existência de logs de extração pela ANEEL",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Validar conformidade da solução tecnológica com a instrução técnica da ANEEL e critérios de segurança",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar evidências de disponibilidade, integridade e procedimentos de extração de dados",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar uma API ou outra solução tecnológica segura conforme instrução técnica da ANEEL",
+    "Descumprir observância aos critérios de segurança cibernética, disponibilidade e integridade de sistemas",
+    "Impedir que a ANEEL extraia os dados de interrupção diretamente da fonte"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar uma API (Application Programming Interface) ou outra solução tecnológica segura, conforme instrução técnica emitida pela ANEEL,",
+    "dispositivo": "item 113",
+    "conferido": true
+   }
+  },
+  "3a5135b149a7617f": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Publicar no sítio eletrônico a versão mais atualizada do Relatório Anual de Gestão do Manejo Vegetal",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Disponibilizar cópia impressa do relatório nos postos de atendimento presencial",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Confirmar que a versão publicada é a mais atualizada antes da divulgação",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar eventual indisponibilidade de canais com início, fim, causa e chamado aberto",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "não publicar a versão mais atualizada do Relatório Anual de Gestão do Manejo Vegetal",
+    "não disponibilizar o relatório nos postos de atendimento presencial",
+    "não registrar indisponibilidades de sistemas que impeçam acesso ao relatório"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "a versão mais atualizada de seu Relatório Anual de Gestão do Manejo Vegetal.",
+    "dispositivo": "item 23-E",
+    "conferido": true
+   }
+  },
+  "3b0f6e7ae5d7a5cb": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar relatórios de simulações e confirmar data da próxima simulação de cessão emergencial",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Executar simulação de cenário de crise para validar eficácia do processo e identificar melhorias operacionais",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar relatório das simulações com participantes e data para arquivo e análise",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Deixar de realizar testes regulares de Cessão Emergencial",
+    "Não simular cenários de crise para validar a eficácia do processo"
+   ],
+   "provas": [
+    "Relatório das simulações ou testes, com participantes e data",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "Realização de testes regulares de Cessão Emergencial, simulando cenários de crise",
+    "dispositivo": "item 133, alínea f",
+    "conferido": true
+   }
+  },
+  "4239f86c4b4d91d5": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir líderes estratégicos, táticos e operacionais para confirmar comando e disponibilidade",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar responsabilidades e os fluxos de comunicação entre os níveis de comando",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar o plano com a cadeia de governança e registrar versão datada",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Verificar operacionalidade e disponibilidade dos responsáveis designados para cada nível de comando",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não estabelecer comando nos níveis estratégico, tático e operacional para gerenciamento de crises",
+    "Não definir responsabilidades e fluxos de comunicação que garantam resposta coordenada e segura"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Estabelecer comando nos níveis estratégico, tático e operacional para o gerenciamento de crises e contingências,",
+    "dispositivo": "item 143, alínea k",
+    "conferido": true
+   }
+  },
+  "44bd912ddc392e7e": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir os registros das podas corretivas e contabilizar árvores por conjunto elétrico",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar, para cada poda corretiva, a ação realizada e o número de árvores afetadas",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir os dados consolidados de podas corretivas no Relatório Anual de Gestão do Manejo Vegetal",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "Não descrever as ações de poda corretiva realizadas",
+    "Omitir o número de árvores podadas por conjunto elétrico"
+   ],
+   "provas": [
+    "Registros de ordens de serviço e relatórios de poda com contagem por conjunto elétrico",
+    "Registros fotográficos e relatórios técnicos das intervenções"
+   ],
+   "ancora": {
+    "trecho": "descrever as ações de poda realizadas, incluindo o número de árvores podadas por conjunto elétrico;",
+    "dispositivo": "item 101, alínea c",
+    "conferido": true
+   }
+  },
+  "44d737dea32bb948": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se o Plano de Contingência está formalizado e disponível",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Publicar o documento formalizado nos canais internos garantindo acessibilidade a colaboradores",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar data, versão e histórico de revisões do plano no repositório central",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 4,
+     "acao": "Monitorar acessibilidade dos canais internos e corrigir falhas de disponibilidade detectadas",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não formalizar e documentar o Plano de Contingência de maneira clara e detalhada",
+    "Não divulgar amplamente o plano por meios internos, comprometendo sua acessibilidade"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "formalizado e documentado de maneira clara e detalhada, sendo amplamente divulgado por meio de canais internos",
+    "dispositivo": "item 143, alínea j",
+    "conferido": true
+   }
+  },
+  "4530929b6c0a1c85": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio o CHI da ocorrência e o CHI total da área e capturar tela",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir os valores publicados com os registros de interrupção e documentar eventuais divergências",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar a página publicada com data e protocolos de comunicação conforme as provas",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar o Consumidor Hora Interrompido (CHI) da ocorrência aberta",
+    "Não informar também o CHI total da área de atuação",
+    "Omissão de atualização no sítio eletrônico conforme exigido no caput"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "h) Consumidor Hora Interrompido (CHI) da ocorrência aberta e o total da área de atuação;",
+    "dispositivo": "item 107, alínea h",
+    "conferido": true
+   }
+  },
+  "454101d0c403c18d": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar que cada ocorrência publicada informa município e bairro no sítio eletrônico",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar e validar a informação de município/bairro a cada ciclo de publicação (30 minutos)",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Reconciliar dados de localização com Operação para garantir precisão das informações publicadas",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "não informar o município/bairro da ocorrência aberta",
+    "informar município ou bairro incorretos nas ocorrências publicadas"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "Município/bairro da ocorrência aberta;",
+    "dispositivo": "item 107, alínea b",
+    "conferido": true
+   }
+  },
+  "49c69256fe352127": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe de TI para mapear requisitos e iniciar disponibilização da API",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Desenvolver e testar a API conforme item 113 do Anexo IV e redação do art. 3º",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar protocolos de entrega e preparar cópias das comunicações para comprovação",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 4,
+     "acao": "Enviar comunicação à ANEEL com protocolos de entrega após disponibilizar a API",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar a API conforme item 113 no prazo estabelecido pela norma",
+    "Disponibilizar API que não esteja alinhada com as instruções do Anexo IV",
+    "Não registrar nem enviar protocolos de entrega à ANEEL"
+   ],
+   "provas": [
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "devem disponibilizar a API de que trata item 113 do Anexo IV da Resolução Normativa nº 956",
+    "dispositivo": "Art. 15",
+    "conferido": true
+   }
+  },
+  "4b62fdd082d510d6": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Consultar as condições aplicáveis e o teor do item 138 para orientar a forma de pagamento",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Identificar e documentar a forma de pagamento utilizada na cessão emergencial",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir descrição da forma de pagamento no relatório e anexar comprovantes de transferência ou pagamento",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não informar a 'forma de pagamento, observando o que dispõe o item 138'",
+    "Deixar de enviar relatório às áreas de fiscalização da ANEEL em até 60 dias após o fim da situação emergencial"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "forma de pagamento, observando o que dispõe o item 138",
+    "dispositivo": "item 132, alínea g",
+    "conferido": true
+   }
+  },
+  "4bc7805026308769": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se a versão atual do plano está publicada no sítio eletrônico",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Confirmar disponibilidade de cópias do plano nos postos de atendimento presencial",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar ou publicar imediatamente a versão vigente do plano, se ausente, e registrar data da publicação",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "não disponibilizar a versão mais atualizada do plano no sítio eletrônico",
+    "não tornar o plano acessível nos postos de atendimento presencial",
+    "uso de linguagem não clara ou inadequada na divulgação do plano"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões"
+   ],
+   "ancora": {
+    "trecho": "devem disponibilizar a versão mais atualizada de seu plano de manejo vegetal em seu sítio eletrônico",
+    "dispositivo": "item 103",
+    "conferido": true
+   }
+  },
+  "4c34d39fc8c7c83c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar com a equipe técnica a melhor informação disponível para estimativa de retorno",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Obter e documentar a base técnica que sustenta a estimativa com Operação/Manutenção",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Divulgar a estimativa de retorno ao consumidor com a justificativa disponível",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Fornecer previsão sem base na melhor informação disponível",
+    "Deixar de informar a estimativa de retorno do fornecimento"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "Previsão de Restabelecimento: estimativa de retorno do fornecimento, com base na melhor informação disponível.",
+    "dispositivo": "item 109, alínea d",
+    "conferido": true
+   }
+  },
+  "4e4622fc78c94514": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar protocolos e contatos para remoção rápida de árvores ou galhos caídos",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Confirmar autonomia documental para adoção de medidas urgentes em situações de emergência",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Manter registro de coordenação com o Poder Público Estadual, Distrital ou Municipal para atuação coordenada",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não garantir a rápida remoção de árvores ou galhos caídos sobre a rede",
+    "atuar sem coordenação com o Poder Público Estadual, Distrital ou Municipal",
+    "não dispor de autonomia para adotar medidas urgentes de recuperação do serviço"
+   ],
+   "provas": [
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "garantir a rápida remoção de árvores ou galhos caídos sobre a rede",
+    "dispositivo": "item 96",
+    "conferido": true
+   }
+  },
+  "4ee63c29f094247c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Rever protocolos de prevenção e medidas para antecipar problemas",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Definir ou atualizar protocolos de atuação para enfrentamento de situações críticas",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Designar responsáveis pelas ações de prevenção e pelos protocolos de enfrentamento",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não antecipar problemas nem definir protocolos de atuação para situações críticas",
+    "Ausência de protocolos claros para enfrentamento de contingências"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "antecipar problemas e definir protocolos de atuação para o enfrentamento de situações críticas;",
+    "dispositivo": "item 142, alínea e",
+    "conferido": true
+   }
+  },
+  "51d4035c89333aa8": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar acordos existentes quanto a cláusulas de reembolso de equipamentos e materiais.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Elaborar minuta de cláusula de reembolso proporcional ao valor original para inclusão no acordo.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Submeter minuta ao Jurídico para validação e ajustar conforme parecer.",
+     "area": "Jurídico"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar no contrato e nas ordens de serviço as condições de reembolso acordadas.",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "Omitir cláusula de reembolso de equipamentos e materiais cedidos.",
+    "Reembolsar valores sem observar proporcionalidade ao valor original para a cedente.",
+    "Não documentar condições de reembolso em contrato ou ordem de serviço."
+   ],
+   "provas": [
+    "Contratos que contemplem cláusula de reembolso",
+    "Notas fiscais e comprovantes de pagamento dos equipamentos e materiais",
+    "Ordens de serviço ou comunicações que detalhem o reembolso"
+   ],
+   "ancora": {
+    "trecho": "Reembolso de despesas com equipamentos e materiais cedidos, proporcionais ao valor original para a cedente;",
+    "dispositivo": "item 134, alínea b",
+    "conferido": true
+   }
+  },
+  "55d13ebfa6fe45cd": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar a publicação no sítio eletrônico e confirmar remoção de identificação dos responsáveis",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Publicar versão mais atualizada sem identificação e contato dos responsáveis no site e postos presenciais",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Garantir linguagem clara e acessível no documento publicado e checar disponibilidade em postos de atendimento",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Publicar plano com identificação e contato dos responsáveis",
+    "Não disponibilizar a versão mais atualizada no sítio eletrônico e nos postos presenciais",
+    "Publicar documento sem linguagem clara e acessível ao público"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar a versão mais atualizada, sem a identificação e contato dos seus responsáveis pelo seu plano de contingência",
+    "dispositivo": "item 147",
+    "conferido": true
+   }
+  },
+  "59a3e694522c005b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Publicar no sítio eletrônico o Plano de Manejo Vegetal em área pública",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Disponibilizar cópias impressas do plano nos postos de atendimento, por posto",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Revisar texto para garantir linguagem clara e adequada antes da publicação",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar eventual indisponibilidade de sistemas e canais com início, fim, causa e chamado",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "não publicar o Plano de Manejo Vegetal no sítio eletrônico",
+    "não disponibilizar o plano nos postos de atendimento presencial",
+    "usar linguagem pouco clara ou inadequada na divulgação do plano"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar em sítio eletrônico e nos postos de atendimento presencial, com uso de linguagem clara e adequada, o seu Plano de Manejo Vegetal.",
+    "dispositivo": "item 23-F",
+    "conferido": true
+   }
+  },
+  "5a66534ae45af0c6": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir se o plano contém nomes e telefones de contato dos responsáveis",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Validar e atualizar telefones e contatos faltantes no plano de contingência",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Distribuir lista atualizada aos responsáveis e garantir acesso fácil ao documento",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Plano sem nomes ou telefones de contato dos responsáveis",
+    "Contatos desatualizados ou inacessíveis em situação de contingência"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "deve conter os nomes e telefones de contato dos responsáveis.",
+    "dispositivo": "item 141",
+    "conferido": true
+   }
+  },
+  "5c34e0b541763f48": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear a necessidade demonstrada pela crise e a capacidade operacional disponível",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar evidências que comprovem a necessidade e a proporcionalidade da cessão emergencial",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir limites de cessão proporcional nos acordos e comunicações com outras distribuidoras",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Autorizar cessão sem limitação à necessidade demonstrada pela situação de crise",
+    "Conceder recursos além da capacidade operacional disponível da distribuidora"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "limitada à necessidade demonstrada pela situação de crise",
+    "dispositivo": "item 127",
+    "conferido": true
+   }
+  },
+  "5cd25d0b31930a88": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Levantar convênios e instrumentos formais existentes com entes públicos municipais, distritais e estaduais",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Identificar lacunas contratuais sobre responsabilidades de inspeção, poda, remoção e substituição",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Propor celebração de convênios ou acordos para definir protocolos coordenados, se houver lacunas detectadas",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "não celebrar convênios, acordos de cooperação ou instrumentos formais com os entes públicos",
+    "não definir claramente as responsabilidades de cada parte quanto à inspeção, poda preventiva, remoção e substituição",
+    "desrespeitar as competências legais e ambientais de cada ente federativo"
+   ],
+   "provas": [
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "celebrar convênios, acordos de cooperação ou outros instrumentos formais com os entes públicos municipais, distritais e estaduais",
+    "dispositivo": "item 95",
+    "conferido": true
+   }
+  },
+  "5ecdf0d3f30f491b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe operacional para revisar critérios objetivos dos níveis de contingência",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar critérios objetivos que definem cada nível de contingência",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar os níveis de contingência conforme evolução das condições operativas e meteorológicas",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Deixar de definir níveis de contingência por critérios objetivos",
+    "Não atualizar níveis conforme a evolução das condições operativas e meteorológicas"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Definir níveis de contingência por critérios objetivos, devendo ser atualizados de acordo com a evolução das condições operativas e meteorológicas;",
+    "dispositivo": "item 144, alínea b",
+    "conferido": true
+   }
+  },
+  "5f85b262f557ee25": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Levantar os custos por frente de serviço junto às equipes operacionais",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Calcular valor individualizado por frente e somar montante total dos serviços realizados",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Inserir os valores individualizados e o montante total no relatório a ser enviado à ANEEL",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não apresentar 'valor individualizado por frente de serviço' e o 'montante total dos serviços realizados'",
+    "Deixar de enviar relatório às áreas de fiscalização da ANEEL em até 60 dias após o fim da situação emergencial"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "valor individualizado por frente de serviço e montante total dos serviços realizados",
+    "dispositivo": "item 132, alínea d",
+    "conferido": true
+   }
+  },
+  "610cc5d8b942d8ac": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar a data de final da Cessão Emergencial e registrar início do prazo de doze meses para ressarcimento",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Acompanhar cronograma financeiro para garantir ressarcimento à cedente dentro do prazo de doze meses",
+     "area": "Financeiro"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar em contrato e ordens de serviço a obrigação de ressarcimento observando o limite temporal",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Ultrapassar o prazo de doze meses contados do final da Cessão Emergencial para ressarcimento",
+    "Não registrar a data de fim da Cessão Emergencial que inicia o prazo"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "O ressarcimento à cedente não deve ultrapassar o prazo de doze meses contados do final da Cessão Emergencial.",
+    "dispositivo": "item 138",
+    "conferido": true
+   }
+  },
+  "63d080f10ea001db": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Solicitar à folha de pagamento a listagem de matrículas e remunerações dos profissionais",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Relacionar função, cargos, encargos totais, horário do despacho, local e total de horas por matrícula",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir a relação detalhada das matrículas e horas no relatório de discriminação das despesas",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 4,
+     "acao": "Anexar folhas de pagamento, ordens de serviço e protocolos de atendimento como comprovantes",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Deixar de informar a 'relação das matrículas dos profissionais' discriminando função, remuneração, cargos e encargos",
+    "Omitir horário do despacho, local do atendimento ou o total de horas empregadas em serviço"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "relação das matrículas dos profissionais que realizaram os atendimentos",
+    "dispositivo": "item 132, alínea c",
+    "conferido": true
+   }
+  },
+  "67dac8ada9048f75": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Localizar o dossiê individualizado em sede contendo documentos que evidenciem neutralidade de custos",
+     "area": "Financeiro"
+    },
+    {
+     "n": 2,
+     "acao": "Organizar e indexar o dossiê para permitir recuperação e atendimento a requisições da fiscalização",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Garantir retenção e preservação dos documentos pelo período indicado para eventual fiscalização",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Não manter dossiê individualizado em sede com documentos comprobatórios",
+    "Eliminar ou não preservar documentos exigidos enquanto vigorar o prazo de requisição"
+   ],
+   "provas": [
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "manter dossiê individualizado em sua sede contendo os documentos comprobatórios que evidenciem a neutralidade de custos e despesas reembolsados à cedente,",
+    "dispositivo": "item 139, alínea b",
+    "conferido": true
+   }
+  },
+  "6812a1cfa93391a2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio eletrônico se o motivo da interrupção está informado e capturar tela",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Confirmar que a causa indicada segue a lista do Anexo 8.C, se disponível, e registrar referência",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar protocolos de envio e recebimento das comunicações com data, hora e número",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não informar o motivo da interrupção",
+    "Informar causa que não esteja conforme a lista do Anexo 8.C, quando disponível",
+    "Ausência de protocolos de envio e recebimento das comunicações"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "informação sobre a causa da falha,",
+    "dispositivo": "item 109, alínea a",
+    "conferido": true
+   }
+  },
+  "6a75e130ecf1cdda": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar status do sítio eletrônico e responsáveis pela publicação dos indicadores",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear os indicadores exigidos nos incisos V e VI do caput do art. 4º e requisitos de exibição",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Publicar os indicadores no sítio eletrônico e registrar data de publicação",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar indisponibilidades do site com início, fim, causa e chamado aberto ao fornecedor",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não informar e manter os indicadores no sítio eletrônico dentro do prazo estabelecido",
+    "Deixar de manter os indicadores disponíveis por até cinco anos conforme exigência",
+    "Não registrar indisponibilidade do sistema com início, fim, causa e chamado"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais, com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações"
+   ],
+   "ancora": {
+    "trecho": "informar e manter, por até cinco anos, em seu sítio eletrônico, os indicadores estabelecidos",
+    "dispositivo": "Art. 16",
+    "conferido": true
+   }
+  },
+  "6c0622d9f1615d32": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Iniciar verificação de ocorrências recentes em Situação de Emergência e listar unidades consumidoras afetadas",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Reunir registros externos do evento (alertas meteorológicos, decretos) com data para comprovação",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Elaborar memória de cálculo das compensações e identificar créditos devidos por transgressão do DISE",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Encaminhar apuração e resultados à Operação/Manutenção para verificar cumprimento da Seção 8.2 do PRODIST",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não iniciar as apurações do DISE dentro do prazo de 180 dias",
+    "não observar as disposições da Seção 8.2 do Módulo 8 do PRODIST",
+    "deixar de efetuar pagamento de compensações por transgressão desse indicador"
+   ],
+   "provas": [
+    "Memória de cálculo das compensações e crédito ao consumidor",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "iniciar as apurações do Duração da Interrupção Individual ocorrida em Situação de Emergência",
+    "dispositivo": "Art. 13, inciso VI",
+    "conferido": true
+   }
+  },
+  "73a1dd36bbb85c25": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir os níveis de contingência vigentes e acionar as ações específicas correspondentes",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Implementar as ações definidas para o nível de contingência aplicável",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar as ações tomadas e atualizar o plano conforme lições aprendidas",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não implementar ações específicas conforme os níveis de contingência",
+    "implementar ações sem considerar o nível de contingência aplicável"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Implementar ações específicas conforme os níveis de contingência",
+    "dispositivo": "item 143, alínea b",
+    "conferido": true
+   }
+  },
+  "73f0657fc5edfaa2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Configurar e disparar o envio automático por SMS e aplicativos de mensagens",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Confirmar entrega e recebimento pelos protocolos e registrar eventuais falhas de envio",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Abrir chamado ao fornecedor se houver indisponibilidade de canal, registrando início, causa e chamado",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não realizar a comunicação por meio de SMS e aplicativos de mensagens",
+    "Deixar de enviar mensagens automáticas aos consumidores afetados"
+   ],
+   "provas": [
+    "Registros de envio por SMS e aplicativos de mensagens",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "por meio de SMS e aplicativos de mensagens, com envio de mensagens automáticas",
+    "dispositivo": "item 110",
+    "conferido": true
+   }
+  },
+  "743176314038e1bc": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar cópia do Contrato de Cessão Emergencial e suas cláusulas de prazo",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Extrair e registrar datas de início, término e aditivos que alterem a duração",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir a duração do Contrato de Cessão Emergencial no relatório a ser enviado à ANEEL",
+     "area": "Jurídico"
+    },
+    {
+     "n": 4,
+     "acao": "Guardar cópia do contrato, aditivos e protocolos de envio como evidência",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Deixar de enviar relatório às áreas de fiscalização da ANEEL em até 60 dias após o fim da situação emergencial",
+    "Omitir a 'duração do Contrato de Cessão Emergencial' no relatório"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "duração do Contrato de Cessão Emergencial para execução dos serviços realizados",
+    "dispositivo": "item 132, alínea b",
+    "conferido": true
+   }
+  },
+  "748ad599f80e9086": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar e ativar procedimentos para tratamento de demandas extraordinárias e orientar a equipe de atendimento",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Priorizar, registrar e escalar demandas extraordinárias conforme procedimento estabelecido",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar registros e avaliar resolução para melhoria contínua dos procedimentos",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não estabelecer procedimentos para a tratamento e resolução de demandas extraordinárias durante contingências",
+    "não orientar equipe sobre tratamento de demandas extraordinárias"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Estabelecer procedimentos para a tratamento e resolução de demandas extraordinárias durante contingências",
+    "dispositivo": "item 143, alínea g",
+    "conferido": true
+   }
+  },
+  "74974c33b8c6f524": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar escala de atendentes humanos para o atendimento telefônico exclusivo",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Verificar disponibilidade ininterrupta das linhas para urgência e emergência",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar quaisquer indisponibilidades com início, fim, causa e chamado ao fornecedor",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não garantir disponibilidade ininterrupta do atendimento telefônico em casos de urgência/emergência",
+    "Não manter atendimento humano durante o período de funcionamento"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "disponibilidade ininterrupta durante 24 horas por dia e 7 dias por semana",
+    "dispositivo": "Art. 371-A, § 5º",
+    "conferido": true
+   }
+  },
+  "75085cea3e560534": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Mapear canais adicionais existentes e identificar necessidade de canais exclusivos para poderes públicos",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Propor canais exclusivos ao atendimento de órgão central e representantes designados e submeter para aprovação",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Implementar canal aprovado e realizar testes de acesso pelos representantes designados",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não estabelecer canais adicionais de comunicação exclusivos ao atendimento de órgão central e representantes designados",
+    "Não garantir exclusividade de atendimento para poderes públicos municipal, distrital e estadual"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "estabelecer canais adicionais de comunicação exclusivos ao atendimento de órgão central e representantes designados",
+    "dispositivo": "Art. 371-A",
+    "conferido": true
+   }
+  },
+  "75da33f12b23776b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar acordos para confirmar previsão de Cessão Emergencial e cláusula de neutralidade",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Formalizar cláusulas que assegurem neutralidade das partes quanto a recursos humanos, equipamentos e materiais",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Alinhar com Operação/Manutenção os termos de neutralidade para execução prática",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Romper a neutralidade das partes em relação a recursos humanos, equipamentos e materiais",
+    "Ausência de previsão de Cessão Emergencial nos acordos prévios"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "neutralidade das partes em relação a recursos humanos, equipamentos e materiais;",
+    "dispositivo": "item 133, alínea e",
+    "conferido": true
+   }
+  },
+  "768ca43e4161c231": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "sem base no texto: confirmar com o regulatório",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Elaborar relatório geral da Cessão Emergencial incluindo outras informações julgadas relevantes",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Anexar ao relatório cópias de acordos prévios de Cessão Emergencial e comunicações relacionadas",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Deixar de incluir informações adicionais que a distribuidora julgar relevantes no relatório",
+    "Não apresentar acordo de Cessão Emergencial prévio quando existente"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "outras informações que julgar relevante sobre a Cessão Emergencial. Acordo de Cessão Emergencial Prévio.",
+    "dispositivo": "item 132, alínea m",
+    "conferido": true
+   }
+  },
+  "77a522bdd6019b09": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar representantes institucionais a designar e seus contatos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Designar formalmente os representantes institucionais para atendimento exclusivo aos poderes públicos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Comunicar oficialmente os representantes e registrar protocolos de envio",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de designar representantes institucionais para atendimento exclusivo",
+    "Não garantir comunicação direta e eficaz com os poderes públicos"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "deve designar um ou mais representantes institucionais para atendimento exclusivo",
+    "dispositivo": "Art. 371-A, § 3º",
+    "conferido": true
+   }
+  },
+  "78c1c664a404cd32": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar agenda de podas preventivas e comunicação com os entes públicos competentes",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Confirmar conformidade das podas preventivas com as normas técnicas aplicáveis",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Programar execução das podas para manter distância de segurança entre vegetação e rede elétrica",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "não realizar podas preventivas em articulação com o Poder Público Estadual, Distrital e Municipal",
+    "proceder podas em desacordo com as normas técnicas",
+    "não manter distância de segurança entre a vegetação e a rede elétrica"
+   ],
+   "provas": [
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "Poda preventiva: realizar, em articulação com o Poder Público Estadual, Distrital e Municipal",
+    "dispositivo": "item 99, alínea b",
+    "conferido": true
+   }
+  },
+  "7a8218ee951a3605": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Rever os procedimentos de integração de equipes externas e validar existência de treinamentos definidos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Definir e programar treinamentos e capacitações para equipes externas conforme procedimentos",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar evidências de preparação prévia e alinhamento com práticas de segurança e operação",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Ausência de procedimentos claros para integração de equipes externas",
+    "Não definir treinamentos, capacitações e preparação prévia para garantir alinhamento com práticas de segurança"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "Procedimentos claros para a integração de equipes externas, com definição de treinamentos",
+    "dispositivo": "item 133, alínea g",
+    "conferido": true
+   }
+  },
+  "7c1a7f748434daf2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Consultar a folha de pagamento da cedente para base de reembolso proporcional",
+     "area": "Financeiro"
+    },
+    {
+     "n": 2,
+     "acao": "Incluir cláusula de reembolso proporcional em contratos, indicando base de cálculo conforme folha da cedente",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar cálculos de reembolso com base em remuneração, cargos e encargos para comprovação",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Reembolsar despesas sem considerar proporcionalidade à remuneração, cargos e encargos",
+    "Não usar a folha de pagamento da cedente como referência para reembolso"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "Reembolso de despesas com horas de trabalho dos recursos humanos, proporcionais à remuneração",
+    "dispositivo": "item 134, alínea a",
+    "conferido": true
+   }
+  },
+  "7d0919bce4ef3fe9": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Conferir e publicar o estágio atual da operação no sítio eletrônico",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Coordenar com TI para manter a informação atualizada no sítio eletrônico a cada 30 minutos",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar o estágio comunicado com data, hora e responsável conforme plano de contingência",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "não disponibilizar o estágio da operação conforme definido no plano de contingência",
+    "não atualizar as informações no sítio eletrônico a cada 30 minutos"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "Estágio da operação (conforme etapas definidas no plano de contingência).",
+    "dispositivo": "item 107, alínea k",
+    "conferido": true
+   }
+  },
+  "7de834f7377be0f9": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar quem é responsável pelas despesas operacionais no acordo de cessão",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Formalizar em cláusula contratual a responsabilidade pelas despesas operacionais",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Encaminhar definição de responsabilidade para registro e contabilização pela área Financeiro",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Não atribuir responsabilidade pelas despesas operacionais nos acordos",
+    "Deixar despesas operacionais sem responsável definido para contabilização"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "A responsabilidade pelas despesas operacionais;",
+    "dispositivo": "item 133, alínea d",
+    "conferido": true
+   }
+  },
+  "7e175ea36f54d27d": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio eletrônico se o tipo de ocorrência está publicado e capturar tela",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Enviar evidências ao Regulatório se houver ausência ou divergência na informação publicada",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar o tipo de ocorrência (programada ou não programada)",
+    "Classificar a ocorrência sem distinguir programada e não programada",
+    "Falha em atualizar a informação no sítio eletrônico conforme exigido no caput"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "d) Tipo de ocorrência aberta (programada e não programada);",
+    "dispositivo": "item 107, alínea d",
+    "conferido": true
+   }
+  },
+  "7e405a51e340f0da": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Comunicar imediatamente ao órgão competente a necessidade de eliminação do risco identificado",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Articular com o órgão público as ações necessárias para eliminação do risco e apoio técnico",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Solicitar e coordenar desligamento da rede elétrica com Operação quando aplicável e seguro",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar protocolos, atas e ofícios de comunicação com data, hora, interlocutor e números de protocolo",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de comunicar imediatamente a necessidade de eliminação do risco ao órgão competente",
+    "Não articular com o órgão competente as ações necessárias para eliminação do risco",
+    "Realizar desligamento sem articular apoio técnico e observar convênios de cooperação"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "comunicar imediatamente a necessidade de eliminação do risco ao órgão competente do Poder Público Estadual",
+    "dispositivo": "item 99, alínea c",
+    "conferido": true
+   }
+  },
+  "7f63a33087eca2b1": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Consultar os alertas meteorológicos e avaliar se justificam acionamento de contingência",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Enviar à ANEEL os alertas meteorológicos que justificarem o acionamento do plano de contingência",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Guardar protocolos e cópias das comunicações à ANEEL com data, hora e número",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "deixar de enviar à ANEEL alertas meteorológicos que justifiquem acionamento do plano",
+    "não manter protocolos ou cópias das comunicações enviadas à ANEEL",
+    "avaliar incorretamente e omitir alertas que justifiquem acionamento"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Comprovante de envio da informação à ANEEL",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "enviar regularmente à ANEEL os alertas meteorológicos que justifiquem o acionamento de plano de contingência",
+    "dispositivo": "item 23-M",
+    "conferido": true
+   }
+  },
+  "803c9683ab926f35": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar que o Plano de Comunicação está publicado no sítio eletrônico e disponível nos postos",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Revisar a linguagem do Plano para garantir clareza e adequação ao público",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar disponibilidade por posto de atendimento presencial e manter evidências da disponibilidade",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar o Plano de Comunicação no sítio eletrônico e nos postos de atendimento presencial",
+    "Usar linguagem não clara ou inadequada no Plano de Comunicação",
+    "Não registrar a disponibilidade por posto de atendimento presencial"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar em sítio eletrônico e nos postos de atendimento presencial, com uso de linguagem clara",
+    "dispositivo": "item 23-I",
+    "conferido": true
+   }
+  },
+  "84ab75dfdb69de0f": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Consolidar a lista de podas preventivas e o número de árvores podadas por conjunto elétrico",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar as ações indicadas ao Poder Público Municipal e protocolos de comunicação realizados",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir descrição das podas preventivas e números por conjunto elétrico no Relatório Anual",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "Não descrever as ações de poda realizadas",
+    "Deixar de informar o número de árvores podadas por conjunto elétrico",
+    "Não registrar as ações indicadas ao Poder Público Municipal"
+   ],
+   "provas": [
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "descrever as ações de poda realizadas e as ações indicadas ao Poder Público Municipal",
+    "dispositivo": "item 101, alínea b",
+    "conferido": true
+   }
+  },
+  "87c61f480ef8ec6c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Iniciar mapeamento inicial dos riscos mais evidentes por área e localidade",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar localização, natureza e frequência histórica de ocorrência de cada risco identificado",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Elaborar análise dos impactos potenciais associados a cada risco mapeado",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 4,
+     "acao": "Consolidar registro em documento único com nível de detalhamento solicitado pelo dispositivo",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não incluir a localização, natureza, frequência histórica e análise completa dos impactos potenciais.",
+    "Apresentar identificação genérica sem maior nível de detalhamento possível.",
+    "Omitir riscos internos ou externos na identificação."
+   ],
+   "provas": [
+    "Registro ou cadastro de riscos com localização, natureza e frequência histórica",
+    "Relatório de análise de impactos potenciais por risco",
+    "Documento consolidado com detalhamento dos fatores de risco"
+   ],
+   "ancora": {
+    "trecho": "Identificar os fatores de risco potenciais, tanto internos quanto externos,",
+    "dispositivo": "item 144, alínea a",
+    "conferido": true
+   }
+  },
+  "88b6fa7ef4189740": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Solicitar à operação a listagem dos tipos de estruturas, turmas e veículos utilizados",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Contabilizar quantidade de turmas e veículos (leves e pesados) por atendimento e por localidade",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Anexar contratos, ordens de serviço e comunicações que comprovem alocação das estruturas no relatório",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Não detalhar os tipos de estruturas utilizadas nos atendimentos",
+    "Não informar a quantidade de turmas e veículos (leves e pesados)"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "detalhamento dos tipos de estruturas utilizadas nos atendimentos, com quantidade de turmas e veículos (leves e pesados);",
+    "dispositivo": "item 132, alínea l",
+    "conferido": true
+   }
+  },
+  "8927ba0ff3e8aeae": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar canais oficiais e confirmar lista de contatos para notificação imediata",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Notificar o Poder Público imediatamente após identificação de qualquer evento crítico usando canais oficiais",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar prova de envio com data, hora e número do protocolo e arquivar",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não notificar o Poder Público imediatamente após a identificação de um evento crítico",
+    "Usar canais não oficiais em vez dos canais de comunicação oficiais previamente estabelecidos"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "notificar o Poder Público imediatamente após a identificação de um evento crítico, utilizando canais de comunicação oficiais",
+    "dispositivo": "item 117",
+    "conferido": true
+   }
+  },
+  "89f0cb5afdcb80cf": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Consultar os registros para obter o número atual de unidades consumidoras afetadas",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Validar a contagem com relatórios de campo e evitar duplicidades na lista de afetados",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Comunicar o número de unidades afetadas aos consumidores e registrar protocolo de envio",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Omitir o Número de unidades consumidoras afetadas",
+    "Fornecer número incorreto das unidades consumidoras afetadas"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "Número de unidades consumidoras afetadas;",
+    "dispositivo": "item 109, alínea c",
+    "conferido": true
+   }
+  },
+  "8b31ab179c001654": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe para revisar critérios de comunicação e mapas de coordenação com órgãos governamentais",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar procedimentos para facilitar resposta integrada a crises e eventos adversos",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Compartilhar procedimentos revisados com órgãos governamentais e registrar confirmação de recebimento",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não facilitar a coordenação entre distribuidoras e órgãos governamentais para resposta integrada",
+    "Não observar os critérios de comunicação que permitam resposta integrada a crises"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "facilitar a coordenação entre as distribuidoras e os órgãos governamentais, permitindo uma resposta integrada",
+    "dispositivo": "item 116",
+    "conferido": true
+   }
+  },
+  "8bf769e8049238bf": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar e publicar o número total de unidades consumidoras afetadas e mapa por bairro",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Manter a atualização da informação no sítio eletrônico a cada 30 minutos",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Confirmar com Operação os dados por bairro e integrar com a publicação do mapa",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "não disponibilizar o número total de unidades consumidoras afetadas por interrupções",
+    "não discriminar os números em mapa por bairro",
+    "não atualizar as informações no sítio eletrônico a cada 30 minutos"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "número total de unidades consumidoras afetadas por interrupções, discriminado em mapa por bairro",
+    "dispositivo": "item 106",
+    "conferido": true
+   }
+  },
+  "921c74abaa653d5d": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar termos de reembolso para confirmar a neutralidade dos valores.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear itens de custo reembolsáveis e orientar Financeiro sobre registros separados por cedente.",
+     "area": "Financeiro"
+    },
+    {
+     "n": 3,
+     "acao": "Submeter definição de critérios de reembolso ao Jurídico para formalização contratual.",
+     "area": "Jurídico"
+    },
+    {
+     "n": 4,
+     "acao": "Documentar e arquivar comprovações que demonstrem neutralidade na operação de reembolso.",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não assegurar neutralidade dos valores no reembolso à(s) cedente(s).",
+    "Tratar o reembolso como rateio ou prestação de serviços, sem preservar individualidade.",
+    "Falhar em documentar critérios de reembolso entre cedente e requisitante."
+   ],
+   "provas": [
+    "Contratos e aditivos que definam neutralidade do reembolso",
+    "Registros contábeis separados por cedente evidenciando reembolso",
+    "Comunicações entre as partes sobre critérios e valores de reembolso"
+   ],
+   "ancora": {
+    "trecho": "Neutralidade dos valores para o reembolso à(s) cedente(s) pela requisitante.",
+    "dispositivo": "item 134, alínea d",
+    "conferido": true
+   }
+  },
+  "9248ddd0d9436761": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Iniciar verificação dos agentes designados pelo Poder Público para oferta de treinamento",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Contactar agentes designados e programar disponibilização de treinamento na mesma periodicidade máxima",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar atas, ofícios e contatos com data e interlocutor como prova de disponibilização",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Deixar de fornecer treinamentos atualizados aos agentes designados pelo Poder Público na mesma periodicidade máxima.",
+    "Não registrar contatos ou comunicações com o Poder Público sobre a disponibilização do treinamento."
+   ],
+   "provas": [
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "disponibilização de treinamentos atualizados, também deve ser fornecida",
+    "dispositivo": "item 145, alínea b",
+    "conferido": true
+   }
+  },
+  "9297bd2b368c09b7": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar a data da última revisão do plano e registrar se ultrapassa um ano",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Programar a próxima revisão do plano de contingência respeitando periodicidade máxima de um ano",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Executar revisão quando necessário e arquivar versão atualizada com histórico de mudanças",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar passar mais de um ano sem revisar o plano de contingência",
+    "Não revisar o plano quando necessário",
+    "Não documentar revisões e histórico de alterações"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "A revisão do plano de contingência deverá ser feita sempre que necessário e com periodicidade máxima de um ano.",
+    "dispositivo": "item 146",
+    "conferido": true
+   }
+  },
+  "94541d2019cf4f5c": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Enviar relação atualizada de canais exclusivos e contatos aos poderes públicos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar cadastro interno com canais exclusivos, contatos e horários de atendimento",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Confirmar recebimento pelas autoridades e registrar protocolos de envio com data e hora",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de entregar ou manter atualizada a relação dos canais exclusivos junto aos poderes públicos",
+    "Não fornecer as informações de contato dos representantes institucionais e horários de atendimento"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "deve entregar e manter atualizado junto aos poderes públicos municipal, distrital e estadual a relação dos canais exclusivos",
+    "dispositivo": "Art. 371-A, § 7º",
+    "conferido": true
+   }
+  },
+  "9596972c305943ee": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar nos acordos a existência de cláusulas sobre seguros e indenizações.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear lacunas de cobertura e responsabilidades em caso de acidente durante a cessão emergencial.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Encaminhar necessidade de alterações e apólices ao Jurídico e seguradora para inclusão.",
+     "area": "Jurídico"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar apólices, contratos e comunicações relacionadas às coberturas e indenizações.",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de prever seguros e indenizações para acidentes durante a Cessão Emergencial.",
+    "Não especificar responsabilidades entre cessionária e cedente em caso de acidente.",
+    "Não manter comunicação ou registro das coberturas contratadas."
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras",
+    "Apólices de seguro e comprovantes de contratação ou endossos",
+    "Registros de comunicações sobre indenizações e responsabilidades"
+   ],
+   "ancora": {
+    "trecho": "Seguros e indenizações em caso de acidentes durante a Cessão Emergencial;",
+    "dispositivo": "item 134, alínea c",
+    "conferido": true
+   }
+  },
+  "98f4753768bef99f": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar o plano para verificar medidas que minimizem impactos nas operações",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar procedimentos operacionais visando reduzir efeitos das contingências na prestação de serviço",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar ações corretivas e de melhoria para aumentar a eficiência da resposta operacional",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não minimizar o impacto das contingências nas operações e na prestação dos serviços",
+    "Falta de procedimentos que visem eficiência operacional em contingências"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "minimizar o impacto das contingências nas operações e na prestação dos serviços;",
+    "dispositivo": "item 142, alínea b",
+    "conferido": true
+   }
+  },
+  "998de9a8013d5d95": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Testar o chat de texto e confirmar presença de atendimento humano",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar protocolos de envio e recebimento das comunicações com data, hora e número",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar indisponibilidades do chat com início, fim, causa e chamado ao fornecedor",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Operar canal de chat sem atendimento humano durante horário comercial",
+    "Não manter protocolos de envio e recebimento com data, hora e número"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "III - canal de comunicação por texto (chat) com atendimento humano, durante horário comercial.",
+    "dispositivo": "Art. 371-A, § 1º, inciso III",
+    "conferido": true
+   }
+  },
+  "a1b6115028690bc1": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Iniciar revisão do último simulado e data de realização registrada",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Comparar periodicidade dos simulados/treinamentos realizados com a exigida no dispositivo",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Programar próximo simulado ou atualização de treinamento caso excedido prazo máximo indicado",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar ata e evidências de realização e conteúdo do simulado/treinamento",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Deixar de realizar simulados ou disponibilizar treinamentos atualizados dentro da periodicidade máxima de um ano.",
+    "Não registrar data e evidências do simulado ou treinamento.",
+    "Executar simulados sem material ou registros que comprovem atualização."
+   ],
+   "provas": [
+    "Registros de simulados, atas e listas de presença",
+    "Material de treinamento atualizado e conteúdo aplicado",
+    "Registros de datas e responsáveis pelas ações de simulação/treinamento"
+   ],
+   "ancora": {
+    "trecho": "simulados ou disponibilização de treinamentos atualizados",
+    "dispositivo": "item 145",
+    "conferido": true
+   }
+  },
+  "a37f043943a39e11": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe para checar inventário de equipamentos, sobressalentes e veículos",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar especificação, localização e disponibilidade dos equipamentos e sistemas de comunicação",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Assegurar disponibilidade de transporte e veículos operacionais para execução do plano",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Incluir inventário e localização no plano e registrar versão datada",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não garantir a disponibilidade de recursos e infraestrutura necessários para execução do plano",
+    "Deixar de manter inventário, especificação e localização de equipamentos e sobressalentes"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "Garantir a disponibilidade de recursos e infraestrutura necessários para a execução do plano de contingência,",
+    "dispositivo": "item 144, alínea d",
+    "conferido": true
+   }
+  },
+  "a89b40289dcbd98a": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar os planos municipais de arborização para orientar o estímulo ao plantio de espécies adequadas",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Definir e documentar programa para estimular o plantio de espécies compatíveis com redes elétricas",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Articular com municípios e comunicar ações de estímulo ao plantio em conformidade com planos municipais",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Estimular plantio sem observar a conformidade com os planos municipais de arborização",
+    "Não implementar programas para estimular o plantio de espécies adequadas ao convívio com redes"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "estimular o plantio de novas espécies adequadas ao convívio com as redes elétricas",
+    "dispositivo": "item 99, alínea d",
+    "conferido": true
+   }
+  },
+  "a99fead68b4bd135": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar os acordos prévios para localizar previsão de duração da cessão emergencial",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Inserir ou atualizar cláusula com a previsão de duração da Cessão Emergencial nos acordos",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar a previsão de duração nos contratos, ordens de serviço e comunicações pertinentes",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Deixar de prever a duração da Cessão Emergencial nos acordos prévios",
+    "Manter acordos com previsão de duração ambígua ou inexistente"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "A previsão de duração da Cessão Emergencial;",
+    "dispositivo": "item 133, alínea c",
+    "conferido": true
+   }
+  },
+  "aa970d563840ad15": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe de comunicação e TI para iniciar implantação do processo de comunicação",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear canais, responsáveis e dados que devem ser registrados para acompanhar eventos climáticos severos",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar protocolos de envio e de recebimento com data, hora e número",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Implementar processo gerador de protocolos e preparar comunicações à ANEEL quando aplicável",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não implantar o processo de comunicação e acompanhamento no prazo previsto pela norma",
+    "Ausência de protocolos de envio e recebimento com data, hora e número",
+    "Não considerar registros externos do evento (alertas, decretos) na comunicação"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "devem implantar processo de comunicação e acompanhamento da evolução dos eventos climáticos severos",
+    "dispositivo": "Art. 14",
+    "conferido": true
+   }
+  },
+  "aacda5a99abb796e": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir relatórios de campo que contenham dia, data e hora das tarefas executadas",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir com ordens de serviço e assinaturas de responsáveis para validar dia, data e hora",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Omissão do dia, data ou hora nas descrições das tarefas de campo",
+    "Envio do relatório sem comprovação temporal das atividades"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "detalhamento das tarefas de campo, com dia, data e hora;",
+    "dispositivo": "item 132, alínea k",
+    "conferido": true
+   }
+  },
+  "acccde8d107ef0a7": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Extrair os registros das inspeções visuais e contabilizar por conjunto elétrico",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear a extensão das redes inspecionadas e associar aos respectivos conjuntos elétricos",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Destacar e registrar as áreas de risco identificadas para inclusão no relatório anual",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "Deixar de relatar o número de inspeções realizadas nas redes elétricas e vegetação",
+    "Não informar a extensão das redes inspecionadas por conjunto elétrico",
+    "Omitir as áreas de risco identificadas"
+   ],
+   "provas": [
+    "Registros das inspeções visuais com número e extensão por conjunto elétrico",
+    "Mapas/relatórios indicando áreas de risco identificadas"
+   ],
+   "ancora": {
+    "trecho": "relatar o número de inspeções realizadas nas redes elétricas e vegetação",
+    "dispositivo": "item 101, alínea a",
+    "conferido": true
+   }
+  },
+  "afcbf345324a3e49": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir cópias dos convênios e das comunicações mantidas com o Poder Público.",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Catalogar os convênios por ente (estadual, distrital, municipal) e registrar as tratativas para cada um.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Anexar protocolos, atas e ofícios às evidências que serão apresentadas no Relatório Anual.",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "Não informar os convênios celebrados com o Poder Público Estadual, Distrital ou Municipal.",
+    "Omitir as tratativas com esses entes para a celebração de convênios."
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "informar os convênios celebrados com o Poder Público Estadual, Distrital ou Municipal",
+    "dispositivo": "item 101, alínea g",
+    "conferido": true
+   }
+  },
+  "b5295bca7f3ea780": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio eletrônico a quantidade de ocorrências por município e capturar tela",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Consolidar o total da área de atuação e comparar com a publicação por município",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar divergências encontradas e informar a coordenação operacional",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não segregar a quantidade de ocorrências por município",
+    "Divulgar total da área de atuação incompatível com a soma municipal",
+    "Deixar de atualizar as informações no sítio eletrônico conforme exigido no caput"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "i) Quantidade de ocorrências abertas segregadas por município e o total na área de atuação;",
+    "dispositivo": "item 107, alínea i",
+    "conferido": true
+   }
+  },
+  "b70cb23b9e1c10a8": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar sistemas de monitoramento climático e confirmar recepção de alertas ativos",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Consolidar e encaminhar alertas para equipes internas responsáveis",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar recebimento dos alertas e evidenciar data e hora de envio às áreas",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "deixar de realizar monitoramento periódico das condições climáticas e meteorológicas",
+    "não informar as equipes internas sobre possíveis alertas de risco"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "Realizar monitoramento periódico das condições climáticas e meteorológicas informando as equipes internas",
+    "dispositivo": "item 143, alínea a",
+    "conferido": true
+   }
+  },
+  "b7c2d81bf787af70": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar o plano para checar medidas que garantam continuidade e segurança",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar procedimentos operacionais para minimizar impactos das contingências",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Definir responsabilidades e ações para resposta eficaz a eventos críticos",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar evidências e integrar registros externos de eventos relevantes ao plano",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não garantir a continuidade do fornecimento de energia elétrica conforme previsto no plano",
+    "Omissão de medidas para minimizar impactos das contingências",
+    "Falta de ações definidas para responder a eventos críticos"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "garantir a continuidade do fornecimento de energia elétrica, minimizar os impactos das contingências",
+    "dispositivo": "item 140",
+    "conferido": true
+   }
+  },
+  "bedd23cf7196cb9b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio eletrônico a duração da ocorrência (hh:mm) e capturar tela",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar a duração confirmada no sistema operacional e arquivar as evidências",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não informar a duração da ocorrência",
+    "Publicar duração em formato diferente do indicado (hh:mm)",
+    "Deixar de atualizar a duração no sítio eletrônico conforme exigido no caput"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "g) Duração da ocorrência (hh:mm);",
+    "dispositivo": "item 107, alínea g",
+    "conferido": true
+   }
+  },
+  "bf6d884740a66016": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sítio eletrônico a quantidade de equipes em atividade por município e capturar tela",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Confrontar a publicação com a escala operacional e registrar qualquer divergência",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar relatório de mobilização com o total da área e arquivar as evidências",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não informar a quantidade de equipes em atividade segregadas por município",
+    "Divulgar total de equipes incorreto em relação à soma municipal",
+    "Falha em manter a informação atualizada no sítio eletrônico conforme exigido no caput"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "j) Quantidade de equipes em atividade, segregadas por município e o total na área de atuação; e",
+    "dispositivo": "item 107, alínea j",
+    "conferido": true
+   }
+  },
+  "c2463cce63f5243a": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar solicitações de reunião e agendar videoconferência quando requisitado",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Realizar reunião via plataforma de videoconferência com os representantes institucionais quando solicitada",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Confirmar disponibilidade dos representantes antes da videoconferência",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de agendar e realizar reuniões via videoconferência quando solicitado",
+    "Recusar reunião sempre que solicitada pelos poderes públicos"
+   ],
+   "provas": [
+    "Registros de solicitação de reunião com data e hora",
+    "Convites e registros da realização da videoconferência com data e hora"
+   ],
+   "ancora": {
+    "trecho": "agendar e realizar, sempre que solicitado pelos poderes públicos municipal, distrital e estadual,",
+    "dispositivo": "Art. 371-A, § 4º",
+    "conferido": true
+   }
+  },
+  "c3b421e728c88b65": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar ocorrências conhecidas e enviar comunicação com causa provável, área afetada e tempo previsto",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar protocolos de envio e recebimento da comunicação com data, hora e número",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Monitorar canais disponíveis para garantir envio em prazo legal após conhecimento ou reconhecimento",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não comunicar a provável causa da interrupção, a área afetada e o tempo previsto",
+    "ultrapassar 15 minutos após o conhecimento da causa para comunicar as informações exigidas",
+    "ultrapassar 1 hora após o reconhecimento da ocorrência para comunicar as informações exigidas"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "a provável causa da interrupção, a área afetada e o tempo previsto para a normalização",
+    "dispositivo": "item 105",
+    "conferido": true
+   }
+  },
+  "c5c8ba07ebe0b203": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Rever protocolos de alertas existentes e checar alinhamento com o item 115",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Confirmar canais e contatos para notificação sobre interrupções de energia e pedido de apoio imediato",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar envio de alertas, protocolos gerados e respostas do Poder Público",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não estabelecer protocolos de alertas para notificar rapidamente o Poder Público",
+    "Deixar de notificar sobre interrupções de energia que demandem apoio imediato"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "estabelecer protocolos de alertas para notificar rapidamente o Poder Público, conforme previsto no item 115,",
+    "dispositivo": "item 119",
+    "conferido": true
+   }
+  },
+  "c730ffb2caee9101": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Testar acessibilidade e operação dos canais oficiais e registrar resultados",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Informar ao Poder Público sobre status dos canais e confirmar acordos de operação conjunta",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Abrir chamado de correção para canais indisponíveis e acompanhar resolução técnica",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não garantir que os canais de comunicação oficiais estejam acessíveis e operacionais em situações de emergência",
+    "Atuar sem comum acordo com o Poder Público sobre operação dos canais"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "garantir que os canais de comunicação oficiais estejam acessíveis e operacionais em situações de emergência",
+    "dispositivo": "item 118",
+    "conferido": true
+   }
+  },
+  "c8fa6b48cf963d61": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar com a cessionária as condições oferecidas: alimentação, transporte, hospedagem e segurança.",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Formalizar por escrito as condições acordadas e comunicar às equipes enviadas.",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar contratos, ordens de serviço e comunicações que comprovem as condições prestadas.",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Deixar de prover alimentação, transporte, hospedagem ou segurança às equipes cedidas.",
+    "Não formalizar por escrito as condições de trabalho oferecidas pela cessionária.",
+    "Falhar em comunicar ou registrar as condições previamente acordadas."
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras",
+    "Comprovantes de logística (reservas, bilhetes, vouchers) e registros de segurança",
+    "Registros de instruções e contato à equipe sobre condições e apoio"
+   ],
+   "ancora": {
+    "trecho": "A distribuidora cessionária deve prover condições adequadas de trabalho, como alimentação, transporte, hospedagem e segurança para as equipes objeto da Cessão Emergencial.",
+    "dispositivo": "item 136",
+    "conferido": true
+   }
+  },
+  "ca89c86c91fab439": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar registros por localidade das equipes cedidas e identificar lacunas de informação",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Exportar e consolidar registros detalhados de atividades por localidade em formato auditável",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Validar cada registro com responsável local e incluir evidências (ordens de serviço, relatórios de patrulha)",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 4,
+     "acao": "Incorporar os registros detalhados por localidade no relatório a ser enviado à fiscalização",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Registrar atividades das equipes cedidas sem indicação da localidade",
+    "Enviar relatório com registros incompletos ou sem identificação de responsáveis"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada",
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "atividades desenvolvidas pelas equipes cedidas, registradas detalhadamente, por localidade;",
+    "dispositivo": "item 132, alínea j",
+    "conferido": true
+   }
+  },
+  "cde0648e7a44c0f1": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se o sistema registra solicitações com data e responsável",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir protocolos de envio e recebimento das comunicações com Poder Público Municipal",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Assegurar que o compartilhamento de informações está em conformidade com a LGPD",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "não manter registro detalhado por 05 anos das solicitações relacionadas ao manejo da vegetação",
+    "omitir solicitações realizadas pelo Poder Público Municipal ou as enviadas a ele",
+    "compartilhar informações sem conformidade com a Lei Geral de Proteção de Dados (LGPD)"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "manter registro detalhado durante o período de 05 anos de todas as solicitações relacionadas ao serviço de manejo da vegetação",
+    "dispositivo": "item 104",
+    "conferido": true
+   }
+  },
+  "cea10544cc62dbe7": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Avaliar se a Cessão Emergencial em curso compromete a segurança das operações",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Realizar análise de risco e implementar controles para preservar a segurança operacional das distribuidoras envolvidas",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar em contratos e comunicações medidas adotadas para evitar comprometimento da segurança operacional",
+     "area": "Jurídico"
+    }
+   ],
+   "evitar": [
+    "Permitir que a Cessão Emergencial comprometa a segurança das operações das distribuidoras envolvidas",
+    "Não documentar medidas de mitigação de risco relacionadas à cessão"
+   ],
+   "provas": [
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "A Cessão Emergencial de recursos não deve comprometer a segurança das operações das distribuidoras envolvidas.",
+    "dispositivo": "item 126",
+    "conferido": true
+   }
+  },
+  "cea824cf4f1bfdb6": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Realizar ronda visual em trechos críticos para identificar árvores ou galhos que representem risco",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Conferir ciclos de poda definidos no sistema de gestão para reduzir deslocamento de equipes",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar achados de risco e programar ações de mitigação conforme avaliação de risco",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "deixar de realizar inspeções visuais periódicas das redes e da vegetação próxima",
+    "não utilizar sistema de gestão que possibilite criação de ciclos de podas",
+    "não identificar árvores ou galhos que possam representar risco de queda sobre a rede"
+   ],
+   "provas": [
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "realizar a inspeção visual periódica das redes elétricas e da vegetação próxima",
+    "dispositivo": "item 99, alínea a",
+    "conferido": true
+   }
+  },
+  "cff191219a7655d2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Abrir registro no sistema para documentar ações e resultados da contingência atual",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Manter registros detalhados no sistema com data e responsável por cada entrada",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Avaliar periodicamente se as medidas tomadas estão aderentes ao planejado e ajustar documentação",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "deixar de manter registros detalhados das ações tomadas e dos resultados durante as contingências",
+    "não registrar data e responsável por entradas no sistema"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Manter registros detalhados das ações tomadas e dos resultados durante as contingências",
+    "dispositivo": "item 143, alínea e",
+    "conferido": true
+   }
+  },
+  "d0d9b13f247409a5": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar a versão vigente do plano de comunicação e sua disponibilidade no sítio eletrônico",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Publicar ou atualizar a versão mais atualizada do plano no sítio eletrônico com identificação de data",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Disponibilizar cópia do mesmo plano nos postos de atendimento presencial e checar acesso público",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Revisar textos para garantir uso de linguagem clara e adequada conforme exigido",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não disponibilizar a versão mais atualizada do plano no sítio eletrônico",
+    "não disponibilizar o plano nos postos de atendimento presencial",
+    "usar linguagem não clara ou inadequada ao público"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar a versão mais atualizada de seu plano de comunicação",
+    "dispositivo": "item 108",
+    "conferido": true
+   }
+  },
+  "d0e8213e450b813b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se houve alteração no tempo estimado de restabelecimento",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar as informações da interrupção e reenviar atualizações aos consumidores afetados",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolo de envio com data, hora e número para comprovação da atualização",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Deixar de atualizar as informações referentes à interrupção",
+    "Não incluir alterações no tempo estimado de restabelecimento nas comunicações"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "incluindo alterações no tempo estimado de restabelecimento e outras informações relevantes para o consumidor.",
+    "dispositivo": "item 112",
+    "conferido": true
+   }
+  },
+  "d2970d662176d42f": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Revisar lista de interrupções e filtrar as previstas no item 178, mantendo as da alínea \"c\"",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Atualizar critérios de apuração do DISE para excluir interrupções do item 178, exceto alínea \"c\"",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Encaminhar especificação para TI/Sistemas implementar filtros e registrar alterações na apuração",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "considerar nas apurações do DISE interrupções previstas no item 178 (salvo alínea \"c\")",
+    "excluir indevidamente as interrupções da alínea \"c\" na apuração do DISE"
+   ],
+   "provas": [
+    "Registro da apuração do DISE com indicação das exclusões aplicadas e exceções (alínea \"c\"), com data"
+   ],
+   "ancora": {
+    "trecho": "Na apuração do indicador DISE não devem ser consideradas as interrupções previstas no item 178",
+    "dispositivo": "item 180-A",
+    "conferido": true
+   }
+  },
+  "d4aa10f3bb2b09db": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Executar conferência matinal da simulação agendada e confirmar participantes e cenário",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Programar cronograma de simulações periódicas com objetivos e participantes, incluindo órgãos públicos",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Conduzir a simulação, registrar observações, resultados e lista de participantes com datas",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 4,
+     "acao": "Analisar resultados, priorizar melhorias e encaminhar plano de ação para implementação",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não realizar simulações ou testes periódicos previstos no plano",
+    "Não incluir a participação de Órgãos Públicos quando aplicável",
+    "Não registrar participantes e datas das simulações"
+   ],
+   "provas": [
+    "Relatório das simulações ou testes, com participantes e data",
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Realizar simulações ou testes periódicos para avaliar a eficácia do plano",
+    "dispositivo": "item 144, alínea f",
+    "conferido": true
+   }
+  },
+  "d562851a554d9830": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar a disponibilidade e resposta da API destinada à consulta pela ANEEL",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Garantir que a API possibilite consulta de dados de interrupção diretamente dos sistemas da distribuidora",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar e enviar comprovante da disponibilização da API à ANEEL conforme comunicação interna",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar à ANEEL a API que possibilite a consulta de dados de interrupção",
+    "Fornecer API que não permita consulta direta dos dados dos sistemas das distribuidoras",
+    "Deixar de registrar comprovantes ou evidências da disponibilização à ANEEL"
+   ],
+   "provas": [
+    "Comprovante de envio da informação à ANEEL",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Cópia das comunicações à ANEEL e dos protocolos de entrega"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar à ANEEL uma API (Application Programming Interface) que possibilite a consulta de dados de interrupção",
+    "dispositivo": "item 23-K",
+    "conferido": true
+   }
+  },
+  "d6664266cb6f2dc2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar cessões emergenciais realizadas e identificar documentação e responsáveis",
+     "area": "Jurídico"
+    },
+    {
+     "n": 2,
+     "acao": "Assegurar que reembolsos pela cessionária à cedente preservem neutralidade, sem caracterizar rateio ou prestação de serviços",
+     "area": "Jurídico"
+    },
+    {
+     "n": 3,
+     "acao": "Formalizar termos e comprovantes de reembolso que preservem a individualidade das concessões",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Tratar as cessões emergenciais como rateio ou prestação de serviços",
+    "Não reembolsar a cedente pela cessionária conforme exigido",
+    "Não preservar a individualidade das concessões nas formalizações"
+   ],
+   "provas": [
+    "Termos de cessão e contratos que descrevam a operação emergencial",
+    "Comprovantes de reembolso/transferência que evidenciem neutralidade e individualidade das concessões"
+   ],
+   "ancora": {
+    "trecho": "devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação",
+    "dispositivo": "Art. 19, inciso XIII, alínea c",
+    "conferido": true
+   }
+  },
+  "d6cf3c79ee1df588": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Checar os canais e mensagens para manter comunicação clara com setores afetados",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Documentar protocolos de envio e recebimento das comunicações com data e hora",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Garantir que todos os setores afetados recebam informações claras e atualizadas conforme o plano",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "Não manter comunicação clara e aberta com os setores afetados",
+    "Falta de protocolos documentados para envio e confirmação de comunicações"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "manter uma comunicação clara e aberta com todos os setores afetados;",
+    "dispositivo": "item 142, alínea d",
+    "conferido": true
+   }
+  },
+  "dac445af2c7897a3": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se os indicadores DEC e FEC estão publicados no sítio eletrônico com data",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Gerar e publicar os indicadores de duração e frequência de interrupções sem aplicação de expurgos",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Manter arquivos e cópias datadas das publicações por até cinco anos conforme o dever",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Aplicar expurgos aos indicadores de duração e frequência de interrupções",
+    "Deixar de informar ou manter os indicadores DEC e FEC no sítio eletrônico por até cinco anos"
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor"
+   ],
+   "ancora": {
+    "trecho": "os indicadores de duração e frequência de interrupções (DEC e FEC) efetivamente percebidas pelos usuários",
+    "dispositivo": "item 23-H",
+    "conferido": true
+   }
+  },
+  "dace5661de038677": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar nos contratos que reembolsos serão feitos preservando neutralidade da operação.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar cláusulas que expressem que não se trata de rateio nem prestação de serviços.",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Arquivar comprovantes de reembolso e comunicações que preservem a individualidade das concessões.",
+     "area": "Financeiro"
+    }
+   ],
+   "evitar": [
+    "Tratar cessões emergenciais como rateio ou prestação de serviços, em desacordo com o dispositivo.",
+    "Não assegurar reembolso pela cessionária à cedente garantindo neutralidade da operação.",
+    "Não preservar a individualidade das concessões nas documentações e reembolsos."
+   ],
+   "provas": [
+    "Contratos e aditivos que especifiquem reembolso e neutralidade operacional",
+    "Ordens de serviço e comunicações entre distribuidoras e transmissoras",
+    "Comprovantes de reembolso identificando cedente e valores reembolsados"
+   ],
+   "ancora": {
+    "trecho": "devem ser reembolsadas pela cessionária à cedente garantindo a neutralidade da operação",
+    "dispositivo": "item 139, alínea c",
+    "conferido": true
+   }
+  },
+  "db13351273cc2a40": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar que o plano prioriza a segurança de colaboradores e população",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Incluir ou reforçar medidas de segurança no plano para proteção de equipes e público",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar responsabilidades e protocolos de segurança para fiscalização",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "Não priorizar a segurança de colaboradores e da população conforme princípio do plano",
+    "Ausência de medidas de segurança documentadas no plano"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "priorizar a segurança de todos os colaboradores e da população;",
+    "dispositivo": "item 142, alínea a",
+    "conferido": true
+   }
+  },
+  "dceeebc43adca549": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir equipe responsável por interface com autoridades para planejar ações imediatas",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear autoridades públicas e órgãos reguladores relevantes e os canais de contato disponíveis",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Documentar protocolos de comunicação e fluxo de coordenação com órgãos externos no plano",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Omitir definição de ações para comunicação e coordenação com autoridades públicas e órgãos reguladores",
+    "Não documentar protocolos de envio e de recebimento das comunicações"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "Definir ações para comunicação e coordenação com autoridades públicas e órgãos reguladores;",
+    "dispositivo": "item 143, alínea h",
+    "conferido": true
+   }
+  },
+  "dd9e67e41aa4ea38": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Enviar solicitação aos Poderes Públicos para indicar até dois representantes oficiais por ente",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar nomes, contatos e cargos dos representantes e atualizar lista oficial de contatos",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar procedimentos de comunicação para emergência com os representantes indicados",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Não solicitar aos Poderes Públicos municipal, estadual e distrital a indicação prévia de até dois representantes oficiais",
+    "Manter comunicação que não seja clara e transparente, prejudicando a confiança com o Poder Público"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "solicitar aos Poderes Públicos municipal, estadual e distrital que informem previamente até dois representantes oficiais de cada ente",
+    "dispositivo": "item 115",
+    "conferido": true
+   }
+  },
+  "deb6f6ab42dd1b07": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Abrir o arquivo do Relatório Anual de Gestão do Manejo Vegetal e verificar status da coleta de dados",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Compilar e documentar detalhadamente todas as atividades de gestão da vegetação que interferem na rede",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Conferir conformidade das ações documentadas com normas técnicas e ambientais aplicáveis",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Finalizar documento para garantir transparência e controle sobre as ações de manejo vegetal",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "Não elaborar o Relatório Anual de Gestão do Manejo Vegetal",
+    "Deixar de documentar de forma detalhada todas as atividades relacionadas à gestão da vegetação"
+   ],
+   "provas": [
+    "Relatório Anual de Gestão do Manejo Vegetal finalizado e datado",
+    "Registros e documentos que comprovem as atividades de manejo vegetal incluídas no relatório"
+   ],
+   "ancora": {
+    "trecho": "elaborar Relatório Anual de Gestão do Manejo Vegetal, documentando de forma detalhada todas as atividades",
+    "dispositivo": "item 100",
+    "conferido": true
+   }
+  },
+  "deeab00be5f0f68f": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Solicitar notas fiscais, pedidos e recibos de equipamentos e materiais utilizados",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Organizar a documentação por item, descrevendo especificação e custo de cada equipamento ou material",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Preparar seção do relatório com discriminação detalhada das despesas com equipamentos e materiais",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 4,
+     "acao": "Anexar cópias das notas fiscais e protocolos de entrega ao relatório e arquivar comprovantes",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Deixar de enviar relatório às áreas de fiscalização da ANEEL em até 60 dias após o fim da situação emergencial",
+    "Não anexar 'documentação comprobatória' nem a 'discriminação detalhada de despesas com equipamentos e materiais'"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "documentação comprobatória e discriminação detalhada de despesas com equipamentos e materiais",
+    "dispositivo": "item 132, alínea e",
+    "conferido": true
+   }
+  },
+  "def2aafb6310db09": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar existência da versão vigente do plano e documentação de coordenação com o Poder Público Municipal",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Registrar eventuais lacunas de coordenação com órgãos estaduais e distritais",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Atualizar o plano para garantir segurança, qualidade, eficiência e continuidade do fornecimento, se identificado déficit",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "não estabelecer um plano de manejo vegetal na área de atuação",
+    "não coordenar o plano com o Poder Público Municipal",
+    "não articular com os órgãos competentes do Poder Público Estadual e Distrital"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "estabelecer um plano de manejo vegetal na sua área de atuação,",
+    "dispositivo": "item 94",
+    "conferido": true
+   }
+  },
+  "e2ce14fe1ddd043b": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Compilar os casos de remoção de árvores com localização e motivo por conjunto elétrico",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Verificar e registrar o motivo da remoção (risco iminente, doenças, porte inadequado) para cada caso",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Incluir os casos detalhados de remoção no Relatório Anual de Gestão do Manejo Vegetal",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "Deixar de relatar os casos de remoção de árvores com localização e motivo",
+    "Remover árvores sem justificar motivo como risco iminente, doença ou porte inadequado"
+   ],
+   "provas": [
+    "Relatórios de remoção com localização, motivo e vínculo ao conjunto elétrico",
+    "Laudos ou avaliações técnicas que justifiquem a remoção"
+   ],
+   "ancora": {
+    "trecho": "relatar os casos de remoção de árvores, detalhando a localização, o motivo da remoção",
+    "dispositivo": "item 101, alínea d",
+    "conferido": true
+   }
+  },
+  "e6a5fd13a95d9e25": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se a versão publicada no sítio eletrônico é a mais atualizada.",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Confirmar disponibilidade do Relatório nos postos de atendimento presencial, por posto.",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Capturar e arquivar página publicada com data; registrar disponibilidade por posto como prova.",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 4,
+     "acao": "Registrar e abrir chamado ao fornecedor em caso de indisponibilidade, informando início, fim e causa.",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não disponibilizar a versão mais atualizada do Relatório no sítio eletrônico e nos postos presenciais.",
+    "Deixar de registrar indisponibilidade de sistemas e canais com início, fim, causa e chamado aberto."
+   ],
+   "provas": [
+    "Página publicada no sítio eletrônico, com data (captura ou registro de publicação)",
+    "Disponibilidade nos postos de atendimento presencial, por posto",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor"
+   ],
+   "ancora": {
+    "trecho": "disponibilizar a versão mais atualizada de seu Relatório Anual de Gestão do Manejo Vegetal",
+    "dispositivo": "item 102",
+    "conferido": true
+   }
+  },
+  "e85f635d48fa4eb0": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar se as escolhas tecnológicas atuais consideram espécies predominantes e sazonalidade local",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Mapear espécies predominantes, sazonalidade e características de crescimento na área de atuação",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 3,
+     "acao": "Ajustar projetos e estratégias operacionais conforme os desafios específicos da vegetação local",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "escolher tecnologias, projetos ou estratégias sem considerar espécies predominantes e sazonalidade local",
+    "ignorar características de crescimento da vegetação ao planejar operações",
+    "adotar soluções que não garantam prestação de serviço adequada diante dos desafios locais"
+   ],
+   "provas": [
+    "Relatório técnico com análise das espécies predominantes, sazonalidade e características de crescimento",
+    "Justificativa técnica das escolhas de tecnologia, projetos e estratégias operacionais"
+   ],
+   "ancora": {
+    "trecho": "considerar os desafios específicos da vegetação local, incluindo aspectos como espécies predominantes, sazonalidade",
+    "dispositivo": "item 97",
+    "conferido": true
+   }
+  },
+  "e863a4cbf5a00dd2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Preparar rascunho da comunicação anual com sumário dos protocolos e enviar para revisão interna",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Consolidar versões datadas dos planos, aprovações e histórico de mudanças",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolo de envio com data, hora e número e arquivar confirmação de recebimento",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de realizar comunicações formais com periodicidade anual",
+    "Não detalhar a execução dos protocolos estabelecidos na comunicação",
+    "Não garantir que todos os envolvidos estejam familiarizados com os procedimentos de comunicação"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Atas, ofícios e registros de contato com o Poder Público, com data e interlocutor",
+    "Versões datadas dos planos e procedimentos, com aprovação e histórico de mudanças"
+   ],
+   "ancora": {
+    "trecho": "realizar comunicações formais, com periodicidade anual, aos representantes do Poder Público, detalhando a execução dos protocolos",
+    "dispositivo": "item 120",
+    "conferido": true
+   }
+  },
+  "e9ca87b9dd7c9285": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Checar os canais internos e confirmar funcionamento para informar e coordenar ações durante contingências",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Formalizar canais e protocolos de comunicação interna com responsáveis e fluxos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar indisponibilidades de sistemas e chamados abertos ao fornecedor, se houver",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "não estabelecer canais eficientes de comunicação interna para informar e coordenar ações",
+    "falha em registrar indisponibilidade de sistemas e canais com início, fim e causa"
+   ],
+   "provas": [
+    "Versão vigente do plano, com data de aprovação e histórico de revisões",
+    "Registro de indisponibilidade de sistemas e canais (próprios ou de terceiros), com início, fim, causa e chamado aberto ao fornecedor",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número"
+   ],
+   "ancora": {
+    "trecho": "Estabelecer canais eficientes de comunicação interna para informar e coordenar ações durante contingências",
+    "dispositivo": "item 143, alínea d",
+    "conferido": true
+   }
+  },
+  "ec71a30e02807a43": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir a equipe de manejo para revisar registros de aceiro por conjunto elétrico.",
+     "area": "Meio Ambiente/Arborização"
+    },
+    {
+     "n": 2,
+     "acao": "Coletar e organizar evidências físicas e documentais do aceiro realizadas em faixas de servidão.",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 3,
+     "acao": "Consolidar relato do aceiro por conjunto elétrico e preparar texto para inclusão no Relatório Anual.",
+     "area": "Meio Ambiente/Arborização"
+    }
+   ],
+   "evitar": [
+    "Omitir o relato do aceiro da vegetação em faixas de servidão por conjunto elétrico.",
+    "Apresentar relato sem identificação por conjunto elétrico, contrariando o dispositivo."
+   ],
+   "provas": [
+    "Relatórios de campo consolidados por conjunto elétrico",
+    "Registros de manutenção de faixas de servidão",
+    "Fotografias datadas das faixas de servidão e relatórios de serviço que descrevam o aceiro realizado"
+   ],
+   "ancora": {
+    "trecho": "relatar o aceiro da vegetação realizado em faixas de servidão",
+    "dispositivo": "item 101, alínea f",
+    "conferido": true
+   }
+  },
+  "eeabcc619985bac4": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Reunir contratos, notas fiscais e comprovantes relativos à contratação para avaliar valores globais",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Segregar e categorizar os recursos envolvidos por tipo de gasto conforme documentos reunidos",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Consolidar o valor global da contratação com detalhamento por tipo de gasto no relatório",
+     "area": "Regulatório"
+    },
+    {
+     "n": 4,
+     "acao": "Enviar relatório às áreas de fiscalização da ANEEL e arquivar protocolos de envio e recebimento",
+     "area": "Regulatório"
+    }
+   ],
+   "evitar": [
+    "Deixar de enviar relatório às áreas de fiscalização da ANEEL em até 60 dias após o fim da situação emergencial",
+    "Não discriminar o 'valor global da contratação' e os recursos 'segregados por tipo de gasto'"
+   ],
+   "provas": [
+    "Relatório elaborado, com data e destinatário",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "valor global da contratação com detalhamento dos recursos envolvidos",
+    "dispositivo": "item 132, alínea a",
+    "conferido": true
+   }
+  },
+  "ef6845fb40369ad2": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar no sistema registros de cessão e conferir campos que indiquem a proporção de cada cedente",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 2,
+     "acao": "Garantir que todas informações e documentos evidenciem a proporção de cada distribuidora cedente",
+     "area": "TI/Sistemas"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolos de envio e recebimento com data, hora e número para rastreabilidade",
+     "area": "TI/Sistemas"
+    }
+   ],
+   "evitar": [
+    "Não evidenciar a proporção de cada distribuidora ou transmissora cedente nos registros",
+    "Agrupar dados sem individualizar a proporção de cada cedente"
+   ],
+   "provas": [
+    "Registro mantido em sistema, com data e responsável por entrada",
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Contratos, ordens de serviço e comunicações com prestadores e outras distribuidoras"
+   ],
+   "ancora": {
+    "trecho": "deverão evidenciar a proporção de cada distribuidora ou transmissora cedente.",
+    "dispositivo": "item 129",
+    "conferido": true
+   }
+  },
+  "ef8c0e08544c2dc6": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Verificar calendário e confirmar rotina de apuração mensal considerando o mês civil",
+     "area": "Regulatório"
+    },
+    {
+     "n": 2,
+     "acao": "Configurar rotina específica para apurar DICRI e DISE por interrupção em Dia Crítico ou Situação de Emergência",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Coletar e arquivar registros externos do evento com data para suportar apurações excepcionais",
+     "area": "Operação/Manutenção"
+    }
+   ],
+   "evitar": [
+    "deixar de apurar os indicadores mensalmente considerando o mês civil",
+    "apurar DICRI e DISE apenas por mês civil em vez de por interrupção em Dia Crítico ou Situação de Emergência"
+   ],
+   "provas": [
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "indicadores devem ser apurados mensalmente, considerando o mês civil",
+    "dispositivo": "item 172",
+    "conferido": true
+   }
+  },
+  "f6f4a14d4a6ded86": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Confirmar o reconhecimento da ocorrência de interrupção e iniciar comunicação ao consumidor",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 2,
+     "acao": "Divulgar aos consumidores as informações conhecidas sobre o evento após o reconhecimento",
+     "area": "Comunicação/Atendimento"
+    },
+    {
+     "n": 3,
+     "acao": "Registrar protocolos de envio e arquivar registros externos do evento com data",
+     "area": "Comunicação/Atendimento"
+    }
+   ],
+   "evitar": [
+    "não comunicar ao consumidor após o reconhecimento da ocorrência de interrupção",
+    "divulgar informações incompletas sobre o evento",
+    "não manter protocolos de envio ou registros externos do evento"
+   ],
+   "provas": [
+    "Protocolos de envio e de recebimento das comunicações, com data, hora e número",
+    "Registros externos do evento (alertas meteorológicos, decretos de emergência), com data"
+   ],
+   "ancora": {
+    "trecho": "comunicar ao consumidor, após o reconhecimento da ocorrência de interrupções no fornecimento de energia elétrica, informações sobre o evento.",
+    "dispositivo": "item 23-B",
+    "conferido": true
+   }
+  },
+  "fa76d96bea74ec08": {
+   "passos": [
+    {
+     "n": 1,
+     "acao": "Identificar violações dos limites individuais DIC, FIC, DMIC, DICRI e DISE e listar afetados",
+     "area": "Operação/Manutenção"
+    },
+    {
+     "n": 2,
+     "acao": "Elaborar memória de cálculo das compensações para cada violação detectada",
+     "area": "Regulatório"
+    },
+    {
+     "n": 3,
+     "acao": "Efetuar crédito na fatura dos consumidores ou centrais geradoras em até 2 meses após apuração",
+     "area": "Comercial/Faturamento"
+    }
+   ],
+   "evitar": [
+    "não calcular a compensação ao consumidor ou central geradora em caso de violação",
+    "não efetuar o crédito na fatura apresentada em até 2 meses após o período de apuração"
+   ],
+   "provas": [
+    "Memória de cálculo das compensações e crédito ao consumidor"
+   ],
+   "ancora": {
+    "trecho": "deve calcular a compensação ao consumidor ou central geradora",
+    "dispositivo": "item 219",
+    "conferido": true
+   }
+  }
+ }
+}
