@@ -46,7 +46,12 @@ def processar(conteudo, nome):
     with tempfile.TemporaryDirectory(prefix="athenix-upload-") as pasta:
         entrada, saida = Path(pasta) / arquivo_nome, Path(pasta) / "plano.json"
         entrada.write_bytes(conteudo)
-        env = {**os.environ, "ATHENIX_AI_MODE": "off", "PYTHONUTF8": "1"}
+        env = {
+            **os.environ,
+            "ATHENIX_AI_MODE": "off",
+            "PYTHONUTF8": "1",
+            "PYTHONPATH": os.pathsep.join(p for p in sys.path if p),
+        }
         r = subprocess.run(
             [
                 sys.executable,
