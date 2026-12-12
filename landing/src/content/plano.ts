@@ -4,6 +4,7 @@
 import dados1137 from './plano-rn1137.json' with { type: 'json' }
 import type { RascunhoAneel } from './rascunhos-aneel.ts'
 import dados1174 from './plano-ren1174.json' with { type: 'json' }
+import dados1176 from './plano-ren1176.json' with { type: 'json' }
 import { hojeISO } from './datas.ts'
 import { planoEm } from './referencia.ts'
 
@@ -257,7 +258,7 @@ export interface PlanoDados {
 /** Os dois planos, gerados pelo mesmo comando (python -m athenix processar). */
 /** A data de referência desta renderização (uma só): situação, dias e textos de prazo são recalculados a partir dela. */
 export const HOJE = hojeISO()
-export const planos = { rn1137: planoEm(dados1137 as unknown as PlanoDados, HOJE), ren1174: planoEm(dados1174 as unknown as PlanoDados, HOJE) }
+export const planos = { rn1137: planoEm(dados1137 as unknown as PlanoDados, HOJE), ren1174: planoEm(dados1174 as unknown as PlanoDados, HOJE), ren1176: planoEm(dados1176 as unknown as PlanoDados, HOJE) }
 export type NormaId = keyof typeof planos
 /** Norma da página completa: ?norma=ren1174 na URL do navegador; sem parâmetro (e no build), a RN 1.137. */
 export function normaDaUrl(): NormaId {

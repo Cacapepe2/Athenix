@@ -13,6 +13,7 @@ import { atualizar } from './datas.ts'
 export const NORMAS: { id: NormaId; rotulo: string; resumo: string; dados: PlanoDados }[] = [
   { id: 'rn1137', rotulo: 'RN 1.137/2025', resumo: 'eventos climáticos extremos', dados: planos.rn1137 },
   { id: 'ren1174', rotulo: 'REN 1.174/2026', resumo: 'abertura do mercado livre de energia', dados: planos.ren1174 },
+  { id: 'ren1176', rotulo: 'REN 1.176/2026', resumo: 'Encargo Complementar de Recursos (ECR) na fatura', dados: planos.ren1176 },
 ]
 export const NORMA_PADRAO: NormaId = 'rn1137'
 export const norma = (id: NormaId) => NORMAS.find((n) => n.id === id)!

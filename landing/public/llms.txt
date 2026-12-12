@@ -2,7 +2,7 @@
 
 > Lê uma norma da ANEEL e devolve o plano de ação: o que a distribuidora deve fazer, qual área, até quando e quanto pode custar não fazer, com o trecho exato da norma.
 
-Iniciativa em validação: MVP técnico que funciona de ponta a ponta em duas normas reais (RN ANEEL 1.137/2025 e REN ANEEL 1.174/2026), ainda sem validação comercial nem revisão jurídica humana. Não constitui parecer jurídico. Os valores em reais da demonstração são ilustrativos. Na Home da demonstração, os sistemas acoplados (SharePoint, Teams, Outlook, Power BI), as datas de conexão, os status e o time são fictícios: não há clientes nem integrações reais; normas, deveres, prazos e áreas vêm do texto oficial das normas.
+Iniciativa em validação: MVP técnico que funciona de ponta a ponta em três normas reais (RN ANEEL 1.137/2025, REN ANEEL 1.174/2026 e REN ANEEL 1.176/2026), ainda sem validação comercial nem revisão jurídica humana. Não constitui parecer jurídico. Os valores em reais da demonstração são ilustrativos. Na Home da demonstração, os sistemas acoplados (SharePoint, Teams, Outlook, Power BI), as datas de conexão, os status e o time são fictícios: não há clientes nem integrações reais; normas, deveres, prazos e áreas vêm do texto oficial das normas.
 
 ## Para quem
 
@@ -19,8 +19,16 @@ Regras determinísticas fazem a extração, os prazos e o cálculo: a mesma norm
 ## Números
 
 - 147 obrigações da RN 1.137 em menos de 20 s (15,5 s medidos, mediana de 3).
+- REN 1.174: 59 deveres da distribuidora e mais 12 condicionais (só valem se a condição ocorrer).
+- REN 1.176 (Encargo Complementar de Recursos), publicada no Diário Oficial em 23/11/2026, processada pelo modo palco: 21 deveres; 616 s com as sugestões da IA a frio e 20,8 s com cache, sem nova chamada.
 - 536 de 536 citações conferidas no arquivo oficial (RN 1.137: 228; REN 1.174: 308).
-- Mais de 700 testes automáticos (608 do motor em Python e os do site).
+- 649 testes automáticos do motor em Python, além dos do site.
+
+## Novidades
+
+- Seu caminho nesta norma: passo a passo por dever, com área e prova a guardar, ancorado num trecho literal (sugestão da IA, aguarda revisão humana).
+- Perguntas frequentes por norma, cada resposta com a citação literal conferida.
+- Radar das Resoluções Normativas da ANEEL no Diário Oficial (Seção 1, via INLABS), com as já processadas marcadas.
 
 ## Quem já ouvimos
 
@@ -28,8 +36,10 @@ Ouvimos 9 profissionais do setor elétrico e entrevistamos gestores de regulaç�
 
 ## Links
 
-- [Página inicial](https://athenix-two.vercel.app/)
+- [Página inicial](https://athenix-two.vercel.app/): o que o Athenix faz e para quem.
 - [Home da demonstração](https://athenix-two.vercel.app/demo/inicio): normas acompanhadas, áreas com pendências, sistemas e time
 - [Demonstração executiva](https://athenix-two.vercel.app/demo/executivo): quanto pode custar, o que vence e o que fazer primeiro
-- [Plano completo da RN 1.137/2025](https://athenix-two.vercel.app/demo)
-- [Plano completo da REN 1.174/2026](https://athenix-two.vercel.app/demo?norma=ren1174)
+- [Plano completo da RN 1.137/2025](https://athenix-two.vercel.app/demo): deveres, prazos, áreas e exposição da norma de eventos climáticos extremos.
+- [Plano completo da REN 1.174/2026](https://athenix-two.vercel.app/demo?norma=ren1174): deveres da abertura do mercado livre de energia.
+- [Plano completo da REN 1.176/2026](https://athenix-two.vercel.app/demo?norma=ren1176): deveres de faturamento e de informação do Encargo Complementar de Recursos.
+- [Demonstração executiva da REN 1.176/2026](https://athenix-two.vercel.app/demo/executivo?norma=ren1176): o resumo para a diretoria da norma nova.
