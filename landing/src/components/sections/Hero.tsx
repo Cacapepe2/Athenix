@@ -42,7 +42,7 @@ export function Hero() {
                     {lead} <em className="text-slate-blue">{last}</em>
                   </>
                 ) : (
-                  line
+                  line + ' '
                 )}
               </span>
             ))}

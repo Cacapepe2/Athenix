@@ -6,6 +6,12 @@
       "excludeFiles": "{node_modules/**,dist/**,dist-ssr/**,src/**,public/**}"
     }
   },
+  "routes": [
+    { "src": "^/demo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1174" }], "dest": "/normas/ren1174/plano.html" },
+    { "src": "^/demo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1176" }], "dest": "/normas/ren1176/plano.html" },
+    { "src": "^/demo/executivo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1174" }], "dest": "/normas/ren1174/executivo.html" },
+    { "src": "^/demo/executivo/?$", "override": true, "has": [{ "type": "query", "key": "norma", "value": "ren1176" }], "dest": "/normas/ren1176/executivo.html" }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

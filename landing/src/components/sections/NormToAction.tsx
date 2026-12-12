@@ -37,18 +37,14 @@ export function NormToAction() {
 
   return (
     <div id="da-norma-a-acao">
-      <div className="mx-auto max-w-7xl px-5 pt-20 sm:px-8 lg:hidden">
+      <div className="mx-auto max-w-7xl px-5 pt-20 sm:px-8">
         <Heading />
       </div>
-    <section ref={section} className="relative h-[460vh] bg-ivory" aria-label={story.eyebrow}>
+    <section ref={section} className="relative h-[320vh] lg:h-[460vh] bg-ivory" aria-label={story.eyebrow}>
       <div className="sticky top-0 flex h-svh flex-col pt-20 pb-5 lg:pt-16 lg:pb-0">
         <div className="mx-auto grid h-full min-h-0 w-full max-w-7xl grid-cols-1 max-lg:grid-rows-[auto_minmax(0,1fr)] gap-5 px-5 sm:px-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-center lg:gap-14">
           <div className="lg:py-10">
-            <div className="hidden lg:block">
-              <Heading />
-            </div>
-
-            <ol className="mt-0 lg:mt-10">
+            <ol>
               {story.steps.map((s, i) => {
                 const active = i === step
                 return (

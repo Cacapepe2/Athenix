@@ -39,17 +39,17 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
           </div>
 
           <div className="min-w-0 p-4 sm:p-5">
-            <p className="text-[0.66rem] text-ink-soft">Impacto e prioridade › Norma carregada</p>
+            <p className="text-xs text-ink-soft">Impacto e prioridade › Norma carregada</p>
             <div className="mt-1.5 flex items-start justify-between gap-3">
               <p className="font-display text-[1.15rem] leading-tight text-obsidian sm:text-[1.3rem]">
                 {demoNorm.kind} {demoNorm.number}
               </p>
               <Tag kind="estimate" label="Ilustrativo" />
             </div>
-            <p className="mt-1 text-[0.7rem] text-ink-soft">{demoNorm.subject}</p>
+            <p className="mt-1 text-xs text-ink-soft">{demoNorm.subject}</p>
 
-            <div className="mt-3 flex flex-wrap gap-x-4 border-b border-line text-[0.7rem] text-ink-soft">
-              {['Impacto', `Obrigações (${demoNorm.extracted})`, 'Alertas', 'Fontes'].map((t, i) => (
+            <div className="mt-3 flex flex-wrap gap-x-4 border-b border-line text-xs text-ink-soft">
+              {['Impacto', 'Obrigações da distribuidora', 'Alertas', 'Fontes'].map((t, i) => (
                 <span
                   key={t}
                   className={`-mb-px pb-2 whitespace-nowrap ${
@@ -65,11 +65,11 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
               <div className="flex flex-col justify-between rounded-xl bg-stone/80 p-3.5">
                 <Gauge className="h-5 w-5 text-bronze-deep" strokeWidth={1.6} />
                 <div className="mt-3">
-                  <p className="text-[0.62rem] font-semibold text-bronze-deep ">1ª prioridade</p>
+                  <p className="text-xs font-semibold text-bronze-deep ">1ª prioridade</p>
                   <p className="font-display text-[1.05rem] leading-tight text-obsidian">
                     {brl(first.impact.min)} a {brl(first.impact.max)}
                   </p>
-                  <p className="mt-1 text-[0.66rem] leading-snug text-ink-soft">
+                  <p className="mt-1 text-xs leading-snug text-ink-soft">
                     Faixa estimada com premissas e fonte. Perfil ilustrativo.
                   </p>
                   <Tag kind="review" className="mt-2" />
@@ -86,8 +86,8 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
                   >
                     <Icon className="h-4 w-4 shrink-0 text-slate-blue" strokeWidth={1.8} />
                     <span className="min-w-0 flex-1">
-                      <span className="block text-[0.7rem] font-semibold text-obsidian">{title}</span>
-                      <span className="block text-[0.62rem] text-ink-soft">{detail}</span>
+                      <span className="block text-xs font-semibold text-obsidian">{title}</span>
+                      <span className="block text-xs text-ink-soft">{detail}</span>
                     </span>
                     <ChevronRight className="h-3.5 w-3.5 text-ink-soft/60" />
                   </motion.div>
@@ -98,9 +98,9 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
             <div className="mt-2.5 rounded-lg border border-line/80 bg-white p-3">
               <div className="flex items-center justify-between gap-2">
                 <Tag kind="source" />
-                <span className="text-[0.62rem] text-ink-soft">{articleById(first.articleId).label}</span>
+                <span className="text-xs text-ink-soft">{articleById(first.articleId).label}</span>
               </div>
-              <p className="mt-1.5 text-[0.68rem] leading-relaxed text-ink-soft">
+              <p className="mt-1.5 text-xs leading-relaxed text-ink-soft">
                 {excerpt[0]}
                 <mark className=" bg-bronze/35 text-obsidian">{excerpt[1]}</mark>
                 {excerpt[2]}
@@ -123,8 +123,8 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
           <span className="relative inline-flex h-2 w-2 rounded-full bg-slate-blue" />
         </span>
         <span>
-          <span className="block text-[0.68rem] font-semibold text-obsidian">Documento carregado</span>
-          <span className="block text-[0.6rem] text-ink-soft">Documento original preservado · {demoNorm.fingerprint}</span>
+          <span className="block text-xs font-semibold text-obsidian">Documento carregado</span>
+          <span className="block text-xs text-ink-soft">Documento original preservado · {demoNorm.fingerprint}</span>
         </span>
       </motion.div>
       </motion.div>
@@ -137,11 +137,11 @@ export function HeroMockup({ px, py }: { px: MotionValue<number>; py: MotionValu
         className="rounded-xl border border-line/70 bg-white p-3.5 "
       >
         <div className="flex items-center justify-between">
-          <span className="text-[0.6rem] font-semibold text-bronze-deep ">Obrigação 1</span>
+          <span className="text-xs font-semibold text-bronze-deep ">Obrigação 1</span>
           <Tag kind="rule" label="Regras" />
         </div>
         <p className="mt-1.5 text-[0.76rem] leading-snug font-semibold text-obsidian">{first.short}</p>
-        <p className="mt-2 flex items-center gap-1.5 text-[0.62rem] text-ink-soft">
+        <p className="mt-2 flex items-center gap-1.5 text-xs text-ink-soft">
           <span className="h-px w-3 bg-bronze" />
           Fundamento: {articleById(first.articleId).label} · trecho literal
         </p>
