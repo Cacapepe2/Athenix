@@ -7,6 +7,8 @@ import { supabase, useSessao } from './sessao'
 
 // Login (/demo/entrar): Google, Microsoft ou link por e-mail, pelo Supabase Auth. Só entra quem foi
 // convidado (cadastro desligado no Supabase). Visual do app: styles/DESIGN.md.
+// Microsoft só aparece com VITE_LOGIN_MICROSOFT=ligado (depois de configurar o provedor Azure no Supabase).
+const ATIVOS = PROVEDORES.filter((p) => p.id !== 'azure' || import.meta.env.VITE_LOGIN_MICROSOFT === 'ligado')
 export function EntrarPage() {
   const { estado } = useSessao()
   const [erro, setErro] = useState('')
@@ -63,7 +65,7 @@ export function EntrarPage() {
         <h2 id="titulo-entrar" className="rotulo">Entrar</h2>
         {desligado && <p className="rounded-card border border-borda bg-stone p-3 text-sm">O login não está configurado neste ambiente. <a href="/demo/inicio" className="font-semibold underline">Abrir a demonstração</a></p>}
         <div className="flex flex-col gap-2.5">
-          {PROVEDORES.map((p) => <button key={p.id} type="button" disabled={desligado || ocupado !== null} className="botao min-h-12 w-full justify-center text-[15px] disabled:opacity-60" onClick={() => void entrarCom(p.id)}>
+          {ATIVOS.map((p) => <button key={p.id} type="button" disabled={desligado || ocupado !== null} className="botao min-h-12 w-full justify-center text-[15px] disabled:opacity-60" onClick={() => void entrarCom(p.id)}>
             <LogIn aria-hidden="true" className="h-5 w-5" />{ocupado === p.id ? 'Abrindo…' : p.rotulo}
           </button>)}
         </div>
