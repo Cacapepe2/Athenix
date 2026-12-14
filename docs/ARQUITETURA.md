@@ -147,7 +147,7 @@ sobe o app FastAPI num banco SQLite descartável, envia o arquivo e lê as obrig
   compara com o JSON versionado.
 - **Módulo:** `athenix/plano.py` (`montar`), `scripts/exportar_plano_demo.py` (`processar_norma`),
   `athenix/app.py` (API), `landing/src/content/tarefas.ts` (CSV por área e .ics),
-  `landing/src/components/plano/` (site).
+  `landing/src/app/plano/` (site).
 - **Testes:** `tests/test_plano.py`, `tests/test_comando.py`, `tests/test_demo.py`; no site,
   `landing/src/content/*.test.ts` (152 testes no site).
 - **Exemplo:** `python -m athenix processar tests/norma_poc/ren20251137.pdf --saida plano.json` → JSON

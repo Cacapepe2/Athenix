@@ -1,6 +1,8 @@
-# Athenix — landing page
+# Athenix — site e demo
 
-Site institucional da Athenix (React + TypeScript + Vite + Tailwind CSS 4 + Motion + Lucide). Não tem backend: é um site estático.
+Front da Athenix (React + TypeScript + Vite + Tailwind CSS 4 + Motion + Lucide): a landing (`/`) e a demo
+(`/demo`, `/demo/executivo`, `/demo/inicio`), que é o começo do web app. As páginas são pré-renderizadas; a
+única parte com servidor é o upload de norma (`api/processar.py`, função Python da Vercel com o `motor.zip`).
 
 ## Rodar localmente
 
@@ -19,7 +21,7 @@ Outros comandos:
 | `npm run build` | Build de **publicação**: falha enquanto o e-mail de contato for `example.com`; depois roda `build:site` |
 | `npm run build:site` | Checagem de tipos + build em `dist/` + pré-renderização (`scripts/prerender.mjs`): o HTML já sai com o conteúdo |
 | `npm run preview` | Serve o build de produção em http://localhost:4173 |
-| `npm test` | Testes (`node --test`): etapas da rolagem, rastreabilidade dos dados da demo e textos sem afirmações que o produto não sustenta |
+| `npm test` | 153 testes (`node --test`): fronteiras entre pastas, tokens e contraste, rastreabilidade dos dados da demo e textos sem afirmações que o produto não sustenta |
 
 ## Editar textos
 
@@ -39,24 +41,26 @@ Regras de conteúdo:
 
 ```
 src/
-  content/            textos (site.ts) e dados da demo (demo.ts + demo-rn1137.json)
-  components/
-    sections/         uma seção da página por arquivo, na ordem de App.tsx
-    product/          peças da interface ilustrativa (documento, selos, cena, mockup)
-    ui/               logo, botões, revelações de texto
-  hooks/              usePointerTilt (inclinação pelo mouse)
-  lib/                text.ts (realce literal, etapas) e scroll.ts (rolagem até âncoras)
-  entry-server.tsx    renderização estática usada na pré-renderização
-scripts/              check-contact.mjs (trava de publicação) e prerender.mjs
+  site/               landing: Home.tsx, sections/ (uma seção por arquivo), product/ (interface ilustrativa)
+  app/                demo que vira web app: demo/ (início e upload), executivo/, plano/
+  shared/             usado pelos dois: ui/ (logo, botões, selos, Tag), hooks/, lib/ (texto, rolagem)
+  content/            dados gerados pelo motor (JSON) e lógica pura com testes
+  styles/             tokens.css (único lugar de cor, fonte, raio, tema)
+  fronteiras.test.ts  site/ e app/ não se importam; shared/ e content/ não importam nenhum dos dois
+  App.tsx, main.tsx, entry-server.tsx, tema.ts, index.css
+scripts/              trava de publicação, pré-renderização (prerender.mjs, page-meta.mjs) e checagens do build
+api/                  processar.py (upload de norma) + motor.zip
 ```
 
-Paleta e fontes estão em `src/index.css` (`@theme`). `bronze-deep` é um tom derivado do Bronze, usado em texto pequeno sobre fundo claro para atingir contraste AA.
+O que mexe em quê e qual script gera qual JSON: `docs/ESTRUTURA.md` (raiz do repositório).
+
+Design: `docs/IDENTIDADE_VISUAL.md`. Valores só em `src/styles/tokens.css`.
 
 ## Acessibilidade e movimento
 
 - `prefers-reduced-motion` é respeitado: o Motion usa `reducedMotion="user"`, efeitos ligados à rolagem vão direto ao estado final e a rolagem até âncoras fica instantânea.
 - A demonstração usa seções e detalhes nativos, acessíveis por teclado. O menu móvel fecha com Esc. Há link "Pular para o conteúdo".
-- A rolagem até âncoras é feita por `lib/scroll.ts`: no Chromium, a rolagem suave nativa parava antes do destino ao atravessar a seção fixa.
+- A rolagem até âncoras é feita por `shared/lib/scroll.ts`: no Chromium, a rolagem suave nativa parava antes do destino ao atravessar a seção fixa.
 
 ## Publicar na Vercel
 
