@@ -1,5 +1,6 @@
-import { useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
-import { CircleHelp, Menu, X } from 'lucide-react'
+import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
+import { CircleHelp, Gauge, Globe, House, ListChecks, Moon, Search, Sun, X } from 'lucide-react'
+import { escolherTema, type TemaEscolhido } from '../../tema'
 import { LogoMark } from '../../shared/ui/Logo'
 import { armazemDoNavegador } from '../../content/respostas'
 import { normaDaUrl, planos, type NormaId } from '../../content/plano'
@@ -7,41 +8,48 @@ import { NORMAS, tituloCurto, urlDetalhe } from '../../content/executivo'
 import { buscarNaNorma } from '../../content/busca'
 
 export type PaginaDemo = 'inicio' | 'executivo' | 'plano'
-const ITENS: { id: PaginaDemo | 'site'; href: string; rotulo: string }[] = [
-  { id: 'inicio', href: '/demo/inicio', rotulo: 'Home' },
-  { id: 'executivo', href: '/demo/executivo', rotulo: 'Visão executiva' },
-  { id: 'plano', href: '/demo', rotulo: 'Plano completo' },
-  { id: 'site', href: '/', rotulo: 'Site' },
+const ITENS: { id: PaginaDemo | 'site'; href: string; rotulo: string; Icone: typeof House }[] = [
+  { id: 'inicio', href: '/demo/inicio', rotulo: 'Home', Icone: House },
+  { id: 'executivo', href: '/demo/executivo', rotulo: 'Visão executiva', Icone: Gauge },
+  { id: 'plano', href: '/demo', rotulo: 'Plano completo', Icone: ListChecks },
+  { id: 'site', href: '/', rotulo: 'Site', Icone: Globe },
 ]
 
-/** Layout das páginas da demo: sidebar fixa (menu recolhível no celular) e o conteúdo ao lado.
- *  `children` traz o próprio <header>/<main> da página. A marca Athenix mora só aqui (no celular, na barra recolhida). */
+/** Layout das telas da demo: barra no topo com a marca, a navegação por ícones (o item ativo em verde suave),
+ *  o tema e as dúvidas. `children` traz o próprio <header>/<main> da página. Guia visual: styles/DESIGN.md. */
 export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: ReactNode }) {
   const norma = atual === 'plano' ? normaDaUrl() : 'rn1137'
-  const [aberto, setAberto] = useState(false)
-  return <div className="min-h-screen lg:grid lg:grid-cols-[240px_minmax(0,1fr)] print:block">
-    <div className="z-30 border-b-[length:var(--borda-forte)] border-obsidian bg-white lg:sticky lg:top-0 lg:h-screen lg:border-r-[length:var(--borda-forte)] lg:border-b-0 print:hidden">
-      <div className="flex items-center justify-between gap-2 px-4 py-2 lg:hidden">
-        <a href="/" className="inline-flex min-h-11 items-center gap-2 text-lg font-bold"><LogoMark />Athenix</a>
-        <button type="button" className="botao" aria-expanded={aberto} aria-controls="menu-demo" onClick={() => setAberto(!aberto)}>
-          {aberto ? <X aria-hidden="true" className="h-4 w-4" /> : <Menu aria-hidden="true" className="h-4 w-4" />}{aberto ? 'Fechar menu' : 'Menu'}
-        </button>
-      </div>
-      <div id="menu-demo" className={`${aberto ? 'flex' : 'hidden'} flex-col justify-between gap-6 px-4 pb-4 lg:flex lg:h-full lg:py-6`}>
-        <nav aria-label="Menu da demonstração">
-          <a href="/" className="mb-6 hidden min-h-11 items-center gap-2 text-xl font-bold lg:inline-flex"><LogoMark />Athenix</a>
-          <ul className="flex flex-col gap-1">
-            {ITENS.map((i) => <li key={i.id}><a href={norma !== 'rn1137' && (i.id === 'executivo' || i.id === 'plano') ? i.href + '?norma=' + norma : i.href} aria-current={i.id === atual ? 'page' : undefined} className="menu-topico px-2">{i.rotulo}</a></li>)}
+  return <div data-area="app" className="min-h-screen print:block">
+    <header className="z-30 border-b border-line bg-superficie print:hidden">
+      <div className="mx-auto flex max-w-[1440px] items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-8">
+        <a href="/" className="inline-flex min-h-11 shrink-0 items-center gap-2 text-xl font-bold"><LogoMark /><span className="hidden sm:inline">Athenix</span></a>
+        <nav aria-label="Menu da demonstração" className="min-w-0 sm:ml-4">
+          <ul className="flex items-center gap-1">
+            {ITENS.map((i) => <li key={i.id}><a href={norma !== 'rn1137' && (i.id === 'executivo' || i.id === 'plano') ? i.href + '?norma=' + norma : i.href} aria-current={i.id === atual ? 'page' : undefined} title={i.rotulo} className="menu-topico gap-2 px-2"><i.Icone aria-hidden="true" className="h-5 w-5 shrink-0" /><span className="max-md:sr-only">{i.rotulo}</span></a></li>)}
           </ul>
         </nav>
+        <span aria-hidden="true" className="ml-auto h-8 border-l border-line" />
+        <BotaoTema />
         <Duvidas />
       </div>
-    </div>
+    </header>
     <div className="min-w-0">{children}</div>
   </div>
 }
 
-// No celular a barra não é fixa: o menu de tópicos do plano (MenuLateral) é que acompanha a rolagem.
+/** Sol/lua: troca o tema das telas da demo e guarda a escolha no navegador (src/tema.ts). */
+function BotaoTema() {
+  const [tema, setTema] = useState<TemaEscolhido>('claro')
+  // O HTML pré-renderizado sai claro; depois de montar, lê o que o index.html já aplicou.
+  useEffect(() => { setTema(document.documentElement.dataset.tema === 'escuro' ? 'escuro' : 'claro') }, [])
+  const outro: TemaEscolhido = tema === 'escuro' ? 'claro' : 'escuro'
+  return <button type="button" className="botao-tema" aria-label={`Usar tema ${outro}`} title={`Tema ${outro}`} aria-pressed={tema === 'escuro'}
+    onClick={() => { escolherTema(outro); setTema(outro) }}>
+    {tema === 'escuro' ? <Sun aria-hidden="true" className="h-5 w-5" /> : <Moon aria-hidden="true" className="h-5 w-5" />}
+  </button>
+}
+
+// A barra do topo não é fixa: o menu de tópicos do plano (MenuLateral) é que acompanha a rolagem.
 function Duvidas() {
   const dialogo = useRef<HTMLDialogElement>(null)
   const [recebido, setRecebido] = useState(false)
@@ -65,11 +73,11 @@ function Duvidas() {
     document.getElementById(`aba-${outra}`)?.focus()
   }
   return <>
-    <button type="button" className="botao w-full justify-start" aria-haspopup="dialog" aria-controls="dialogo-duvidas" onClick={() => { setRecebido(false); dialogo.current?.showModal() }}>
-      <CircleHelp aria-hidden="true" className="h-6 w-6" /><span className="cartao px-2 py-0.5 text-sm">Tire suas dúvidas</span>
+    <button type="button" className="botao px-3" aria-haspopup="dialog" aria-controls="dialogo-duvidas" onClick={() => { setRecebido(false); dialogo.current?.showModal() }}>
+      <CircleHelp aria-hidden="true" className="h-5 w-5" /><span className="max-md:sr-only">Tire suas dúvidas</span>
     </button>
     {/* <dialog> nativo: prende o foco, Esc fecha e o foco volta ao botão. */}
-    <dialog ref={dialogo} id="dialogo-duvidas" aria-labelledby="titulo-duvidas" className="cartao m-auto w-[min(92vw,440px)] bg-white p-5 text-obsidian backdrop:bg-obsidian/50">
+    <dialog ref={dialogo} id="dialogo-duvidas" aria-labelledby="titulo-duvidas" className="cartao m-auto w-[min(92vw,440px)] bg-superficie p-5 text-obsidian">
       <div className="mb-4 flex items-start justify-between gap-3">
         <h2 id="titulo-duvidas" className="text-xl font-bold">Tire suas dúvidas</h2>
         <button type="button" className="botao px-3" aria-label="Fechar" onClick={() => dialogo.current?.close()}><X aria-hidden="true" className="h-4 w-4" /></button>
@@ -99,14 +107,20 @@ function BuscarNaNorma() {
   const [termo, setTermo] = useState('')
   const achados = useMemo(() => buscarNaNorma(planos[norma].obrigacoes, termo), [norma, termo])
   return <div className="flex flex-col gap-3 text-[15px]">
-    <p className="text-sm font-semibold text-bronze-deep">Busca no texto, sem IA</p>
+    <p className="rotulo">Busca no texto, sem IA</p>
     <label className="flex flex-col gap-1 font-semibold">Norma
       <select value={norma} onChange={(e) => setNorma(e.target.value as NormaId)} className="cartao min-h-11 bg-white px-3 font-normal">
         {NORMAS.map((n) => <option key={n.id} value={n.id}>{n.rotulo}</option>)}
       </select>
     </label>
-    <label className="flex flex-col gap-1 font-semibold">Palavras<input type="search" value={termo} onChange={(e) => setTermo(e.target.value)} className="cartao min-h-11 px-3 font-normal" /></label>
-    <p role="status" className="text-sm">{termo.trim() && !achados.length ? 'Nenhum dever com essas palavras.' : achados.length ? `${achados.length} ${achados.length === 1 ? 'dever mais próximo' : 'deveres mais próximos'}` : ''}</p>
+    <label className="flex flex-col gap-1 font-semibold">Palavras
+      <span className="relative flex items-center">
+        <Search aria-hidden="true" className="pointer-events-none absolute left-3 h-4 w-4 text-ink-soft" />
+        <input type="search" value={termo} onChange={(e) => setTermo(e.target.value)} placeholder="Ex.: plano de contingência" className="cartao min-h-11 w-full pr-3 pl-9 font-normal" />
+      </span>
+    </label>
+    <p role="status" className="text-sm">{termo.trim() && !achados.length ? '' : achados.length ? `${achados.length} ${achados.length === 1 ? 'dever mais próximo' : 'deveres mais próximos'}` : ''}</p>
+    {termo.trim() && !achados.length && <div className="vazio"><Search aria-hidden="true" className="h-6 w-6" /><span>Nenhum dever com essas palavras.</span></div>}
     {!!achados.length && <ol className="flex flex-col gap-3">
       {achados.map((o) => <li key={o.id} className="border-t border-line pt-3">
         <h3 className="font-bold">{tituloCurto(o)}</h3>

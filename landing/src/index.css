@@ -31,6 +31,13 @@
   --color-status-pendente-texto: var(--cor-status-pendente-texto);
   --color-status-desativado: var(--cor-status-desativado-fundo);
   --color-status-desativado-texto: var(--cor-status-desativado-texto);
+  --color-certo: var(--cor-certo);
+  --color-certo-fundo: var(--cor-certo-fundo);
+  --color-certo-invertido: var(--cor-certo-texto-invertido);
+  --color-problema: var(--cor-problema);
+  --color-problema-fundo: var(--cor-problema-fundo);
+  --color-superficie: var(--cor-superficie);
+  --color-borda: var(--cor-borda);
 
   --font-serif: var(--fonte-base);
   --font-sans: var(--fonte-base);
@@ -563,4 +570,352 @@
 .cartao {
   border: var(--borda-forte) solid var(--cor-texto);
   border-radius: var(--raio-card);
+}
+
+/* ===================== Telas da demo (data-area="app") =====================
+   Guia: styles/DESIGN.md. Bordas finas, cantos maiores, pílulas e cor com significado:
+   vermelho = problema, verde = certo / selecionado. A landing não usa estas regras. */
+html {
+  background: var(--cor-pagina);
+}
+[data-area="app"] {
+  background: var(--cor-pagina);
+  color: var(--cor-texto);
+}
+/* Bordas pretas fortes das telas viram bordas finas e suaves. */
+[data-area="app"] :is(.border-obsidian, .border-slate-blue) {
+  border-color: var(--cor-borda);
+}
+[data-area="app"] .bloco,
+[data-area="app"] .cartao,
+[data-area="app"] .painel[data-aberto="true"] {
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-superficie);
+}
+[data-area="app"] .bloco {
+  box-shadow: none;
+}
+@media (hover: hover) {
+  [data-area="app"] .bloco:hover {
+    transform: translateY(-2px);
+    border-color: var(--cor-borda-forte);
+    box-shadow: var(--sombra-cartao);
+  }
+}
+[data-area="app"] .bloco:active {
+  transform: none;
+}
+/* Item aberto: borda e fundo com o verde de "selecionado", texto continua legível. */
+[data-area="app"] .bloco[aria-expanded="true"] {
+  border-color: var(--cor-certo);
+  background: color-mix(in srgb, var(--cor-certo) 8%, var(--cor-superficie));
+  color: var(--cor-texto);
+}
+/* Item com prazo que já passou: filete vermelho à esquerda. */
+[data-area="app"] .bloco[data-problema="true"] {
+  border-left: 4px solid var(--cor-problema);
+}
+
+/* Segmentado: trilho escuro com a opção ativa em verde (como chave liga/desliga). */
+[data-area="app"] [role="group"]:has(> .seg) {
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-hover);
+}
+[data-area="app"] .seg,
+[data-area="app"] .seg + .seg,
+[data-area="app"] .seg:has(+ .seg) {
+  min-height: 36px;
+  margin: 0;
+  border: 0;
+  border-radius: calc(var(--raio) - 4px);
+  background: transparent;
+  color: var(--cor-barra-media);
+}
+[data-area="app"] .seg:hover {
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+[data-area="app"] .seg[aria-pressed="true"] {
+  background: var(--cor-certo-fundo);
+  color: var(--cor-certo);
+}
+[data-area="app"] .seg-destaque,
+[data-area="app"] .seg.seg-destaque {
+  min-height: 44px;
+  border: 1px solid var(--cor-problema);
+  border-radius: var(--raio);
+  color: var(--cor-problema);
+}
+[data-area="app"] .seg-destaque:hover {
+  background: var(--cor-problema-fundo);
+  color: var(--cor-problema);
+}
+
+/* Botões: borda fina; principal cheio em verde. */
+[data-area="app"] .botao {
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+[data-area="app"] .botao:hover {
+  border-color: var(--cor-borda-forte);
+  background: var(--cor-hover);
+  color: var(--cor-texto);
+}
+[data-area="app"] .botao-escuro,
+[data-area="app"] .botao-escuro:hover {
+  border-color: var(--cor-certo);
+  background: var(--cor-certo);
+  color: var(--cor-certo-texto-invertido);
+}
+[data-area="app"] .botao-escuro:hover {
+  background: color-mix(in srgb, var(--cor-certo) 85%, var(--cor-texto));
+}
+[data-area="app"] .botao-escuro svg {
+  color: currentColor;
+}
+[data-area="app"] .botao-remover {
+  border-color: var(--cor-problema);
+  background: var(--cor-problema-fundo);
+  color: var(--cor-problema);
+}
+[data-area="app"] .botao-remover:hover {
+  background: color-mix(in srgb, var(--cor-problema) 18%, var(--cor-superficie));
+  color: var(--cor-problema);
+}
+[data-area="app"] .escolha[aria-pressed="true"],
+[data-area="app"] .escolha[aria-pressed="true"]:hover {
+  border-color: var(--cor-certo);
+  background: var(--cor-certo-fundo);
+  color: var(--cor-certo);
+}
+[data-area="app"] .botao-limpar {
+  border-radius: var(--raio-pilula);
+}
+
+/* Campos (busca, e-mail, seleção): caixa escura/clara com borda fina; foco em verde. */
+[data-area="app"] :is(input, textarea, select) {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-pagina);
+  color: var(--cor-texto);
+}
+[data-area="app"] :is(input, textarea, select):focus-visible {
+  outline: 2px solid var(--cor-certo);
+  outline-offset: 1px;
+}
+
+/* Menu lateral da demo: item ativo com fundo verde suave, como ícone selecionado. */
+[data-area="app"] .menu-topico {
+  padding-inline: 12px;
+  border-radius: var(--raio);
+  color: var(--cor-barra-media);
+  transition:
+    background-color var(--duracao-rapida) var(--curva),
+    color var(--duracao-rapida) var(--curva);
+}
+[data-area="app"] .menu-topico:hover {
+  background: var(--cor-hover);
+  color: var(--cor-texto);
+  text-decoration: none;
+}
+[data-area="app"] .menu-topico[aria-current] {
+  background: var(--cor-certo-fundo);
+  color: var(--cor-certo);
+  font-size: 14px;
+}
+[data-area="app"] .menu-lateral,
+[data-area="app"] .menu-sub,
+[data-area="app"] .menu-topicos {
+  background: var(--cor-superficie);
+}
+[data-area="app"] .menu-lateral {
+  border-bottom-color: var(--cor-borda);
+}
+@media (max-width: 79.99rem) {
+  [data-area="app"] .menu-topicos {
+    border: 1px solid var(--cor-borda);
+    box-shadow: var(--sombra-menu);
+  }
+}
+
+/* Filtros do plano, como camadas: linha com ponto; ponto vazio = desligado, ponto verde aceso = ativo. */
+[data-area="app"] .filtro {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+  margin: 1px 0;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: var(--raio);
+  color: var(--cor-barra-media);
+  font-size: 13px;
+}
+[data-area="app"] .filtro::before {
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border: 1.5px solid var(--cor-borda-forte);
+  border-radius: var(--raio-ponto);
+  content: "";
+}
+[data-area="app"] .filtro:hover {
+  background: var(--cor-hover);
+  color: var(--cor-texto);
+}
+[data-area="app"] .filtro[aria-pressed="true"] {
+  background: var(--cor-certo-fundo);
+  color: var(--cor-texto);
+  font-weight: 600;
+}
+[data-area="app"] .filtro[aria-pressed="true"]::before {
+  border-color: var(--cor-certo);
+  background: var(--cor-certo);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--cor-certo) 22%, transparent);
+}
+[data-area="app"] .filtro-titulo {
+  color: var(--cor-barra-media);
+  letter-spacing: var(--espaco-rotulo);
+  text-transform: uppercase;
+}
+[data-area="app"] .filtro-grupo {
+  border-top-color: var(--cor-borda);
+}
+
+[data-area="app"] .painel[data-aberto="true"] {
+  border-radius: var(--raio-card);
+  box-shadow: var(--sombra-cartao);
+}
+[data-area="app"] ::selection {
+  background: var(--cor-certo);
+  color: var(--cor-certo-texto-invertido);
+}
+[data-area="app"] dialog::backdrop {
+  background: var(--cor-veu);
+}
+
+/* Peças novas (usadas nos componentes). */
+/* Rótulo pequeno em caixa-alta espaçada, em cinza. */
+.rotulo {
+  color: var(--cor-barra-media);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: var(--espaco-rotulo);
+  text-transform: uppercase;
+}
+/* Número que é problema (vermelho) ou que está certo (verde); o rótulo ao lado fica em cinza. */
+.num-problema {
+  color: var(--cor-problema);
+}
+.num-certo {
+  color: var(--cor-certo);
+}
+/* Ponto de status com brilho suave. */
+.ponto {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border-radius: var(--raio-ponto);
+  background: var(--cor-barra-media);
+}
+.ponto-problema {
+  background: var(--cor-problema);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--cor-problema) 22%, transparent);
+}
+.ponto-certo {
+  background: var(--cor-certo);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--cor-certo) 22%, transparent);
+}
+.mono {
+  font-family: var(--fonte-mono);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+/* Pílula (chip) de contagem ou etiqueta. */
+.pilula {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie);
+  font-size: 13px;
+  font-weight: 600;
+}
+.pilula-problema {
+  border-color: color-mix(in srgb, var(--cor-problema) 40%, var(--cor-borda));
+  background: var(--cor-problema-fundo);
+  color: var(--cor-problema);
+}
+.pilula-certo {
+  border-color: color-mix(in srgb, var(--cor-certo) 40%, var(--cor-borda));
+  background: var(--cor-certo-fundo);
+  color: var(--cor-certo);
+}
+/* Lista vazia ou sem resultado: caixa tracejada com ícone. */
+.vazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 32px 16px;
+  border: 1px dashed var(--cor-borda-forte);
+  border-radius: var(--raio-card);
+  color: var(--cor-barra-media);
+  text-align: center;
+}
+/* Ação que conclui algo (marcar como feita): contorno verde. */
+.botao-certo,
+[data-area="app"] .botao-certo {
+  border-color: var(--cor-certo);
+  color: var(--cor-certo);
+}
+.botao-certo:hover,
+[data-area="app"] .botao-certo:hover {
+  border-color: var(--cor-certo);
+  background: var(--cor-certo-fundo);
+  color: var(--cor-certo);
+}
+/* Número do passo da rota: círculo verde suave. */
+.numero-passo {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--cor-certo) 40%, var(--cor-borda));
+  border-radius: var(--raio-ponto);
+  background: var(--cor-certo-fundo);
+  color: var(--cor-certo);
+  font-weight: 700;
+}
+/* Botão de tema (sol/lua). */
+.botao-tema {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  cursor: pointer;
+  transition: background-color var(--duracao-rapida) var(--curva);
+}
+.botao-tema:hover {
+  background: var(--cor-hover);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-area="app"] .menu-topico,
+  .botao-tema {
+    transition: none;
+  }
 }

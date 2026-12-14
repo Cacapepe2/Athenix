@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
-import { Download, Search } from 'lucide-react'
+import { CalendarDays, Download, Inbox, Search } from 'lucide-react'
 import { LayoutDemo } from './LayoutDemo'
 import { FAQS, urlPerguntas } from '../plano/FaqNorma'
 import { useHoje } from '../../shared/hooks/useHoje'
@@ -58,12 +58,12 @@ export function InicioPage() {
 
   return <LayoutDemo atual="inicio">
     <header className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3 text-sm sm:px-8">
-      <span>{hoje ? dataBR(hoje) : 'hoje'}</span>
+      <span className="pilula mono"><CalendarDays aria-hidden="true" className="h-4 w-4 text-certo" />{hoje ? dataBR(hoje) : 'hoje'}</span>
       <span>Status dos sistemas: <Status s={status} /> <span className="text-ink-soft">(demonstração · dados fictícios)</span></span>
     </header>
     <main id="conteudo" className="mx-auto flex max-w-[1100px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
       <h1 className="sr-only">Home da demonstração Athenix</h1>
-      <p className="max-w-[85ch] text-base leading-relaxed [&_strong]:text-acento-escuro">
+      <p className="max-w-[85ch] text-base leading-relaxed">
         Bem-vindo. Aqui você confere a <strong>conexão dos sistemas</strong> e as <strong>normas acompanhadas e recomendadas</strong>.
         Veja também <strong>quem responde por cada área</strong> do seu time e quais tarefas estão <strong>em execução ou atrasadas</strong>.
         No menu, acesse a Visão executiva e o Plano completo.
@@ -79,7 +79,7 @@ export function InicioPage() {
             const faq = FAQS[n.slug as NormaId]
             return <li key={n.slug} className="cartao flex flex-col gap-2 p-4">
               <a href={urlPlanoCompleto(n.slug as NormaId)} className="inline-flex min-h-11 items-center text-lg leading-tight font-bold underline underline-offset-4">{n.nome}</a>
-              <span className="text-sm">{n.rotuloData} {dataBR(n.data)} · <strong>{n.deveres}</strong> deveres</span>
+              <span className="text-sm text-ink-soft">{n.rotuloData} {dataBR(n.data)} · <strong className="text-obsidian">{n.deveres}</strong> deveres</span>
               {!seguindo && <span className="text-sm font-semibold">Fora do acompanhamento</span>}
               {n.resumo && <p className="text-sm"><span className="font-semibold text-bronze-deep">{n.resumo.rotulo}:</span> {n.resumo.texto}</p>}
               {faq && <div className="text-sm">
@@ -100,12 +100,12 @@ export function InicioPage() {
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
           {areas.map((a) => <li key={a.area} className="cartao flex flex-col gap-1 p-4 text-sm">
             <strong className="text-base">{a.area}</strong>
-            <span className={a.vencidas ? 'font-semibold text-bronze-deep' : ''}>{a.vencidas} vencidas</span>
-            <span>{a.aVencer} a vencer</span>
-            <span>{a.recorrentes} em execução (recorrentes)</span>
+            <span className={`inline-flex items-center gap-2 ${a.vencidas ? 'num-problema font-semibold' : 'text-ink-soft'}`}><span aria-hidden="true" className={`ponto ${a.vencidas ? 'ponto-problema' : ''}`} />{a.vencidas} vencidas</span>
+            <span className="inline-flex items-center gap-2 text-ink-soft"><span aria-hidden="true" className="ponto" />{a.aVencer} a vencer</span>
+            <span className="inline-flex items-center gap-2 text-ink-soft"><span aria-hidden="true" className="ponto ponto-certo" />{a.recorrentes} em execução (recorrentes)</span>
           </li>)}
         </ul>
-        {!areas.length && <p className="text-sm">Nenhuma área com obrigação vencida, a vencer ou recorrente nas normas acompanhadas.</p>}
+        {!areas.length && <div className="vazio text-sm"><Inbox aria-hidden="true" className="h-6 w-6" />Nenhuma área com obrigação vencida, a vencer ou recorrente nas normas acompanhadas.</div>}
       </Secao>
 
       <Secao id="sistemas" titulo="Sistemas acoplados" demo>
@@ -130,7 +130,7 @@ export function InicioPage() {
         <p className="text-sm">Pessoas fictícias, sem fotos; a situação vem das áreas acima.</p>
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
           {TIME.map((p) => <li key={p.nome} className="cartao flex items-center gap-3 p-3 text-sm">
-            <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center bg-obsidian font-bold text-ivory" style={{ borderRadius: 'var(--raio-ponto)' }}>{iniciais(p.nome)}</span>
+            <span aria-hidden="true" className="numero-passo h-11 w-11">{iniciais(p.nome)}</span>
             <span className="flex flex-col"><strong>{p.nome} <span className="font-semibold text-bronze-deep">(pessoa fictícia)</span></strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span></span>
           </li>)}
         </ul>
