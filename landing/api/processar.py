@@ -1,4 +1,9 @@
-"""Upload público limitado; motor determinístico em diretório temporário, sem chamadas de IA."""
+"""Upload limitado; motor determinístico em diretório temporário, sem chamadas de IA.
+
+Com o login ligado (SUPABASE_URL e SUPABASE_PUBLISHABLE_KEY no ambiente, ou as mesmas com o prefixo
+VITE_), só aceita quem tem sessão válida no Supabase Auth: o token é conferido no próprio Supabase
+(GET /auth/v1/user). ATHENIX_CONVIDADOS (e-mails ou @dominio, separados por vírgula) restringe ainda mais.
+"""
 
 import hashlib
 import io
@@ -13,7 +18,9 @@ import zipfile
 from collections import deque
 from http.server import BaseHTTPRequestHandler
 from pathlib import Path
+from urllib.error import URLError
 from urllib.parse import unquote
+from urllib.request import Request, urlopen
 
 MAX_BYTES = 2 * 1024 * 1024
 LIMITE = threading.BoundedSemaphore(1)
@@ -88,6 +95,38 @@ def processar(conteudo, nome):
     return {"arquivo": nome, "plano": plano}
 
 
+def config_login(env=os.environ):
+    url = env.get("SUPABASE_URL") or env.get("VITE_SUPABASE_URL") or ""
+    chave = env.get("SUPABASE_PUBLISHABLE_KEY") or env.get("VITE_SUPABASE_PUBLISHABLE_KEY") or ""
+    convidados = {
+        c.strip().lower() for c in env.get("ATHENIX_CONVIDADOS", "").split(",") if c.strip()
+    }
+    return (url.rstrip("/"), chave, convidados) if url.startswith("https://") and chave else None
+
+
+def convidado(email, convidados):
+    """Sem lista, vale o convite do Supabase; com lista, o e-mail ou o @dominio precisa estar nela."""
+    email = (email or "").strip().lower()
+    if not email or "@" not in email:
+        return False
+    return not convidados or email in convidados or "@" + email.rsplit("@", 1)[1] in convidados
+
+
+def usuario_do_token(autorizacao, cfg, abrir=None):
+    """E-mail do usuário se o token for válido no Supabase; None se não for (ou se o Supabase falhar)."""
+    if not autorizacao.startswith("Bearer ") or len(autorizacao) > 4096:
+        return None
+    url, chave, _ = cfg
+    pedido = Request(f"{url}/auth/v1/user", headers={"apikey": chave, "Authorization": autorizacao})
+    try:
+        with (abrir or urlopen)(pedido, timeout=8) as r:
+            dados = json.loads(r.read(65536)) if r.status == 200 else {}
+    except (URLError, TimeoutError, ValueError, OSError):
+        return None
+    email = dados.get("email") if isinstance(dados, dict) else None
+    return email if isinstance(email, str) else None
+
+
 class handler(BaseHTTPRequestHandler):
     def responder(self, status, dados):
         corpo = json.dumps(dados, ensure_ascii=False).encode()
@@ -107,6 +146,15 @@ class handler(BaseHTTPRequestHandler):
         ):
             self.responder(403, {"erro": "Abra o site para anexar a norma."})
             return
+        cfg = config_login()
+        if cfg:
+            email = usuario_do_token(self.headers.get("Authorization", ""), cfg)
+            if not email:
+                self.responder(401, {"erro": "Entre no Athenix para anexar a norma."})
+                return
+            if not convidado(email, cfg[2]):
+                self.responder(403, {"erro": "Este e-mail não foi convidado para o Athenix."})
+                return
         if (
             self.headers.get("Transfer-Encoding")
             or len(self.headers.get_all("Content-Length", [])) != 1

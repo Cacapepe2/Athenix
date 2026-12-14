@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
-import { CircleHelp, Gauge, Globe, House, ListChecks, Moon, Search, SquareKanban, Sun, X } from 'lucide-react'
+import { CircleHelp, Gauge, Globe, House, ListChecks, LogOut, Moon, Search, SquareKanban, Sun, X } from 'lucide-react'
 import { escolherTema, type TemaEscolhido } from '../../tema'
+import { sair, useSessao, type Usuario } from '../entrar/sessao'
 import { LogoMark } from '../../shared/ui/Logo'
 import { armazemDoNavegador } from '../../content/respostas'
 import { normaDaUrl, planos, type NormaId } from '../../content/plano'
@@ -20,7 +21,11 @@ const ITENS: { id: PaginaDemo | 'site'; href: string; rotulo: string; Icone: typ
  *  o tema e as dúvidas. `children` traz o próprio <header>/<main> da página. Guia visual: styles/DESIGN.md. */
 export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: ReactNode }) {
   const norma = atual === 'plano' || atual === 'tarefas' ? normaDaUrl() : 'rn1137'
+  const { estado, usuario } = useSessao()
+  // Login ligado e sem sessão: vai para a tela de login e volta para cá depois.
+  useEffect(() => { if (estado === 'fora') location.replace(`/demo/entrar?volta=${encodeURIComponent(location.pathname + location.search + location.hash)}`) }, [estado])
   return <div data-area="app" className="min-h-screen print:block">
+    {(estado === 'verificando' || estado === 'fora') && <div className="verificando-acesso" role="status">Verificando acesso…</div>}
     <header className="z-30 border-b border-line bg-superficie print:hidden">
       <div className="mx-auto flex max-w-[1440px] items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-8">
         <a href="/" className="inline-flex min-h-11 shrink-0 items-center gap-2 text-xl font-bold"><LogoMark /><span className="hidden sm:inline">Athenix</span></a>
@@ -32,14 +37,26 @@ export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: R
         <span aria-hidden="true" className="ml-auto h-8 border-l border-line" />
         <BotaoTema />
         <Duvidas />
+        {usuario && <Conta usuario={usuario} />}
       </div>
     </header>
     <div className="min-w-0">{children}</div>
   </div>
 }
 
+/** Quem entrou (nome e foto do Google/Microsoft, ou o e-mail) e o botão de sair. */
+function Conta({ usuario }: { usuario: Usuario }) {
+  return <span className="flex items-center gap-2">
+    {usuario.foto
+      ? <img src={usuario.foto} alt="" referrerPolicy="no-referrer" className="h-9 w-9 shrink-0 object-cover" style={{ borderRadius: 'var(--raio-ponto)' }} />
+      : <span aria-hidden="true" className="numero-passo h-9 w-9 text-xs">{usuario.nome.slice(0, 2).toUpperCase()}</span>}
+    <span className="hidden max-w-[16ch] truncate text-sm font-semibold lg:inline" title={usuario.email}>{usuario.nome}</span>
+    <button type="button" className="botao-tema" aria-label={`Sair (${usuario.email})`} title="Sair" onClick={() => void sair()}><LogOut aria-hidden="true" className="h-4 w-4" /></button>
+  </span>
+}
+
 /** Sol/lua: troca o tema das telas da demo e guarda a escolha no navegador (src/tema.ts). */
-function BotaoTema() {
+export function BotaoTema() {
   const [tema, setTema] = useState<TemaEscolhido>('claro')
   // O HTML pré-renderizado sai claro; depois de montar, lê o que o index.html já aplicou.
   useEffect(() => { setTema(document.documentElement.dataset.tema === 'escuro' ? 'escuro' : 'claro') }, [])

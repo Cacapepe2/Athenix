@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Paperclip } from 'lucide-react'
 import type { PlanoDados } from '../../content/plano'
+import { tokenAtual } from '../entrar/sessao'
 
 type Resultado = { arquivo: string; plano: PlanoDados; segundos: number }
 
@@ -14,8 +15,9 @@ export function UploadNorma() {
     if (arquivo.size > 2 * 1024 * 1024) { setErro('Envie um PDF de até 2 MB.'); return }
     setOcupado(true)
     try {
+      const token = await tokenAtual()
       const r = await fetch('/api/processar', {
-        method: 'POST', headers: { 'Content-Type': 'application/pdf', 'X-Athenix-Upload': '1', 'X-Filename': encodeURIComponent(arquivo.name) },
+        method: 'POST', headers: { 'Content-Type': 'application/pdf', 'X-Athenix-Upload': '1', 'X-Filename': encodeURIComponent(arquivo.name), ...(token ? { Authorization: `Bearer ${token}` } : {}) },
         body: arquivo, signal: AbortSignal.timeout(60000),
       })
       const dados = await r.json()

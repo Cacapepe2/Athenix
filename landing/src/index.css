@@ -929,6 +929,35 @@ html {
 .cartao-issue:active {
   cursor: grabbing;
 }
+/* Campo de e-mail do login: pílula com ícone e botão verde de seta dentro. */
+.campo-entrar {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-pagina);
+}
+.campo-entrar:focus-within {
+  outline: 2px solid var(--cor-certo);
+  outline-offset: 1px;
+}
+[data-area="app"] .campo-entrar input,
+[data-area="app"] .campo-entrar input:focus-visible {
+  border: 0;
+  outline: none;
+  background: transparent;
+}
+[data-area="app"] .campo-entrar .botao-escuro {
+  border-radius: var(--raio-pilula);
+}
+/* Enquanto confere o login, a tela da demo fica coberta (o HTML pré-renderizado não mostra nada). */
+.verificando-acesso {
+  position: fixed;
+  z-index: 50;
+  display: grid;
+  inset: 0;
+  place-items: center;
+  background: var(--cor-pagina);
+  color: var(--cor-barra-media);
+}
 /* Botão de tema (sol/lua). */
 .botao-tema {
   display: inline-flex;
