@@ -112,16 +112,14 @@ def convidado(email, convidados):
     return not convidados or email in convidados or "@" + email.rsplit("@", 1)[1] in convidados
 
 
-def usuario_do_token(autorizacao, cfg, abrir=urlopen):
+def usuario_do_token(autorizacao, cfg, abrir=None):
     """E-mail do usuário se o token for válido no Supabase; None se não for (ou se o Supabase falhar)."""
     if not autorizacao.startswith("Bearer ") or len(autorizacao) > 4096:
         return None
     url, chave, _ = cfg
-    pedido = Request(
-        f"{url}/auth/v1/user", headers={"apikey": chave, "Authorization": autorizacao}
-    )
+    pedido = Request(f"{url}/auth/v1/user", headers={"apikey": chave, "Authorization": autorizacao})
     try:
-        with abrir(pedido, timeout=8) as r:
+        with (abrir or urlopen)(pedido, timeout=8) as r:
             dados = json.loads(r.read(65536)) if r.status == 200 else {}
     except (URLError, TimeoutError, ValueError, OSError):
         return None
