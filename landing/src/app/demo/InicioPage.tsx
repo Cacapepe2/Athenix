@@ -140,7 +140,7 @@ function Time({ areas }: { areas: AreaPendente[] }) {
     e.preventDefault()
     const f = new FormData(e.currentTarget)
     const r = adicionarIntegrante(extras, { nome: String(f.get('nome') ?? ''), cargo: String(f.get('cargo') ?? ''), area: String(f.get('area') ?? '') })
-    if (r.erro) { setErro(r.erro); return }
+    if (!r.lista) { setErro(r.erro); return }
     setExtras(r.lista)
     setErro('')
     setAberto(false)
