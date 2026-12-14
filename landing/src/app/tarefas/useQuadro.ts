@@ -13,7 +13,7 @@ export const CHAVE_TIME = 'athenix:demo:time'
  *  exemplo determinístico; depois, o que estiver guardado, já com o "marcar como feita" do plano. */
 export function useQuadro() {
   const blocos = useMemo(() => blocosDoPlano(SIM_INICIAL, 'preliminar', HOJE), [])
-  const exemplo = useMemo(() => quadroDeExemplo(blocos, TIME), [blocos])
+  const exemplo = useMemo(() => quadroDeExemplo(blocos, [VOCE, ...TIME]), [blocos])
   const [quadro, setQuadroLocal] = useState<Quadro>(exemplo)
   const [extras, setExtras] = useState<Integrante[]>([])
   const [pronto, setPronto] = useState(false)

@@ -51,7 +51,7 @@ export function abertasPorPessoa(q: Quadro): Map<string, number> {
   return m
 }
 
-/** Exemplo inicial (pessoas fictícias): cada pessoa pega as 3 primeiras issues da sua área na ordem da
+/** Exemplo inicial (você e as pessoas fictícias): cada pessoa pega as 3 primeiras issues da sua área na ordem da
  *  executiva (vencidas e maior valor primeiro), uma em cada etapa; o resto fica em Pendentes. Determinístico. */
 export function quadroDeExemplo(blocos: BlocoPlano[], pessoas: { nome: string; area: string }[]): Quadro {
   const q: Quadro = {}
