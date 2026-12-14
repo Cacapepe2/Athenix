@@ -17,6 +17,7 @@ export const COLUNAS: { id: Coluna; rotulo: string; ajuda: string }[] = [
   { id: 'revisao', rotulo: 'Em revisão', ajuda: '' },
   { id: 'concluida', rotulo: 'Concluídas', ajuda: '' },
 ]
+const ETAPAS: readonly string[] = ['a-fazer', 'andamento', 'revisao', 'concluida'] satisfies Etapa[]
 export const CHAVE_QUADRO = 'athenix:demo:quadro:v1'
 export const chaveIssue = (b: Pick<BlocoPlano, 'norma' | 'id'>) => `${b.norma}:${b.id}`
 const SEM: EstadoIssue = { responsavel: null, etapa: 'a-fazer' }
@@ -70,7 +71,7 @@ export function lerQuadro(texto: string | null): Quadro | null {
     const q: Quadro = {}
     for (const [k, v] of Object.entries(d as Record<string, unknown>)) {
       const e = v as Partial<EstadoIssue>
-      if (!/^[a-z0-9]+:.+$/.test(k) || !e || !COLUNAS.some((c) => c.id === e.etapa && c.id !== 'pendente')) continue
+      if (!/^[a-z0-9]+:.+$/.test(k) || !e || !ETAPAS.includes(e.etapa as Etapa)) continue
       q[k] = { responsavel: typeof e.responsavel === 'string' && e.responsavel ? e.responsavel : null, etapa: e.etapa as Etapa }
     }
     return q
