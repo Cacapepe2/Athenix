@@ -79,7 +79,7 @@ cd landing && npm ci && npm test && npm run build   # site; Node 24 (pode ser po
 ## Onde fica cada coisa
 - Código: `athenix/` (app FastAPI, `impacto`, `plano`, `remissoes`, `historico`,
   `parcela_variavel`; dados em `athenix/data/`), `scripts/`, `tests/` (gabarito e linha de base em
-  `tests/baseline/`), `landing/` (site Vite/React; `/demo` em `src/components/plano/`).
+  `tests/baseline/`), `landing/` (site Vite/React; `/demo` em `src/app/plano/`; estrutura em `docs/ESTRUTURA.md`).
 - Produto e estratégia: `docs/POSICIONAMENTO.md`, `README.md`.
 - Princípios e estilo de código: `AGENTS.md`.
 - Avaliação e trava: `docs/avaliacao.md`. Execução e histórico: `docs/execucao.md`.

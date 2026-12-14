@@ -15,6 +15,12 @@ SCRIPTS = {
 }
 
 
+def conteudo(dados):
+    # Os bytes do zip mudam entre Windows, Linux e macOS (metadados e zlib); nomes e conteúdo não.
+    with zipfile.ZipFile(io.BytesIO(dados)) as z:
+        return {n: z.read(n) for n in z.namelist()}
+
+
 def compilar():
     arquivos = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")
     nomes = sorted(
@@ -51,7 +57,7 @@ if __name__ == "__main__":
     dados = compilar()
     dependencias = (ROOT / "requirements.lock").read_text(encoding="utf-8-sig").encode("utf-8")
     if args.verificar:
-        assert SAIDA.read_bytes() == dados, "motor.zip deve ser regenerado"
+        assert conteudo(SAIDA.read_bytes()) == conteudo(dados), "motor.zip deve ser regenerado"
         assert (ROOT / "landing/requirements.txt").read_bytes() == dependencias
     else:
         SAIDA.write_bytes(dados)

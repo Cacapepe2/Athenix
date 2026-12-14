@@ -66,7 +66,7 @@ test('JSON e relatório incluem valor original, revisão, dispositivo e trecho; 
   const depois = montarRelatorio({ ...args, revisoes: r })
   assert.deepEqual(depois.revisoes, json.revisoes)
   assert.deepEqual({ ...depois, revisoes: [] }, antes)
-  for (const arquivo of ['./revisoes.ts', '../components/plano/RevisaoLocal.tsx']) {
+  for (const arquivo of ['./revisoes.ts', '../app/plano/RevisaoLocal.tsx']) {
     const src = readFileSync(new URL(arquivo, import.meta.url), 'utf-8')
     assert.doesNotMatch(src, /\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|dangerouslySetInnerHTML/)
   }

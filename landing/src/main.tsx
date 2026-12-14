@@ -22,7 +22,7 @@ const iniciar = (demo?: ReactNode, executivo?: ReactNode, inicio?: ReactNode, ho
 }
 // Cada página é um pedaço à parte: o plano da demo (dados de 168 obrigações) não pesa na página inicial, nem o Motion das seções da inicial na demo.
 // O prerender (scripts/prerender.mjs) põe modulepreload do pedaço de cada rota no HTML, para não esperar o index.js.
-if (isInicio(path)) import('./components/demo/InicioPage').then(({ InicioPage }) => iniciar(undefined, undefined, <InicioPage />))
-else if (isExecutivo(path)) import('./components/executivo/ExecutivoPage').then(({ ExecutivoPage }) => iniciar(undefined, <ExecutivoPage />))
-else if (isDemo(path)) import('./components/plano/PlanoPage').then(({ PlanoPage }) => iniciar(<PlanoPage />))
-else import('./Home').then(({ Home }) => iniciar(undefined, undefined, undefined, <Home />))
+if (isInicio(path)) import('./app/demo/InicioPage').then(({ InicioPage }) => iniciar(undefined, undefined, <InicioPage />))
+else if (isExecutivo(path)) import('./app/executivo/ExecutivoPage').then(({ ExecutivoPage }) => iniciar(undefined, <ExecutivoPage />))
+else if (isDemo(path)) import('./app/plano/PlanoPage').then(({ PlanoPage }) => iniciar(<PlanoPage />))
+else import('./site/Home').then(({ Home }) => iniciar(undefined, undefined, undefined, <Home />))
