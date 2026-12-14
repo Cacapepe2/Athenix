@@ -86,6 +86,15 @@ const PARES: [string, string][] = [
   ['--cor-status-ativo-texto', '--cor-status-ativo-fundo'],
   ['--cor-status-pendente-texto', '--cor-status-pendente-fundo'],
   ['--cor-status-desativado-texto', '--cor-status-desativado-fundo'],
+  ['--cor-texto', '--cor-pagina'],
+  ['--cor-barra-media', '--cor-pagina'],
+  ['--cor-barra-media', '--cor-hover'],
+  ['--cor-certo', '--cor-superficie'],
+  ['--cor-certo', '--cor-certo-fundo'],
+  ['--cor-certo-texto-invertido', '--cor-certo'],
+  ['--cor-problema', '--cor-superficie'],
+  ['--cor-problema', '--cor-problema-fundo'],
+  ['--cor-problema', '--cor-pagina'],
 ]
 
 const css = readFileSync(TOKENS, 'utf-8')
@@ -106,6 +115,20 @@ for (const [nome, vars] of [[':root', base] as const, ...temas.map(([sel, v]) =>
     }
   })
 }
+
+test('tema escuro existe, troca o fundo e mantém o vermelho e o verde como cores', () => {
+  const esc = temas.find(([sel]) => sel.includes('"escuro"'))
+  assert.ok(esc, 'bloco [data-tema="escuro"]')
+  assert.ok(luminancia(esc[1]['--cor-pagina']) < 0.02, 'fundo escuro')
+  for (const nome of ['--cor-destaque', '--cor-problema', '--cor-certo']) assert.ok(esc[1][nome], nome)
+})
+
+test('telas da demo têm bordas finas e cantos maiores; a landing segue com o raio base', () => {
+  const app = blocos.get('[data-area="app"]')
+  assert.ok(app, 'bloco [data-area="app"]')
+  assert.equal(app['--borda-forte'], '1px')
+  assert.ok(parseInt(app['--raio-card']) >= 12)
+})
 
 test('tema alternativo existe e muda o destaque', () => {
   const alt = temas.find(([sel]) => sel.includes('"alternativo"'))
@@ -128,6 +151,33 @@ test('o tema alternativo é aplicado no <html> e removido sem o parâmetro', asy
   assert.equal(doc.documentElement.dataset.tema, 'alternativo')
   aplicarTema(doc, '')
   assert.equal(doc.documentElement.dataset.tema, undefined)
+})
+
+test('o escuro escolhido no botão vale nas telas da demo, não na landing; ?tema= tem prioridade', async () => {
+  const { aplicarTema, escolherTema, temaSalvo, CHAVE_TEMA } = await import('../tema.ts')
+  const dados: Record<string, string> = {}
+  const a = { getItem: (k: string) => dados[k] ?? null, setItem: (k: string, v: string) => { dados[k] = v } }
+  const doc = { documentElement: { dataset: {} as Record<string, string> } } as unknown as Document
+  assert.equal(temaSalvo(a), 'claro')
+  escolherTema('escuro', doc, a)
+  assert.equal(dados[CHAVE_TEMA], 'escuro')
+  assert.equal(doc.documentElement.dataset.tema, 'escuro')
+  aplicarTema(doc, '', '/demo/executivo', a)
+  assert.equal(doc.documentElement.dataset.tema, 'escuro')
+  aplicarTema(doc, '', '/', a)
+  assert.equal(doc.documentElement.dataset.tema, undefined)
+  aplicarTema(doc, '?tema=alternativo', '/demo', a)
+  assert.equal(doc.documentElement.dataset.tema, 'alternativo')
+  escolherTema('claro', doc, a)
+  assert.equal(doc.documentElement.dataset.tema, undefined)
+  assert.equal(temaSalvo(a), 'claro')
+  assert.equal(temaSalvo({ getItem: () => { throw new Error('bloqueado') }, setItem: () => {} }), 'claro')
+})
+
+test('o index.html aplica o tema salvo antes da primeira pintura, com a mesma chave', () => {
+  const html = readFileSync(join(SRC, '..', 'index.html'), 'utf-8')
+  assert.match(html, /athenix:tema/)
+  assert.match(html, /\/demo/)
 })
 
 test('só o relatório imprime em paisagem (página nomeada); o resto do site imprime em retrato', () => {

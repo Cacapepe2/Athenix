@@ -51,31 +51,31 @@ export function Caminho() {
   const feitasObs = plano.obrigacoes.filter((o) => feitas.includes(o.id))
 
   return <section id="caminho" aria-labelledby="titulo-caminho" className="scroll-mt-6 space-y-6 print:hidden">
-    <h2 id="titulo-caminho" className="border-b-[length:var(--borda-titulo)] border-obsidian pb-3 text-[32px] leading-none font-bold">Seu caminho nesta norma</h2>
+    <h2 id="titulo-caminho" className="border-b border-line pb-3 text-[32px] leading-none font-bold">Seu caminho nesta norma</h2>
 
     <div className="space-y-2">
-      <h3 className="text-xl font-bold">Você está aqui</h3>
+      <h3 className="rotulo">Você está aqui</h3>
       {pronto ? <>
-        <div aria-hidden="true" className="flex h-4 overflow-hidden rounded-card border border-obsidian">
-          <span className="bg-obsidian" style={{ width: `${(c.feitas / total) * 100}%` }} />
-          <span className="bg-acento" style={{ width: `${(c.vencidas / total) * 100}%` }} />
+        <div aria-hidden="true" className="flex h-3 gap-0.5 overflow-hidden rounded-card bg-trilho">
+          <span className="bg-certo" style={{ width: `${(c.feitas / total) * 100}%` }} />
+          <span className="bg-problema" style={{ width: `${(c.vencidas / total) * 100}%` }} />
           <span className="bg-stone" style={{ width: `${(c.emDia / total) * 100}%` }} />
         </div>
-        <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
-          <li className="inline-flex items-center gap-1.5"><span aria-hidden="true" className="h-3 w-3 bg-obsidian" /><strong>{c.feitas}</strong> marcadas como feitas</li>
-          <li className="inline-flex items-center gap-1.5"><span aria-hidden="true" className="h-3 w-3 bg-acento" /><strong>{c.vencidas}</strong> vencidas</li>
-          <li className="inline-flex items-center gap-1.5"><span aria-hidden="true" className="h-3 w-3 border border-obsidian bg-stone" /><strong>{c.emDia}</strong> em dia</li>
+        <ul className="flex flex-wrap gap-2 text-sm">
+          <li className={`pilula ${c.feitas ? 'pilula-certo' : ''}`}><span aria-hidden="true" className="ponto ponto-certo" /><strong>{c.feitas}</strong> marcadas como feitas</li>
+          <li className={`pilula ${c.vencidas ? 'pilula-problema' : ''}`}><span aria-hidden="true" className="ponto ponto-problema" /><strong>{c.vencidas}</strong> vencidas</li>
+          <li className="pilula"><span aria-hidden="true" className="ponto" /><strong>{c.emDia}</strong> em dia</li>
         </ul>
-        <p className="text-xs">De {total} obrigações. “Feita” é o que vocês marcaram neste navegador; nada é enviado.</p>
+        <p className="text-xs text-ink-soft">De {total} obrigações. “Feita” é o que vocês marcaram neste navegador; nada é enviado.</p>
       </> : <p className="text-sm">Contando com a data de hoje e o que vocês marcaram neste navegador…</p>}
     </div>
 
     <div className="space-y-3">
-      <h3 className="text-xl font-bold">Sua rota</h3>
+      <h3 className="rotulo">Sua rota</h3>
       <p role="status" aria-live="polite" className="text-sm">{mudanca && <><strong>Recalculando rota.</strong>{mudanca.entraram.length > 0 && <> Entrou: {mudanca.entraram.join('; ')}.</>}{mudanca.sairam.length > 0 && <> Saiu: {mudanca.sairam.join('; ')}.</>}</>}</p>
       {rota.length ? <ol className="space-y-3">{rota.map((o, i) => <Passo key={o.id} o={o} n={i + 1} aberto={i === 0} marcar={marcar} pronto={pronto} />)}</ol>
-        : <p className="text-[15px]">Tudo marcado como feito. Nada na rota.</p>}
-      <p className="text-xs">{REGRA_ROTA}</p>
+        : <div className="vazio"><span className="numero-passo" aria-hidden="true">✓</span><span>Tudo marcado como feito. Nada na rota.</span></div>}
+      <p className="text-xs text-ink-soft">{REGRA_ROTA}</p>
       {feitasObs.length > 0 && <div className="text-sm"><h4 className="font-bold">Marcadas como feitas ({feitasObs.length})</h4>
         <ul className="mt-1 space-y-1">{feitasObs.map((o) => <li key={o.id} className="flex flex-wrap items-center gap-x-3"><span>{tituloCurto(o)}</span><button type="button" className="botao" onClick={() => marcar(o.id, false)}>Voltar para a rota</button></li>)}</ul></div>}
     </div>
@@ -86,17 +86,17 @@ function Passo({ o, n, aberto: inicial, marcar, pronto }: { o: Obrigacao; n: num
   const [aberto, setAberto] = useState(inicial)
   const k = conteudoDoPasso(plano, o, gpsDa(normaDaUrl()))
   const painel = `passo-${o.id}`
-  return <li className="rounded-card border-[length:var(--borda-forte)] border-obsidian bg-white">
+  return <li data-problema={o.situacao === 'vencida'} className="bloco cursor-auto">
     <div className="flex flex-wrap items-start gap-3 p-4">
-      <span aria-hidden="true" className="grid h-8 w-8 shrink-0 place-items-center bg-obsidian font-semibold text-white">{n}</span>
+      <span aria-hidden="true" className="numero-passo">{n}</span>
       <div className="min-w-0 flex-1">
         <h4 className="text-base leading-snug font-semibold"><span className="sr-only">Passo {n}: </span><a href={`#${idDaObrigacao(o.id)}`} className="inline-flex min-h-11 items-center underline underline-offset-4 [overflow-wrap:anywhere]">{tituloCurto(o)}</a></h4>
-        <p className="text-sm">{o.situacao === 'vencida' && <span aria-hidden="true" className="mr-1.5 inline-block h-2 w-2 rounded-full bg-acento" />}{prazoCurto(o)} · área: {o.area}{o.area_origem === 'ia' ? ' (sugerida pela IA)' : ''}{o.dispositivo ? ` · ${o.dispositivo}` : ''}</p>
+        <p className="text-sm text-ink-soft">{o.situacao === 'vencida' && <span aria-hidden="true" className="ponto ponto-problema mr-2" />}<span className={o.situacao === 'vencida' ? 'num-problema font-semibold' : ''}>{prazoCurto(o)}</span> · área: {o.area}{o.area_origem === 'ia' ? ' (sugerida pela IA)' : ''}{o.dispositivo ? ` · ${o.dispositivo}` : ''}</p>
       </div>
     </div>
     <div className="flex flex-wrap gap-2 px-4 pb-4">
       <button type="button" className="botao" aria-expanded={aberto} aria-controls={painel} onClick={() => setAberto(!aberto)}>{aberto ? 'Fechar o que fazer' : 'Ver o que fazer'}</button>
-      <button type="button" className="botao" disabled={!pronto} onClick={() => marcar(o.id, true)}>Marcar como feita</button>
+      <button type="button" className="botao botao-certo" disabled={!pronto} onClick={() => marcar(o.id, true)}>Marcar como feita</button>
     </div>
     <div id={painel} role="region" aria-label={`O que fazer: ${tituloCurto(o)}`} hidden={!aberto} className="grid gap-5 border-t border-line p-4 [grid-template-columns:repeat(auto-fit,minmax(220px,1fr))]">
       {k.origem === 'gps' ? <>
@@ -113,4 +113,4 @@ function Passo({ o, n, aberto: inicial, marcar, pronto }: { o: Obrigacao; n: num
   </li>
 }
 
-const Bloco = ({ titulo, children }: { titulo: string; children: ReactNode }) => <div className="text-[15px] leading-snug"><h5 className="mb-1 text-[13px] font-bold">{titulo}</h5>{children}</div>
+const Bloco = ({ titulo, children }: { titulo: string; children: ReactNode }) => <div className="text-[15px] leading-snug"><h5 className="rotulo mb-1.5">{titulo}</h5>{children}</div>

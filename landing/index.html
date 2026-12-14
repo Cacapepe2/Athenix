@@ -19,6 +19,14 @@
     <meta name="twitter:image" content="https://athenix-two.vercel.app/og-image.png" />
     <meta name="twitter:image:alt" content="Athenix — Da norma da ANEEL ao plano de ação da sua distribuidora" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Tema escuro escolhido na demo (src/tema.ts): aplicado antes da primeira pintura para não piscar. -->
+    <script>
+      try {
+        var t = new URLSearchParams(location.search).get('tema')
+        if (t && /^[a-z0-9-]{1,30}$/.test(t)) document.documentElement.dataset.tema = t
+        else if (/^\/demo(?:\/|$)/.test(location.pathname) && localStorage.getItem('athenix:tema') === 'escuro') document.documentElement.dataset.tema = 'escuro'
+      } catch (e) {}
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",

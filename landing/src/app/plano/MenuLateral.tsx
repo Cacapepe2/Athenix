@@ -61,7 +61,7 @@ export function MenuLateral({ grupos }: { grupos: GrupoMenu[] }) {
     <ul id="menu-topicos" className={`menu-topicos ${visivel ? '' : 'hidden'} xl:flex xl:gap-4`}>
       {grupos.map((g) => <li key={g.id} className="relative border-b border-line xl:border-0">
         <div className="flex items-stretch">
-          <a href={`#${g.id}`} aria-current={atual === g.id ? 'location' : undefined} className="flex min-h-11 flex-1 items-center px-2 text-sm font-semibold text-ink-soft hover:text-obsidian aria-[current=location]:text-acento-escuro xl:min-h-14 xl:border-y-[3px] xl:border-transparent xl:aria-[current=location]:border-b-current" onClick={() => ir(g.id)}>{g.rotulo}</a>
+          <a href={`#${g.id}`} aria-current={atual === g.id ? 'location' : undefined} className="flex min-h-11 flex-1 items-center px-2 text-sm font-semibold text-ink-soft hover:text-obsidian aria-[current=location]:text-certo xl:min-h-14 xl:border-y-[3px] xl:border-transparent xl:aria-[current=location]:border-b-current" onClick={() => ir(g.id)}>{g.rotulo}</a>
           <button type="button" className="grid min-h-11 w-11 shrink-0 cursor-pointer place-items-center text-ink-soft hover:bg-stone aria-expanded:bg-stone aria-expanded:text-obsidian" aria-expanded={aberto === g.id} aria-controls={`menu-${g.id}`} aria-label={g.conteudo ? 'Filtros de obrigações' : `Subtópicos de ${g.rotulo}`} onClick={() => setAberto(aberto === g.id ? null : g.id)}>{g.conteudo ? <ListFilter aria-hidden="true" size={17} /> : <ChevronDown aria-hidden="true" className={`h-4 w-4 transition-transform ${aberto === g.id ? 'rotate-180' : ''}`} />}</button>
         </div>
         <div id={`menu-${g.id}`} className="menu-sub" data-aberto={aberto === g.id} inert={aberto !== g.id}>

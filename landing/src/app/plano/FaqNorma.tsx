@@ -20,7 +20,7 @@ export const urlPerguntas = (norma: NormaId) => `${urlPlanoCompleto(norma)}#perg
 export function FaqDaNorma({ norma, dados = FAQS[norma] }: { norma: NormaId; dados?: { rotulo: string; perguntas: PerguntaFaq[] } }) {
   const f = dados
   if (!f) return null
-  return <section id="perguntas-frequentes" aria-labelledby="titulo-perguntas-frequentes" className="scroll-mt-6 rounded-card border border-line bg-white p-5 sm:p-7">
+  return <section id="perguntas-frequentes" aria-labelledby="titulo-perguntas-frequentes" className="scroll-mt-6 cartao bg-superficie p-5 sm:p-7">
     <h2 id="titulo-perguntas-frequentes" className="font-display text-2xl sm:text-3xl">Perguntas frequentes sobre esta norma</h2>
     <p className="mt-2 text-sm font-semibold text-bronze-deep">{f.rotulo}</p>
     <ul className="mt-4 space-y-6">

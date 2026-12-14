@@ -20,6 +20,10 @@ código (Ponytail): `AGENTS.md`, lido antes de editar código. Progresso do spri
   `rg` e ler trechos; não reler o que já foi lido; de testes e builds, só resumo e erros.
 - Ao fim de cada bloco, atualizar `.review/PROGRESSO.md` com feito, branches, PRs e próximo passo.
 
+## Design
+Antes de mexer em tela: `landing/src/styles/DESIGN.md` (cores com significado, temas claro e escuro,
+peças). Valores só em `landing/src/styles/tokens.css`; a landing não usa o visual do app.
+
 ## Subagentes (`.claude/agents/`)
 `designer-demo` (demo e relatório-piloto), `revisor` (revisão final, só leitura), `verificador`
 (testes, lint, trava, build). Passar só `docs/CONTEXTO.md` e a especificação da tarefa.

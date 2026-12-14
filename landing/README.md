@@ -45,7 +45,7 @@ src/
   app/                demo que vira web app: demo/ (início e upload), executivo/, plano/
   shared/             usado pelos dois: ui/ (logo, botões, selos, Tag), hooks/, lib/ (texto, rolagem)
   content/            dados gerados pelo motor (JSON) e lógica pura com testes
-  styles/             tokens.css (único lugar de cor, fonte, raio, tema)
+  styles/             tokens.css (único lugar de cor, fonte, raio, tema) e DESIGN.md (guia de design)
   fronteiras.test.ts  site/ e app/ não se importam; shared/ e content/ não importam nenhum dos dois
   App.tsx, main.tsx, entry-server.tsx, tema.ts, index.css
 scripts/              trava de publicação, pré-renderização (prerender.mjs, page-meta.mjs) e checagens do build
@@ -54,7 +54,7 @@ api/                  processar.py (upload de norma) + motor.zip
 
 O que mexe em quê e qual script gera qual JSON: `docs/ESTRUTURA.md` (raiz do repositório).
 
-Design: `docs/IDENTIDADE_VISUAL.md`. Valores só em `src/styles/tokens.css`.
+Design (cores, temas claro e escuro, formas, peças): `src/styles/DESIGN.md`. Valores só em `src/styles/tokens.css`.
 
 ## Acessibilidade e movimento
 

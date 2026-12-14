@@ -1,5 +1,5 @@
 /* ÚNICO lugar com cor, fonte, raio, borda, sombra e tempo de animação do site.
-   Mudou a identidade? Mude só aqui. Guia: docs/IDENTIDADE_VISUAL.md.
+   Mudou a identidade? Mude só aqui. Guia: DESIGN.md (nesta pasta).
    Tema alternativo para teste: acrescente ?tema=alternativo à URL (bloco [data-tema] no fim). */
 
 /* Só o subconjunto latin da Inter Tight (o português cabe nele); o pacote inteiro declara 7.
@@ -36,6 +36,7 @@
   --cor-status-desativado-texto: #8a1c12;
 
   --fonte-base: "Inter Tight Variable", "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --fonte-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace; /* datas e intervalos, como etiqueta */
   --tamanho-numero: clamp(51px, 6.4vw, 77px);
   --tamanho-numero-4: clamp(45px, 4.8vw, 58px);
   --tamanho-data-executiva: 38px;
@@ -51,6 +52,68 @@
   --duracao-rapida: 160ms;
   --duracao-painel: 320ms;
   --curva: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Superfícies e significado (guia: DESIGN.md). No claro são as mesmas cores de sempre. */
+  --cor-pagina: #ffffff; /* fundo atrás dos cards */
+  --cor-superficie: #ffffff; /* card, campo, menu */
+  --cor-borda: #dddddd; /* borda fina de card, campo e botão */
+  --cor-borda-forte: #111111; /* borda ao passar o mouse e de item aberto */
+  --cor-certo: #14532d; /* em dia, feito, conferido, selecionado (mesmo verde do status ativo) */
+  --cor-certo-fundo: #e3f4e6;
+  --cor-certo-texto-invertido: #ffffff; /* texto do botão principal (verde cheio) */
+  --cor-problema: #b3241a; /* prazo que já passou, multa, "Evite" (mesmo vermelho do destaque) */
+  --cor-problema-fundo: #fbe9e7;
+  --espaco-rotulo: 0.08em; /* rótulo pequeno em caixa-alta */
+  --sombra-cartao: 0 6px 20px rgb(0 0 0 / 8%);
+  --cor-veu: rgb(0 0 0 / 55%); /* fundo atrás de diálogos */
+}
+
+/* Telas da demo (data-area="app" no LayoutDemo): bordas finas, cantos maiores e pílulas. A landing não muda. */
+[data-area="app"] {
+  --raio: 10px;
+  --raio-card: 16px;
+  --raio-pilula: 999px;
+  --borda-forte: 1px;
+  --borda-titulo: 1px;
+  --sombra-hover: var(--sombra-cartao);
+}
+
+/* Tema escuro (botão sol/lua na demo, ou ?tema=escuro): fundo quase preto em camadas, o mesmo
+   vermelho e o mesmo verde em tons mais claros para manter contraste AA no fundo escuro. */
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --cor-pagina: #111111;
+  --cor-fundo: #1a1a1a;
+  --cor-superficie: #1a1a1a;
+  --cor-texto: #f2f2f2;
+  --cor-texto-invertido: #111111;
+  --cor-destaque: #ef5b4c;
+  --cor-destaque-texto: #f47a6d;
+  --cor-evite: #f7958a;
+  --cor-limpar-fundo: #3a300c;
+  --cor-limpar-borda: #6b5a1a;
+  --cor-limpar-hover: #332a0a;
+  --cor-linha-suave: #2e2e2e;
+  --cor-hover: #262626;
+  --cor-barra-teto: #f2f2f2;
+  --cor-barra-media: #a3a3a3;
+  --cor-barra-reducao: #ef5b4c;
+  --cor-trilho: #2a2a2a;
+  --cor-status-ativo-fundo: #17321d;
+  --cor-status-ativo-texto: #8fe3a0;
+  --cor-status-pendente-fundo: #3a300c;
+  --cor-status-pendente-texto: #f3d36b;
+  --cor-status-desativado-fundo: #3f1714;
+  --cor-status-desativado-texto: #f7a197;
+  --cor-borda: #2e2e2e;
+  --cor-borda-forte: #5a5a5a;
+  --cor-certo: #7ee08f;
+  --cor-certo-fundo: #17321d;
+  --cor-certo-texto-invertido: #111111;
+  --cor-problema: #f47a6d;
+  --cor-problema-fundo: #3f1714;
+  --sombra-cartao: 0 6px 20px rgb(0 0 0 / 45%);
+  --sombra-menu: 0 8px 24px rgb(0 0 0 / 50%);
 }
 
 /* Exemplo de tema: só troca o destaque (azul-petróleo). Teste: /demo/executivo?tema=alternativo */
