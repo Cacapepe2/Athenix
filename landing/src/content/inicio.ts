@@ -76,4 +76,25 @@ export const TIME = [
   { nome: 'Elisa Ramos', cargo: 'Advogada', area: 'Jurídico' },
   { nome: 'Fábio Nunes', cargo: 'Engenheiro Ambiental', area: 'Meio Ambiente/Arborização' },
 ]
+
+/** Quem está acessando a demo: aparece primeiro e destacado no time. Sem login, é um perfil de exemplo. */
+export const VOCE = { nome: 'Você', cargo: 'Assuntos Regulatórios', area: 'Regulatório' }
+
+export interface Integrante { nome: string; cargo: string; area: string }
+/** Áreas que podem receber alguém: as do time de exemplo, com os nomes usados nos planos. */
+export const AREAS_DO_TIME = [...new Set(TIME.map((p) => p.area))]
+export const LIMITE_CAMPO = 60
+
+const chaveNome = (t: string) => t.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ')
+
+/** Valida e acrescenta um integrante (guardado só no navegador). Devolve a lista nova ou o motivo da recusa. */
+export function adicionarIntegrante(atuais: Integrante[], dados: Integrante): { lista: Integrante[]; erro?: undefined } | { lista?: undefined; erro: string } {
+  const novo = { nome: dados.nome.trim().replace(/\s+/g, ' '), cargo: dados.cargo.trim().replace(/\s+/g, ' '), area: dados.area }
+  if (novo.nome.length < 2) return { erro: 'Informe o nome (pelo menos 2 letras).' }
+  if (novo.nome.length > LIMITE_CAMPO || novo.cargo.length > LIMITE_CAMPO) return { erro: `Use até ${LIMITE_CAMPO} caracteres.` }
+  if (!AREAS_DO_TIME.includes(novo.area)) return { erro: 'Escolha uma das áreas da lista.' }
+  if ([VOCE, ...TIME, ...atuais].some((p) => chaveNome(p.nome) === chaveNome(novo.nome))) return { erro: 'Essa pessoa já está no time.' }
+  return { lista: [...atuais, { ...novo, cargo: novo.cargo || 'Integrante' }] }
+}
+
 export const iniciais = (nome: string) => nome.split(/\s+/).map((p) => p[0]).slice(0, 2).join('').toUpperCase()

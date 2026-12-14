@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { areasPendentes, classeDoStatus, filtrarRadar, normasDaDemo, situacaoDaArea, statusGeral, type IndiceNormas, type RadarInlabs } from './inicio.ts'
+import { adicionarIntegrante, AREAS_DO_TIME, areasPendentes, classeDoStatus, filtrarRadar, LIMITE_CAMPO, normasDaDemo, situacaoDaArea, statusGeral, type IndiceNormas, type RadarInlabs } from './inicio.ts'
 import indice from './fixtures/normas-index.json' with { type: 'json' }
 import radar from './fixtures/radar-inlabs.json' with { type: 'json' }
 import p1137 from './plano-rn1137.json' with { type: 'json' }
@@ -52,4 +52,16 @@ test('radar: busca sem acento, mais recente primeiro', () => {
   const atos = (radar as RadarInlabs).atos
   assert.deepEqual(filtrarRadar(atos, '').map((a) => a.id), ['f2', 'f1'])
   assert.deepEqual(filtrarRadar(atos, 'DISTRIBUICAO').map((a) => a.id), ['f2'])
+})
+
+test('time: adicionar integrante valida nome, área, tamanho e repetidos (sem acento nem caixa)', () => {
+  const area = AREAS_DO_TIME[0]
+  const r = adicionarIntegrante([], { nome: '  Joana   Lima ', cargo: '', area })
+  assert.deepEqual(r.lista, [{ nome: 'Joana Lima', cargo: 'Integrante', area }])
+  assert.match(adicionarIntegrante(r.lista!, { nome: 'JOANA lima', cargo: 'x', area }).erro!, /já está/)
+  assert.match(adicionarIntegrante([], { nome: 'ana ribeiro', cargo: 'x', area }).erro!, /já está/) // do time de exemplo
+  assert.match(adicionarIntegrante([], { nome: 'Você', cargo: 'x', area }).erro!, /já está/)
+  assert.match(adicionarIntegrante([], { nome: 'J', cargo: '', area }).erro!, /nome/)
+  assert.match(adicionarIntegrante([], { nome: 'Joana', cargo: '', area: 'Inventada' }).erro!, /área/)
+  assert.match(adicionarIntegrante([], { nome: 'x'.repeat(LIMITE_CAMPO + 1), cargo: '', area }).erro!, /caracteres/)
 })

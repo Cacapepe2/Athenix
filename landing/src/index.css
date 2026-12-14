@@ -859,6 +859,14 @@ html {
   background: var(--cor-certo-fundo);
   color: var(--cor-certo);
 }
+/* Card de quem está acessando (time na Home da demo): borda e fundo verdes. */
+[data-area="app"] .cartao.cartao-destaque {
+  border: 1.5px solid var(--cor-certo);
+  background: var(--cor-certo-fundo);
+}
+.cartao-destaque .numero-passo {
+  background: var(--cor-superficie);
+}
 /* Lista vazia ou sem resultado: caixa tracejada com ícone. */
 .vazio {
   display: flex;
