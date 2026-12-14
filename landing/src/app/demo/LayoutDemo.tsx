@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
-import { CircleHelp, Gauge, Globe, House, ListChecks, Moon, Search, Sun, X } from 'lucide-react'
+import { CircleHelp, Gauge, Globe, House, ListChecks, Moon, Search, SquareKanban, Sun, X } from 'lucide-react'
 import { escolherTema, type TemaEscolhido } from '../../tema'
 import { LogoMark } from '../../shared/ui/Logo'
 import { armazemDoNavegador } from '../../content/respostas'
@@ -7,10 +7,11 @@ import { normaDaUrl, planos, type NormaId } from '../../content/plano'
 import { NORMAS, tituloCurto, urlDetalhe } from '../../content/executivo'
 import { buscarNaNorma } from '../../content/busca'
 
-export type PaginaDemo = 'inicio' | 'executivo' | 'plano'
+export type PaginaDemo = 'inicio' | 'executivo' | 'tarefas' | 'plano'
 const ITENS: { id: PaginaDemo | 'site'; href: string; rotulo: string; Icone: typeof House }[] = [
   { id: 'inicio', href: '/demo/inicio', rotulo: 'Home', Icone: House },
   { id: 'executivo', href: '/demo/executivo', rotulo: 'Visão executiva', Icone: Gauge },
+  { id: 'tarefas', href: '/demo/tarefas', rotulo: 'Tarefas', Icone: SquareKanban },
   { id: 'plano', href: '/demo', rotulo: 'Plano completo', Icone: ListChecks },
   { id: 'site', href: '/', rotulo: 'Site', Icone: Globe },
 ]
@@ -18,14 +19,14 @@ const ITENS: { id: PaginaDemo | 'site'; href: string; rotulo: string; Icone: typ
 /** Layout das telas da demo: barra no topo com a marca, a navegação por ícones (o item ativo em verde suave),
  *  o tema e as dúvidas. `children` traz o próprio <header>/<main> da página. Guia visual: styles/DESIGN.md. */
 export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: ReactNode }) {
-  const norma = atual === 'plano' ? normaDaUrl() : 'rn1137'
+  const norma = atual === 'plano' || atual === 'tarefas' ? normaDaUrl() : 'rn1137'
   return <div data-area="app" className="min-h-screen print:block">
     <header className="z-30 border-b border-line bg-superficie print:hidden">
       <div className="mx-auto flex max-w-[1440px] items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-8">
         <a href="/" className="inline-flex min-h-11 shrink-0 items-center gap-2 text-xl font-bold"><LogoMark /><span className="hidden sm:inline">Athenix</span></a>
         <nav aria-label="Menu da demonstração" className="min-w-0 sm:ml-4">
           <ul className="flex items-center gap-1">
-            {ITENS.map((i) => <li key={i.id}><a href={norma !== 'rn1137' && (i.id === 'executivo' || i.id === 'plano') ? i.href + '?norma=' + norma : i.href} aria-current={i.id === atual ? 'page' : undefined} title={i.rotulo} className="menu-topico gap-2 px-2"><i.Icone aria-hidden="true" className="h-5 w-5 shrink-0" /><span className="max-md:sr-only">{i.rotulo}</span></a></li>)}
+            {ITENS.map((i) => <li key={i.id}><a href={norma !== 'rn1137' && (i.id === 'executivo' || i.id === 'plano' || i.id === 'tarefas') ? i.href + '?norma=' + norma : i.href} aria-current={i.id === atual ? 'page' : undefined} title={i.rotulo} className="menu-topico gap-2 px-2"><i.Icone aria-hidden="true" className="h-5 w-5 shrink-0" /><span className="max-md:sr-only">{i.rotulo}</span></a></li>)}
           </ul>
         </nav>
         <span aria-hidden="true" className="ml-auto h-8 border-l border-line" />

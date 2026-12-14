@@ -9,6 +9,8 @@ import { blocosDoPlano } from '../../content/filtros'
 import { tarefasCsv } from '../../content/tarefas'
 import { armazemDoNavegador } from '../../content/respostas'
 import { UploadNorma } from './UploadNorma'
+import { useQuadro } from '../tarefas/useQuadro'
+import { abertasPorPessoa } from '../../content/quadro'
 import { adicionarIntegrante, AREAS_DO_TIME, areasPendentes, classeDoStatus, filtrarRadar, iniciais, LIMITE_CAMPO, normasDaDemo, situacaoDaArea, SISTEMAS, statusGeral, TIME, VOCE, type AreaPendente, type IndiceNormas, type Integrante, type RadarInlabs, type StatusGeral } from '../../content/inicio'
 
 // Os arquivos do gerador podem ainda não existir: o glob devolve {} e a página segue com o que há.
@@ -66,7 +68,7 @@ export function InicioPage() {
       <p className="max-w-[85ch] text-base leading-relaxed">
         Bem-vindo. Aqui você confere a <strong>conexão dos sistemas</strong> e as <strong>normas acompanhadas e recomendadas</strong>.
         Veja também <strong>quem responde por cada área</strong> do seu time e quais tarefas estão <strong>em execução ou atrasadas</strong>.
-        No menu, acesse a Visão executiva e o Plano completo.
+        No menu, acesse a Visão executiva, as Tarefas do time e o Plano completo.
       </p>
 
       <Time areas={areas} />
@@ -136,6 +138,8 @@ function Time({ areas }: { areas: AreaPendente[] }) {
   const [extras, setExtras] = useLocal<Integrante[]>('athenix:demo:time', [])
   const [aberto, setAberto] = useState(false)
   const [erro, setErro] = useState('')
+  const { quadro } = useQuadro()
+  const abertas = useMemo(() => abertasPorPessoa(quadro), [quadro])
   const adicionar = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     const f = new FormData(e.currentTarget)
@@ -161,19 +165,24 @@ function Time({ areas }: { areas: AreaPendente[] }) {
     <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(240px,1fr))]">
       <li className="cartao cartao-destaque flex items-center gap-3 p-3 text-sm" aria-label="Você, acessando agora">
         <span aria-hidden="true" className="numero-passo h-11 w-11"><UserRound className="h-5 w-5" /></span>
-        <span className="flex min-w-0 flex-col"><strong className="flex flex-wrap items-center gap-2">{VOCE.nome}<span className="pilula pilula-certo text-xs">acessando agora</span></strong><span>{VOCE.cargo} · {VOCE.area}</span><span className="font-semibold">{situacaoDaArea(VOCE.area, areas)}</span></span>
+        <span className="flex min-w-0 flex-1 flex-col"><strong className="flex flex-wrap items-center gap-2">{VOCE.nome}<span className="pilula pilula-certo text-xs">acessando agora</span></strong><span>{VOCE.cargo} · {VOCE.area}</span><span className="font-semibold">{situacaoDaArea(VOCE.area, areas)}</span><ContagemTarefas n={abertas.get(VOCE.nome) ?? 0} /></span>
       </li>
-      {TIME.map((p) => <Pessoa key={p.nome} p={p} areas={areas} nota="pessoa fictícia" />)}
-      {extras.map((p) => <Pessoa key={p.nome} p={p} areas={areas} nota="adicionado neste navegador" remover={() => setExtras(extras.filter((x) => x !== p))} />)}
+      {TIME.map((p) => <Pessoa key={p.nome} p={p} areas={areas} nota="pessoa fictícia" tarefas={abertas.get(p.nome) ?? 0} />)}
+      {extras.map((p) => <Pessoa key={p.nome} p={p} areas={areas} nota="adicionado neste navegador" tarefas={abertas.get(p.nome) ?? 0} remover={() => setExtras(extras.filter((x) => x !== p))} />)}
     </ul>
-    <p className="text-xs text-ink-soft">Sem login nesta demonstração: “Você” é um perfil de exemplo. Quem você adiciona fica só neste navegador; a situação vem das áreas com normas pendentes.</p>
+    <p className="text-xs text-ink-soft">Sem login nesta demonstração: “Você” é um perfil de exemplo. Quem você adiciona fica só neste navegador; a situação vem das áreas com normas pendentes e as tarefas abertas, do quadro de Tarefas.</p>
   </Secao>
 }
 
-function Pessoa({ p, areas, nota, remover }: { p: Integrante; areas: AreaPendente[]; nota: string; remover?: () => void }) {
+/** Issues abertas da pessoa no quadro de Tarefas, com link para ele. */
+function ContagemTarefas({ n }: { n: number }) {
+  return <a href="/demo/tarefas" className={`pilula pilula-mini mt-1 self-start ${n ? 'pilula-certo' : ''}`}>{n} {n === 1 ? 'tarefa aberta' : 'tarefas abertas'}</a>
+}
+
+function Pessoa({ p, areas, nota, tarefas, remover }: { p: Integrante; areas: AreaPendente[]; nota: string; tarefas: number; remover?: () => void }) {
   return <li className="cartao flex items-center gap-3 p-3 text-sm">
     <span aria-hidden="true" className="numero-passo h-11 w-11">{iniciais(p.nome)}</span>
-    <span className="flex min-w-0 flex-1 flex-col"><strong>{p.nome} <span className="text-xs font-semibold text-ink-soft">({nota})</span></strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span></span>
+    <span className="flex min-w-0 flex-1 flex-col"><strong>{p.nome} <span className="text-xs font-semibold text-ink-soft">({nota})</span></strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span><ContagemTarefas n={tarefas} /></span>
     {remover && <button type="button" className="botao-tema" aria-label={`Remover ${p.nome}`} title="Remover" onClick={remover}><X aria-hidden="true" className="h-4 w-4" /></button>}
   </li>
 }
