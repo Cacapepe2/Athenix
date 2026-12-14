@@ -13,7 +13,7 @@ Objetivo: mudar uma parte sem mexer no todo. O motor (Python) gera JSON; o front
 | `landing/src/app/` | Demo que vai virar o web app (`demo/`, `executivo/`, `plano/`) | Front |
 | `landing/src/shared/` | O que site e app usam (`ui/`, `hooks/`, `lib/`) | Front |
 | `landing/src/content/` | Dados (JSON gerados) e lógica pura com testes | Scripts Python gravam; front lê |
-| `landing/src/styles/` | `tokens.css` (cores, fontes, raios, temas); guia em `docs/IDENTIDADE_VISUAL.md` | Front |
+| `landing/src/styles/` | `tokens.css` (cores, fontes, raios, temas) e o guia `DESIGN.md` | Front |
 | `landing/api/` | Função Python da Vercel (upload de norma) | Usa o `motor.zip` |
 
 ## Fronteiras (conferidas por `landing/src/fronteiras.test.ts`)
