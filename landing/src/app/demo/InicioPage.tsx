@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
-import { CalendarDays, Download, Inbox, Search } from 'lucide-react'
+import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react'
+import { CalendarDays, Download, Inbox, Search, UserPlus, UserRound, X } from 'lucide-react'
 import { LayoutDemo } from './LayoutDemo'
 import { FAQS, urlPerguntas } from '../plano/FaqNorma'
 import { useHoje } from '../../shared/hooks/useHoje'
@@ -9,7 +9,7 @@ import { blocosDoPlano } from '../../content/filtros'
 import { tarefasCsv } from '../../content/tarefas'
 import { armazemDoNavegador } from '../../content/respostas'
 import { UploadNorma } from './UploadNorma'
-import { areasPendentes, classeDoStatus, filtrarRadar, iniciais, normasDaDemo, situacaoDaArea, SISTEMAS, statusGeral, TIME, type IndiceNormas, type RadarInlabs, type StatusGeral } from '../../content/inicio'
+import { adicionarIntegrante, AREAS_DO_TIME, areasPendentes, classeDoStatus, filtrarRadar, iniciais, LIMITE_CAMPO, normasDaDemo, situacaoDaArea, SISTEMAS, statusGeral, TIME, VOCE, type AreaPendente, type IndiceNormas, type Integrante, type RadarInlabs, type StatusGeral } from '../../content/inicio'
 
 // Os arquivos do gerador podem ainda não existir: o glob devolve {} e a página segue com o que há.
 const indice = Object.values(import.meta.glob<IndiceNormas>('../../content/normas-index.json', { eager: true, import: 'default' }))[0]
@@ -31,17 +31,17 @@ function baixar(nome: string, conteudo: string, tipo: string) {
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 
-const AVISO_FICTICIO = 'Sistemas acoplados, datas de conexão, status e o time são exemplos para mostrar a interface: não há clientes nem integrações reais. Normas, deveres, prazos e áreas vêm do texto oficial das normas da ANEEL processado pelo Athenix. O PDF anexado é enviado para processamento temporário; as demais marcações ficam no navegador.'
 const DADOS_REAIS = 'Dados reais do plano gerado a partir da norma oficial.'
 
 const Demonstracao = () => <span className="cartao px-2 py-0.5 text-sm font-semibold text-bronze-deep">Demonstração · dados fictícios</span>
 const Status = ({ s }: { s: StatusGeral }) => <strong className={`rounded-card px-2 py-0.5 ${classeDoStatus(s)}`}>{s}</strong>
 
-function Secao({ id, titulo, demo, children }: { id: string; titulo: string; demo?: boolean; children: ReactNode }) {
+function Secao({ id, titulo, demo, acao, children }: { id: string; titulo: string; demo?: boolean; acao?: ReactNode; children: ReactNode }) {
   return <section id={id} aria-labelledby={`titulo-${id}`} className="flex flex-col gap-4">
     <div className="flex flex-wrap items-center gap-3 border-b-[length:var(--borda-titulo)] border-obsidian pb-2">
       <h2 id={`titulo-${id}`} className={demo ? 'text-xl font-bold' : 'text-[28px] leading-tight font-bold'}>{titulo}</h2>
       {demo && <Demonstracao />}
+      {acao && <span className="ml-auto">{acao}</span>}
     </div>
     {children}
   </section>
@@ -68,7 +68,8 @@ export function InicioPage() {
         Veja também <strong>quem responde por cada área</strong> do seu time e quais tarefas estão <strong>em execução ou atrasadas</strong>.
         No menu, acesse a Visão executiva e o Plano completo.
       </p>
-      <p className="cartao -mt-6 bg-status-pendente p-4 text-[15px] leading-snug text-obsidian"><strong>Demonstração com dados fictícios.</strong> {AVISO_FICTICIO}</p>
+
+      <Time areas={areas} />
 
       <Secao id="normas" titulo="Normas que a Athenix acompanha para você">
         <p className="text-sm">{DADOS_REAIS}</p>
@@ -126,17 +127,55 @@ export function InicioPage() {
         </ul>
       </Secao>
 
-      <Secao id="time" titulo="Time fictício (exemplo)" demo>
-        <p className="text-sm">Pessoas fictícias, sem fotos; a situação vem das áreas acima.</p>
-        <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
-          {TIME.map((p) => <li key={p.nome} className="cartao flex items-center gap-3 p-3 text-sm">
-            <span aria-hidden="true" className="numero-passo h-11 w-11">{iniciais(p.nome)}</span>
-            <span className="flex flex-col"><strong>{p.nome} <span className="font-semibold text-bronze-deep">(pessoa fictícia)</span></strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span></span>
-          </li>)}
-        </ul>
-      </Secao>
     </main>
   </LayoutDemo>
+}
+
+/** Time no topo: você (quem está acessando) destacado primeiro, o time de exemplo e quem foi adicionado neste navegador. */
+function Time({ areas }: { areas: AreaPendente[] }) {
+  const [extras, setExtras] = useLocal<Integrante[]>('athenix:demo:time', [])
+  const [aberto, setAberto] = useState(false)
+  const [erro, setErro] = useState('')
+  const adicionar = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault()
+    const f = new FormData(e.currentTarget)
+    const r = adicionarIntegrante(extras, { nome: String(f.get('nome') ?? ''), cargo: String(f.get('cargo') ?? ''), area: String(f.get('area') ?? '') })
+    if (r.erro) { setErro(r.erro); return }
+    setExtras(r.lista)
+    setErro('')
+    setAberto(false)
+  }
+  const botao = <button type="button" className="botao botao-escuro" aria-expanded={aberto} aria-controls="novo-integrante" onClick={() => { setAberto(!aberto); setErro('') }}>
+    <UserPlus aria-hidden="true" className="h-4 w-4" />Adicionar integrante
+  </button>
+  return <Secao id="time" titulo="Seu time" demo acao={botao}>
+    {aberto && <form id="novo-integrante" onSubmit={adicionar} className="cartao grid gap-3 p-4 text-[15px] sm:grid-cols-[1fr_1fr_1fr_auto] sm:items-end">
+      <label className="flex flex-col gap-1 font-semibold">Nome<input name="nome" required minLength={2} maxLength={LIMITE_CAMPO} autoComplete="off" className="min-h-11 px-3 font-normal" /></label>
+      <label className="flex flex-col gap-1 font-semibold">Cargo<input name="cargo" maxLength={LIMITE_CAMPO} autoComplete="off" placeholder="Opcional" className="min-h-11 px-3 font-normal" /></label>
+      <label className="flex flex-col gap-1 font-semibold">Área
+        <select name="area" required defaultValue={AREAS_DO_TIME[0]} className="min-h-11 px-3 font-normal">{AREAS_DO_TIME.map((a) => <option key={a}>{a}</option>)}</select>
+      </label>
+      <span className="flex gap-2"><button type="submit" className="botao botao-escuro">Adicionar</button><button type="button" className="botao" onClick={() => setAberto(false)}>Cancelar</button></span>
+      <p role="alert" className="num-problema text-sm sm:col-span-4">{erro}</p>
+    </form>}
+    <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(240px,1fr))]">
+      <li className="cartao cartao-destaque flex items-center gap-3 p-3 text-sm" aria-label="Você, acessando agora">
+        <span aria-hidden="true" className="numero-passo h-11 w-11"><UserRound className="h-5 w-5" /></span>
+        <span className="flex min-w-0 flex-col"><strong className="flex flex-wrap items-center gap-2">{VOCE.nome}<span className="pilula pilula-certo text-xs">acessando agora</span></strong><span>{VOCE.cargo} · {VOCE.area}</span><span className="font-semibold">{situacaoDaArea(VOCE.area, areas)}</span></span>
+      </li>
+      {TIME.map((p) => <Pessoa key={p.nome} p={p} areas={areas} nota="pessoa fictícia" />)}
+      {extras.map((p) => <Pessoa key={p.nome} p={p} areas={areas} nota="adicionado neste navegador" remover={() => setExtras(extras.filter((x) => x !== p))} />)}
+    </ul>
+    <p className="text-xs text-ink-soft">Sem login nesta demonstração: “Você” é um perfil de exemplo. Quem você adiciona fica só neste navegador; a situação vem das áreas com normas pendentes.</p>
+  </Secao>
+}
+
+function Pessoa({ p, areas, nota, remover }: { p: Integrante; areas: AreaPendente[]; nota: string; remover?: () => void }) {
+  return <li className="cartao flex items-center gap-3 p-3 text-sm">
+    <span aria-hidden="true" className="numero-passo h-11 w-11">{iniciais(p.nome)}</span>
+    <span className="flex min-w-0 flex-1 flex-col"><strong>{p.nome} <span className="text-xs font-semibold text-ink-soft">({nota})</span></strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span></span>
+    {remover && <button type="button" className="botao-tema" aria-label={`Remover ${p.nome}`} title="Remover" onClick={remover}><X aria-hidden="true" className="h-4 w-4" /></button>}
+  </li>
 }
 
 function Acoes() {
