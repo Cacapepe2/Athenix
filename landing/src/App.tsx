@@ -5,9 +5,10 @@ import { handleAnchorClick } from './shared/lib/scroll'
 export const isDemo = (path: string) => /^\/demo\/?$/.test(path)
 export const isExecutivo = (path: string) => /^\/demo\/executivo\/?$/.test(path)
 export const isInicio = (path: string) => /^\/demo\/inicio\/?$/.test(path)
+export const isTarefas = (path: string) => /^\/demo\/tarefas\/?$/.test(path)
 
-/** `home`, `demo`, `executivo` e `inicio`: as páginas /, /demo, /demo/executivo e /demo/inicio, passadas pelo ponto de entrada (no navegador, carregadas à parte). */
-export default function App({ path = '/', home, demo, executivo, inicio }: { path?: string; home?: ReactNode; demo?: ReactNode; executivo?: ReactNode; inicio?: ReactNode }) {
+/** `home`, `demo`, `executivo`, `inicio` e `tarefas`: as páginas /, /demo, /demo/executivo, /demo/inicio e /demo/tarefas, passadas pelo ponto de entrada (no navegador, carregadas à parte). */
+export default function App({ path = '/', home, demo, executivo, inicio, tarefas }: { path?: string; home?: ReactNode; demo?: ReactNode; executivo?: ReactNode; inicio?: ReactNode; tarefas?: ReactNode }) {
   const reduce = useReducedMotion() ?? false
   useEffect(() => {
     const onClick = (e: MouseEvent) => handleAnchorClick(e, reduce)
@@ -18,7 +19,7 @@ export default function App({ path = '/', home, demo, executivo, inicio }: { pat
   return (
     // reducedMotion="user": respeita prefers-reduced-motion em todas as animações do Motion.
     <MotionConfig reducedMotion="user">
-      {isInicio(path) ? inicio : isExecutivo(path) ? executivo : isDemo(path) ? demo : home}
+      {isTarefas(path) ? tarefas : isInicio(path) ? inicio : isExecutivo(path) ? executivo : isDemo(path) ? demo : home}
     </MotionConfig>
   )
 }

@@ -904,6 +904,31 @@ html {
   color: var(--cor-certo);
   font-weight: 700;
 }
+/* Pílula pequena (dentro de card). */
+.pilula.pilula-mini {
+  min-height: 0;
+  padding: 2px 10px;
+  font-size: 12px;
+}
+/* Coluna do quadro de tarefas: trilho suave; ao arrastar por cima, borda verde tracejada. */
+.coluna {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-card);
+  background: color-mix(in srgb, var(--cor-hover) 55%, var(--cor-pagina));
+  transition:
+    background-color var(--duracao-rapida) var(--curva),
+    border-color var(--duracao-rapida) var(--curva);
+}
+.coluna[data-sobre="true"] {
+  border: 1.5px dashed var(--cor-certo);
+  background: var(--cor-certo-fundo);
+}
+.cartao-issue {
+  cursor: grab;
+}
+.cartao-issue:active {
+  cursor: grabbing;
+}
 /* Botão de tema (sol/lua). */
 .botao-tema {
   display: inline-flex;

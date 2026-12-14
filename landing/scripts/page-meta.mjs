@@ -5,6 +5,7 @@ export const pages = [
   { path: '/demo', entry: 'src/app/plano/PlanoPage.tsx', file: 'demo/index.html' },
   { path: '/demo/inicio', entry: 'src/app/demo/InicioPage.tsx', file: 'demo/inicio/index.html', title: 'Home da demo Athenix — normas reais, demonstração com dados fictícios de sistemas e time', description: 'Demonstração com dados fictícios de sistemas e time: as normas da ANEEL que a Athenix acompanha (dados reais do texto oficial), as áreas com obrigações vencidas ou a vencer e o acesso à visão executiva e ao plano completo. Em validação.' },
   { path: '/demo/executivo', entry: 'src/app/executivo/ExecutivoPage.tsx', file: 'demo/executivo/index.html' },
+  { path: '/demo/tarefas', entry: 'src/app/tarefas/TarefasPage.tsx', file: 'demo/tarefas/index.html', title: 'Tarefas da demo Athenix — quem faz cada parte do plano', description: 'Quadro de tarefas da demonstração: cada card é um dever da distribuidora no plano gerado a partir da norma oficial da ANEEL. Atribua responsáveis e arraste entre etapas; time fictício, tudo fica no navegador. Em validação.' },
 ]
 
 export const paginasEstaticas = pages.flatMap((p) => {
