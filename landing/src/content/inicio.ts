@@ -1,5 +1,5 @@
 // Home da demo (/demo/inicio). Lógica pura, testada em inicio.test.ts; quem carrega os JSONs (import.meta.glob)
-// é components/demo/InicioPage.tsx. Normas e áreas vêm dos dados reais; sistemas e time são fictícios ("Demonstração").
+// é app/demo/InicioPage.tsx. Normas e áreas vêm dos dados reais; sistemas e time são fictícios ("Demonstração").
 import type { PlanoDados, Situacao } from './plano.ts'
 
 /** Contrato com o gerador: landing/src/content/normas-index.json. */

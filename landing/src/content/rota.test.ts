@@ -71,6 +71,6 @@ test('card do passo: GPS com rótulo e âncora; sem GPS para o dever, o que o pl
 })
 
 test('a fixture do GPS nunca entra na produção', () => {
-  for (const arq of ['../components/plano/Caminho.tsx', '../components/executivo/ExecutivoPage.tsx'])
+  for (const arq of ['../app/plano/Caminho.tsx', '../app/executivo/ExecutivoPage.tsx'])
     assert.doesNotMatch(readFileSync(new URL(arq, import.meta.url), 'utf-8'), /fixtures?\//)
 })

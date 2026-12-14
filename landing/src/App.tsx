@@ -1,6 +1,6 @@
 import { useEffect, type ReactNode } from 'react'
 import { MotionConfig, useReducedMotion } from 'motion/react'
-import { handleAnchorClick } from './lib/scroll'
+import { handleAnchorClick } from './shared/lib/scroll'
 
 export const isDemo = (path: string) => /^\/demo\/?$/.test(path)
 export const isExecutivo = (path: string) => /^\/demo\/executivo\/?$/.test(path)

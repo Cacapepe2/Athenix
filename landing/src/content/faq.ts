@@ -1,5 +1,5 @@
 // FAQ por norma: contrato com o gerador (landing/src/content/faq-<slug>.json). Lógica pura, testada em faq.test.ts;
-// quem carrega os JSONs (import.meta.glob) é components/plano/FaqNorma.tsx. Nada aqui escreve conteúdo regulatório.
+// quem carrega os JSONs (import.meta.glob) é app/plano/FaqNorma.tsx. Nada aqui escreve conteúdo regulatório.
 export interface CitacaoFaq { dever_id: string | null; dispositivo: string; trecho: string; conferido: boolean }
 export interface PerguntaFaq { pergunta: string; resposta: string; citacoes: CitacaoFaq[] }
 export interface FaqNorma { norma: string; rotulo: string; perguntas: PerguntaFaq[] }

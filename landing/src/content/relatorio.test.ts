@@ -60,7 +60,7 @@ test('CSV: colunas novas (o_que_ja_fazemos, situacao, provas_marcadas, area, suj
 })
 
 test('o relatório não usa rede', () => {
-  for (const arq of ['./relatorio.ts', '../components/plano/Relatorio.tsx']) {
+  for (const arq of ['./relatorio.ts', '../app/plano/Relatorio.tsx']) {
     assert.doesNotMatch(readFileSync(new URL(arq, import.meta.url), 'utf-8'), /\bfetch\s*\(|XMLHttpRequest|sendBeacon/)
   }
 })

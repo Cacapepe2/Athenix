@@ -44,7 +44,7 @@ test('marcar a mesma prova duas vezes desmarca', () => {
 })
 
 test('nada sai por rede: o código das respostas não usa fetch, XHR nem beacon', () => {
-  for (const arq of ['./respostas.ts', '../components/plano/Respostas.tsx']) {
+  for (const arq of ['./respostas.ts', '../app/plano/Respostas.tsx']) {
     const src = readFileSync(new URL(arq, import.meta.url), 'utf-8')
     assert.doesNotMatch(src, /\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket/)
   }

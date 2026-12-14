@@ -1,10 +1,10 @@
 import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import App from './App'
-import { Home } from './Home'
-import { PlanoPage } from './components/plano/PlanoPage'
-import { ExecutivoPage } from './components/executivo/ExecutivoPage'
-import { InicioPage } from './components/demo/InicioPage'
+import { Home } from './site/Home'
+import { PlanoPage } from './app/plano/PlanoPage'
+import { ExecutivoPage } from './app/executivo/ExecutivoPage'
+import { InicioPage } from './app/demo/InicioPage'
 
 /** O dia (America/Sao_Paulo) em que o HTML foi pré-renderizado; o /demo só hidrata se ainda for esse dia. */
 export { HOJE as diaDoBuild } from './content/plano'
