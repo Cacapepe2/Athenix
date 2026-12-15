@@ -7,7 +7,7 @@ import { NORMAS } from './executivo.ts'
 import { chaveIssue, type Quadro } from './quadro.ts'
 
 const blocos = blocosDoPlano(SIM_INICIAL, 'preliminar', HOJE)
-const temas = new Map(NORMAS.flatMap((n) => n.dados.obrigacoes.map((o) => [`${n.id}:${o.id}`, o.tema] as const)))
+const temas = new Map<string, string | null>(NORMAS.flatMap((n) => n.dados.obrigacoes.map((o) => [`${n.id}:${o.id}`, o.tema] as const)))
 const temaDe = (b: { norma: string; id: string }) => temas.get(`${b.norma}:${b.id}`) ?? null
 
 test('classificação por regra: área de meio ambiente, tema conhecido, palavras do texto; o resto é consumidor', () => {

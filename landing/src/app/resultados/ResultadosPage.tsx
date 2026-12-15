@@ -10,7 +10,7 @@ import { useQuadro } from '../tarefas/useQuadro'
 // consumidor, transparência), com textos prontos para comunicação e a lista com dispositivos para conferir.
 // "Cumprida" = concluída no quadro de Tarefas (ou marcada como feita no plano). Lógica em content/resultados.ts.
 const ICONE: Record<CompromissoId, typeof Zap> = { energia: Zap, 'meio-ambiente': Leaf, consumidor: Scale, transparencia: Megaphone }
-const TEMAS = new Map(NORMAS.flatMap((n) => n.dados.obrigacoes.map((o) => [`${n.id}:${o.id}`, o.tema] as const)))
+const TEMAS = new Map<string, string | null>(NORMAS.flatMap((n) => n.dados.obrigacoes.map((o) => [`${n.id}:${o.id}`, o.tema] as const)))
 const temaDe = (b: BlocoPlano) => TEMAS.get(`${b.norma}:${b.id}`) ?? null
 
 function baixar(nome: string, conteudo: string, tipo: string) {
