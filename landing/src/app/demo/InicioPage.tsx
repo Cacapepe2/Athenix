@@ -191,7 +191,8 @@ function Acoes() {
   const [lupa, setLupa] = useState(false)
   const [termo, setTermo] = useState('')
   return <div className="flex flex-col gap-3">
-    <div className="flex flex-wrap gap-2">
+    {/* items-start: o texto de ajuda embaixo do Anexar não pode esticar o botão de Buscar (mesma altura). */}
+    <div className="flex flex-wrap items-start gap-2">
       <UploadNorma />
       {radar && <button type="button" className="botao" aria-expanded={lupa} aria-controls="radar" onClick={() => setLupa(!lupa)}><Search aria-hidden="true" className="h-4 w-4" />Buscar normas recentes</button>}
     </div>
