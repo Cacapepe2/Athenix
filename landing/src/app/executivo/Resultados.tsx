@@ -1,12 +1,11 @@
 import { useMemo, useState } from 'react'
 import { ClipboardCopy, Download, Leaf, Megaphone, Scale, Zap } from 'lucide-react'
-import { LayoutDemo } from '../demo/LayoutDemo'
 import { NORMAS } from '../../content/executivo'
 import type { BlocoPlano } from '../../content/filtros'
 import { AVISO_RESULTADOS, fraseDoCompromisso, quadroComExemplo, resultados, resultadosCsv, textoParaComunicacao, totalFeitas, type CompromissoId } from '../../content/resultados'
 import { useQuadro } from '../tarefas/useQuadro'
 
-// Resultados (/demo/resultados): o que a empresa já cumpriu, por compromisso (energia, meio ambiente,
+// Resultados (seção da Visão executiva, #resultados): o que a empresa já cumpriu, em todas as normas, por compromisso (energia, meio ambiente,
 // consumidor, transparência), com textos prontos para comunicação e a lista com dispositivos para conferir.
 // "Cumprida" = concluída no quadro de Tarefas (ou marcada como feita no plano). Lógica em content/resultados.ts.
 const ICONE: Record<CompromissoId, typeof Zap> = { energia: Zap, 'meio-ambiente': Leaf, consumidor: Scale, transparencia: Megaphone }
@@ -19,11 +18,7 @@ function baixar(nome: string, conteudo: string, tipo: string) {
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 
-export function ResultadosPage() {
-  return <LayoutDemo atual="resultados"><Resultados /></LayoutDemo>
-}
-
-function Resultados() {
+export function Resultados() {
   const { blocos, quadro, pronto } = useQuadro()
   const [exemplo, setExemplo] = useState(false)
   const [sujeito, setSujeito] = useState('Sua empresa')
@@ -39,11 +34,11 @@ function Resultados() {
     try { await navigator.clipboard.writeText(texto); setAviso('Texto copiado.') } catch { setAviso('Não deu para copiar aqui: use “Baixar texto”.') }
   }
 
-  return <main id="resultados" className="mx-auto flex max-w-[1440px] flex-col gap-8 px-4 pt-6 pb-12 sm:px-8">
-    <header className="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-5">
+  return <section id="resultados" aria-labelledby="titulo-resultados" className="flex scroll-mt-6 flex-col gap-6 border-t border-line pt-8">
+    <header className="flex flex-wrap items-end justify-between gap-4">
       <div className="flex min-w-0 flex-col gap-1">
-        <p className="rotulo">Resultados</p>
-        <h1 className="text-[28px] leading-tight font-bold">O que sua empresa já cumpriu</h1>
+        <p className="rotulo">Resultados · todas as normas</p>
+        <h2 id="titulo-resultados" className="text-[24px] leading-tight font-bold">O que sua empresa já cumpriu</h2>
         <p className="max-w-[70ch] text-sm text-ink-soft">Cada obrigação concluída nas Tarefas (ou marcada como feita no plano) entra aqui, agrupada pelo que ela protege. Serve para mostrar resultado a quem não é do regulatório: diretoria, marketing, relatório de sustentabilidade.</p>
       </div>
       <div role="group" aria-label="Dados" className="flex">
@@ -61,22 +56,22 @@ function Resultados() {
         <span className="flex flex-wrap justify-center gap-2"><a href="/demo/tarefas" className="botao">Ir para as Tarefas</a><button type="button" className="botao" onClick={() => setExemplo(true)}>Ver exemplo</button></span>
       </div>
       : <>
-        <section aria-labelledby="titulo-total" className="flex flex-col gap-2">
-          <h2 id="titulo-total" className="text-[22px] leading-snug font-bold">{quem} já cumpriu <span className="num-certo">{total}</span> {total === 1 ? 'obrigação' : 'obrigações'} das normas da ANEEL</h2>
+        <div className="flex flex-col gap-2">
+          <h3 className="text-[20px] leading-snug font-bold">{quem} já cumpriu <span className="num-certo">{total}</span> {total === 1 ? 'obrigação' : 'obrigações'} das normas da ANEEL</h3>
           <ul className="flex flex-wrap gap-2 text-sm">
             {NORMAS.map((n) => {
               const k = r.reduce((s, x) => s + x.feitas.filter((f) => f.bloco.norma === n.id).length, 0)
               return <li key={n.id} className={`pilula ${k ? 'pilula-certo' : ''}`}><strong>{k}</strong> na {n.rotulo}</li>
             })}
           </ul>
-        </section>
+        </div>
 
         <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {r.map((x) => {
             const Icone = ICONE[x.compromisso.id]
             const n = x.feitas.length
             return <li key={x.compromisso.id} className="cartao flex flex-col gap-3 bg-superficie p-4">
-              <h3 className="flex items-center gap-2 text-[15px] font-semibold"><Icone aria-hidden="true" className="h-5 w-5 num-certo" />{x.compromisso.rotulo}</h3>
+              <h4 className="flex items-center gap-2 text-[15px] font-semibold"><Icone aria-hidden="true" className="h-5 w-5 num-certo" />{x.compromisso.rotulo}</h4>
               <p className="flex items-baseline gap-2"><strong className={`text-[40px] leading-none ${n ? 'num-certo' : 'text-ink-soft'}`}>{n}</strong><span className="text-sm text-ink-soft">de {x.total} obrigações</span></p>
               <div aria-hidden="true" className="flex h-2 overflow-hidden rounded-card bg-trilho"><span className="bg-certo" style={{ width: `${x.total ? (n / x.total) * 100 : 0}%` }} /></div>
               <p className="text-[15px] leading-snug font-semibold">“{fraseDoCompromisso(x.compromisso, n, quem)}”</p>
@@ -94,9 +89,9 @@ function Resultados() {
           })}
         </ul>
 
-        <section aria-labelledby="titulo-comunicacao" className="cartao flex flex-col gap-4 bg-superficie p-5">
+        <div className="cartao flex flex-col gap-4 bg-superficie p-5">
           <div className="flex flex-col gap-1">
-            <h2 id="titulo-comunicacao" className="text-[20px] font-bold">Para comunicação</h2>
+            <h3 className="text-[20px] font-bold">Para comunicação</h3>
             <p className="text-sm text-ink-soft">Texto pronto para marketing ou relatório, e a lista com os dispositivos da norma para quem precisar conferir.</p>
           </div>
           <label className="flex max-w-md flex-col gap-1 text-sm font-semibold">Como chamar a empresa no texto
@@ -110,7 +105,7 @@ function Resultados() {
           </div>
           <p role="status" aria-live="polite" className="min-h-5 text-sm font-semibold num-certo">{aviso}</p>
           <p className="text-xs text-ink-soft">{AVISO_RESULTADOS} Tudo fica neste navegador.</p>
-        </section>
+        </div>
       </>}
-  </main>
+  </section>
 }

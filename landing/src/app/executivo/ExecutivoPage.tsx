@@ -5,6 +5,7 @@ import { MousePointerClick } from 'lucide-react'
 import { NORMA_PADRAO, NORMAS, norma as dadosDa, prazoCurto, tituloCurto, prazos, queda, textoContagem, top5, urlPlanoCompleto, urlRelatorio, valorGeral, type LinhaTop5 } from '../../content/executivo'
 import { RespostasProvider, useRespostas } from '../plano/Respostas'
 import { LayoutDemo } from '../demo/LayoutDemo'
+import { Resultados } from './Resultados'
 import { prontidao } from '../../content/prontidao'
 import { paginaDaNorma } from '../../content/metadados'
 import { useFeitas } from '../plano/Caminho'
@@ -12,7 +13,8 @@ import { ondeEstou, ordenarRota } from '../../content/rota'
 import { textoDeveresCriados } from '../../content/comparacao'
 import { brlCurto, dataBR, HOJE, normaDaUrl, pct, textoVencidas, type NormaId, type Simulacao } from '../../content/plano'
 
-// Visão executiva (/demo/executivo): três números e até cinco blocos clicáveis. Muito pouco texto; o resto
+// Visão executiva (/demo/executivo): três números e até cinco blocos clicáveis; no fim, os Resultados
+// (o que a empresa já cumpriu, em todas as normas: ./Resultados.tsx). Muito pouco texto; o resto
 // fica no plano completo. Todos os números vêm de content/executivo.ts (planos gerados pelo motor).
 const MODO = 'preliminar' as const
 const PORTE_PADRAO = 'media'
@@ -158,6 +160,8 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
         </div>
       </div>
     </section>
+
+    <Resultados />
 
     <footer className="flex flex-wrap justify-between gap-3 border-t border-line pt-3.5 text-[13px]">
       <span className="min-w-0 flex-[1_1_420px] text-ink-soft">preliminar = enquadramento sugerido pela IA, aguarda revisão humana · títulos resumidos por IA · não é parecer jurídico · dias contados até {dataBR(hoje)}</span>
