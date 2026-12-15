@@ -68,7 +68,7 @@ export function InicioPage() {
       <p className="max-w-[85ch] text-base leading-relaxed">
         Bem-vindo. Aqui você confere a <strong>conexão dos sistemas</strong> e as <strong>normas acompanhadas e recomendadas</strong>.
         Veja também <strong>quem responde por cada área</strong> do seu time e quais tarefas estão <strong>em execução ou atrasadas</strong>.
-        No menu, acesse a Visão executiva, as Tarefas do time, os Resultados e o Plano completo.
+        No menu, acesse a Visão executiva, as Tarefas do time (o que já foi cumprido aparece nos Resultados da Visão executiva) e o Plano completo.
       </p>
 
       <Time areas={areas} />
