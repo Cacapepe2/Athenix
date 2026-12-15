@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type KeyboardEvent, type ReactNode } from 'react'
-import { CircleHelp, Gauge, Globe, House, ListChecks, LogOut, Moon, Search, SquareKanban, Sun, X } from 'lucide-react'
+import { CircleHelp, Gauge, Globe, House, ListChecks, LogOut, Moon, Search, SquareKanban, Sun, Trophy, X } from 'lucide-react'
 import { escolherTema, type TemaEscolhido } from '../../tema'
 import { sair, useSessao, type Usuario } from '../entrar/sessao'
 import { LogoMark } from '../../shared/ui/Logo'
@@ -8,11 +8,12 @@ import { normaDaUrl, planos, type NormaId } from '../../content/plano'
 import { NORMAS, tituloCurto, urlDetalhe } from '../../content/executivo'
 import { buscarNaNorma } from '../../content/busca'
 
-export type PaginaDemo = 'inicio' | 'executivo' | 'tarefas' | 'plano'
+export type PaginaDemo = 'inicio' | 'executivo' | 'tarefas' | 'resultados' | 'plano'
 const ITENS: { id: PaginaDemo | 'site'; href: string; rotulo: string; Icone: typeof House }[] = [
   { id: 'inicio', href: '/demo/inicio', rotulo: 'Home', Icone: House },
   { id: 'executivo', href: '/demo/executivo', rotulo: 'Visão executiva', Icone: Gauge },
   { id: 'tarefas', href: '/demo/tarefas', rotulo: 'Tarefas', Icone: SquareKanban },
+  { id: 'resultados', href: '/demo/resultados', rotulo: 'Resultados', Icone: Trophy },
   { id: 'plano', href: '/demo', rotulo: 'Plano completo', Icone: ListChecks },
   { id: 'site', href: '/', rotulo: 'Site', Icone: Globe },
 ]
