@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { AJUDA, aprovar, conversar, iniciar, lerSessoes, marcarPasso, NENHUM, passosQueEscrevem, responder } from './agente.ts'
+import { AJUDA, aprovar, conversar, iniciar, lerSessoes, marcarPasso, NENHUM, passosQueEscrevem, responder, sugestoes } from './agente.ts'
 import { buscarDocumentos, consultarMedida, FERRAMENTAS, palavras } from './conectores.ts'
 import { blocosDoPlano } from './filtros.ts'
 import { HOJE, SIM_INICIAL } from './plano.ts'
@@ -67,7 +67,7 @@ test('chat: tirar, adicionar antes de mover, trocar documento, refazer; o resto 
   assert.equal(s.plano.at(-2)!.texto, 'pedir a assinatura da diretoria')
   assert.equal(s.plano.at(-1)!.ferramenta, 'quadro.mover')
   assert.equal(conversar(manejo, s, 'tirar passo 99').plano.length, s.plano.length)
-  assert.equal(conversar(manejo, s, 'me explica a norma').eventos.at(-1)!.texto, AJUDA)
+  assert.equal(conversar(manejo, s, 'bom dia').eventos.at(-1)!.texto, AJUDA)
   const t = conversar(manejo, s, 'trocar documento')
   assert.equal(t.fase, 'pergunta')
   assert.equal(conversar(manejo, t, 'Plano de manejo vegetal v4 (rascunho)').fase, 'plano', 'na pergunta, o texto do chat vira resposta')
@@ -81,4 +81,21 @@ test('sessões guardadas: formato estranho é descartado', () => {
   assert.deepEqual(lerSessoes(JSON.stringify({ 'rn1137:x': s })), { 'rn1137:x': s })
   assert.deepEqual(lerSessoes(JSON.stringify({ 'rn1137:x': { ...s, chave: 'outra' }, 'rn1137:z': { fase: 'x' } })), {})
   assert.deepEqual(lerSessoes('não é json'), {})
+})
+
+test('dúvidas sobre o plano: respondidas só com o que o motor entregou, em qualquer fase', () => {
+  const s = responder(manejo, responder(manejo, iniciar(manejo, 'rn1137:x'), NENHUM), 'Não')
+  const r = (t: string, x = s) => conversar(manejo, x, t).eventos.at(-1)!.texto
+  assert.equal(r('Qual é o prazo?'), `Prazo: ${manejo.prazo}.`)
+  assert.ok(r('O que a norma exige?').includes(manejo.trecho!.trim()), 'cita o trecho literal')
+  assert.match(r('Quanto pode custar?'), /por infração.*não uma soma/)
+  assert.equal(r('Como provo que cumpri?'), `Como provar: ${manejo.proveCom}`)
+  assert.match(r('Por que o passo 2?'), /sugestão da IA/)
+  assert.match(r('por que o passo 99?'), /Não existe o passo 99/)
+  assert.equal(conversar(manejo, s, 'Qual é o prazo?').plano, s.plano, 'dúvida não muda o plano')
+  const aberta = iniciar(manejo, 'rn1137:x')
+  const t = conversar(manejo, aberta, 'Qual é o prazo?')
+  assert.equal(t.fase, 'pergunta')
+  assert.equal(t.perguntas.length, aberta.perguntas.length, 'com "?", a pergunta do card continua aberta')
+  assert.deepEqual(sugestoes(s).slice(-2), ['Por que o passo 2?', 'Tirar passo 2'])
 })

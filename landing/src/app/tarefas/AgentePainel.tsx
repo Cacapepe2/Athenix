@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
-import { Bot, Check, Send } from 'lucide-react'
+import { ArrowRight, Bot, Check, MessageCircle } from 'lucide-react'
 import { armazemDoNavegador } from '../../content/respostas'
 import type { BlocoPlano } from '../../content/filtros'
 import { FERRAMENTAS } from '../../content/conectores'
-import { aprovar, conversar, iniciar, lerSessoes, marcarPasso, passosQueEscrevem, responder, type AcaoExterna, type Sessao } from '../../content/agente'
+import { aprovar, conversar, iniciar, lerSessoes, marcarPasso, passosQueEscrevem, responder, sugestoes, type AcaoExterna, type Sessao } from '../../content/agente'
 
 // Agente da fase 0 no detalhe da issue (/demo/tarefas). Modo roteirizado, sem IA; conexões simuladas.
 export const CHAVE_AGENTE = 'athenix:demo:agente:v1'
@@ -34,7 +34,8 @@ export function AgentePainel({ b, chave, sessao, salvar, aplicar }: { b: BlocoPl
 
   const pergunta = sessao.fase === 'pergunta' ? sessao.perguntas[0] : undefined
   const escrevem = passosQueEscrevem(sessao)
-  const enviar = (e: FormEvent) => { e.preventDefault(); if (texto.trim()) { salvar(conversar(b, sessao, texto)); setTexto('') } }
+  const mandar = (t: string) => { if (t.trim()) { salvar(conversar(b, sessao, t)); setTexto('') } }
+  const enviar = (e: FormEvent) => { e.preventDefault(); mandar(texto) }
   const aprovarPlano = () => { const r = aprovar(sessao); salvar(r.sessao); r.acoes.forEach(aplicar) }
 
   return <section aria-label="Agente" className="flex flex-col gap-3 border-t border-line pt-4">
@@ -79,10 +80,14 @@ export function AgentePainel({ b, chave, sessao, salvar, aplicar }: { b: BlocoPl
       {sessao.fase === 'plano' && <button type="button" className="botao botao-certo self-start" onClick={aprovarPlano}>Aprovar plano{escrevem ? ` (${escrevem} ${escrevem > 1 ? 'ações escrevem' : 'ação escreve'})` : ''}</button>}
     </div>}
 
-    <form onSubmit={enviar} className="flex gap-2">
-      <label className="sr-only" htmlFor="chat-agente">Mensagem para o agente</label>
-      <input id="chat-agente" value={texto} onChange={(e) => setTexto(e.target.value)} className="min-h-11 flex-1 px-3" placeholder={pergunta ? 'Ou responda com suas palavras' : 'Ex.: tirar passo 2, adicionar: pedir assinatura'} autoComplete="off" />
-      <button type="submit" className="botao" aria-label="Enviar"><Send aria-hidden="true" className="h-4 w-4" /></button>
+    <form onSubmit={enviar} className="campo-entrar flex items-center gap-2 p-1.5 pl-4">
+      <MessageCircle aria-hidden="true" className="h-5 w-5 shrink-0 text-ink-soft" />
+      <label className="sr-only" htmlFor="chat-agente">Pergunte sobre o plano ou peça um ajuste</label>
+      <input id="chat-agente" value={texto} onChange={(e) => setTexto(e.target.value)} className="min-h-11 min-w-0 flex-1 border-0 bg-transparent text-[15px] outline-none" placeholder={pergunta ? 'Responda com suas palavras ou tire uma dúvida' : 'Tire uma dúvida sobre o plano ou peça um ajuste'} autoComplete="off" />
+      <button type="submit" className="botao botao-escuro h-11 w-11 shrink-0 justify-center p-0" aria-label="Enviar"><ArrowRight aria-hidden="true" className="h-5 w-5" /></button>
     </form>
+    <ul aria-label="Sugestões de pergunta" className="flex flex-wrap gap-2">
+      {sugestoes(sessao).map((t) => <li key={t}><button type="button" className="pilula text-sm font-semibold hover:bg-stone" onClick={() => mandar(t)}><span aria-hidden="true" className="inline-block h-1.5 w-1.5 bg-certo" style={{ borderRadius: 'var(--raio-pilula)' }} />{t}</button></li>)}
+    </ul>
   </section>
 }

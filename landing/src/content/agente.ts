@@ -16,7 +16,7 @@ export interface Sessao { chave: string; fase: Fase; eventos: Evento[]; pergunta
 export type AcaoExterna = { tipo: 'mover'; destino: 'revisao' }
 
 export const NENHUM = 'Nenhum destes'
-export const AJUDA = 'No modo roteirizado (sem IA) eu entendo: "tirar passo 2", "adicionar: <o que fazer>", "trocar documento" e "refazer". Texto livre fica para a versão com IA.'
+export const AJUDA = 'Ainda não sei responder isso. Pergunte sobre o prazo, o que a norma exige, quanto pode custar, como provar, o que evitar, de que área é ou por que um passo está no plano. Para ajustar, peça "tirar passo 2", "adicionar: …", "trocar documento" ou "refazer". Perguntas livres de verdade chegam com a IA (fase 1).'
 const escreve = (p: Passo) => !!p.ferramenta && FERRAMENTAS[p.ferramenta].escreve
 export const passosQueEscrevem = (s: Sessao) => s.plano.filter((p) => !p.feito && escreve(p)).length
 const consulta = (b: BlocoPlano) => [b.titulo, b.frase, b.proveCom ?? ''].join(' ')
@@ -100,18 +100,51 @@ const RESULTADO: Record<string, (s: Sessao) => string> = {
   'quadro.mover': () => 'Card movido para "Em revisão".',
 }
 
-/** Chat. No modo roteirizado, só comandos simples; o resto recebe a ajuda. Na fase de pergunta, o texto vira a resposta. */
+const PORQUE: Record<Origem, string> = {
+  motor: 'vem do plano do motor para esta obrigação.',
+  ia: 'é uma sugestão da IA guardada no plano (preliminar): confira antes de seguir.',
+  agente: 'é regra fixa do agente: evidência, registro e revisão humana entram em toda obrigação.',
+  pessoa: 'foi você que pediu ou depende de você.',
+}
+
+/** Dúvida sobre a obrigação ou o plano, respondida só com o que o motor já entregou (sem inventar). null: não é dúvida conhecida. */
+export function duvida(b: BlocoPlano, s: Sessao, n: string): string | null {
+  const passo = n.match(/passo\s+(\d+)/)
+  if (passo && /por\s*que|porque|pra que|para que/.test(n)) {
+    const p = s.plano[Number(passo[1]) - 1]
+    return p ? `O passo ${passo[1]} ${PORQUE[p.origem]}` : `Não existe o passo ${passo[1]}${s.plano.length ? `; o plano tem ${s.plano.length}` : ' ainda'}.`
+  }
+  if (/prazo|quando|vence|venceu|data/.test(n)) return `Prazo: ${b.prazo}.`
+  if (/multa|valor|custa|custar|risco|quanto|penalidade/.test(n)) return b.valor ? `${b.textoValor} por infração (${b.gravidadeRotulo}). É o teto de uma infração, não uma soma.` : 'O valor desta obrigação ainda não foi enquadrado.'
+  if (/prov(a|ar|o)\b|evidencia|comprov/.test(n)) return b.proveCom ? `Como provar: ${b.proveCom}` : 'O plano não indica a prova para esta obrigação.'
+  if (/evit|cuidado|erro/.test(n)) return b.evite ? `Evite: ${b.evite}` : 'O plano não traz um "evite" para esta obrigação.'
+  if (/area|quem|responsavel|setor/.test(n)) return `Área: ${b.area}${b.areaOrigem === 'ia' ? ' (sugerida pela IA, confira)' : ''}.`
+  if (/exige|norma|diz|trecho|artigo|item|dispositivo|obrigacao/.test(n)) return b.trecho ? `${b.dispositivo ?? 'Dispositivo a confirmar'}, texto literal: "${b.trecho.trim()}"` : 'O trecho literal desta obrigação não está no plano.'
+  if (/fazer|como|acao|acoes|o que/.test(n)) return b.fazer?.todas.length ? `O que fazer${b.fazer.preliminar ? ' (sugestão da IA)' : ''}: ${b.fazer.todas.join(' ')}` : 'O plano não traz ações para esta obrigação além da evidência.'
+  return null
+}
+
+/** Sugestões de mensagem para os botões abaixo do chat, conforme a fase. */
+export function sugestoes(s: Sessao): string[] {
+  const base = ['Qual é o prazo?', 'O que a norma exige?', 'Quanto pode custar?', 'Como provo que cumpri?']
+  if (s.fase === 'plano') return [...base, 'Por que o passo 2?', 'Tirar passo 2']
+  if (s.fase === 'executado') return [...base, 'Refazer']
+  return base
+}
+
+/** Chat: dúvidas sobre o plano, comandos de ajuste e, na fase de pergunta, a resposta em texto livre. */
 export function conversar(b: BlocoPlano, s: Sessao, texto: string): Sessao {
   const t = texto.trim()
   if (!t) return s
-  if (s.fase === 'pergunta') return responder(b, s, t)
   const n = t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
   const fala = (resposta: string, mudou: Partial<Sessao> = {}): Sessao => ({ ...s, ...mudou, eventos: [...s.eventos, { quem: 'pessoa', texto: t }, { quem: 'agente', texto: resposta }] })
   if (/^(refazer|recomecar)\b/.test(n)) {
     const nova = iniciar(b, s.chave)
     return { ...nova, eventos: [...s.eventos, { quem: 'pessoa', texto: t }, ...nova.eventos] }
   }
-  if (s.fase !== 'plano') return fala(`O plano já rodou. Para começar de novo, escreva "refazer".`)
+  // Pergunta com "?" é dúvida mesmo com um card de pergunta aberto (que continua esperando resposta).
+  if (s.fase === 'pergunta') return t.endsWith('?') && duvida(b, s, n) ? fala(duvida(b, s, n)!) : responder(b, s, t)
+  if (s.fase === 'executado') return fala(duvida(b, s, n) ?? `O plano já rodou. Pergunte sobre ele ou escreva "refazer" para começar de novo.`)
   const tirar = n.match(/^(tirar|tira|remover|remove|apagar|excluir)\s+(o\s+)?passo\s+(\d+)/)
   if (tirar) {
     const i = Number(tirar[3]) - 1
@@ -125,7 +158,7 @@ export function conversar(b: BlocoPlano, s: Sessao, texto: string): Sessao {
     const p: Pergunta = { id: 'documento', texto: 'Qual documento vale como evidência?', opcoes: [...s.documentos.map((d) => d.titulo), NENHUM] }
     return fala('Certo, vamos escolher de novo.', { fase: 'pergunta', perguntas: [p], plano: [] })
   }
-  return fala(AJUDA)
+  return fala(duvida(b, s, n) ?? AJUDA)
 }
 
 const FASES: readonly string[] = ['pergunta', 'plano', 'executado'] satisfies Fase[]
