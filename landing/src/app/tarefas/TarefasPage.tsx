@@ -127,12 +127,12 @@ function Card({ b, codigo, responsavel, abrir }: { b: BlocoPlano; codigo: string
   return <li draggable data-problema={vencida} onClick={abrir} className="bloco cartao-issue flex cursor-pointer flex-col gap-2 p-3 text-left"
     onDragStart={(e) => { e.dataTransfer.setData('text/plain', chaveIssue(b)); e.dataTransfer.effectAllowed = 'move' }}>
     <span className="flex items-start justify-between gap-2 text-xs text-ink-soft">
-      <span className="flex min-w-0 items-center gap-1"><GripVertical aria-hidden="true" className="h-3.5 w-3.5 shrink-0" /><span className="mono">{codigo}</span><span className="truncate">· {b.dispositivo ?? 'dispositivo a confirmar'}</span></span>
+      <span className="flex min-w-0 items-center gap-1"><GripVertical aria-hidden="true" className="h-3.5 w-3.5 shrink-0" /><span className="mono whitespace-nowrap">{codigo}</span><span className="truncate">· {b.dispositivo ?? 'dispositivo a confirmar'}</span></span>
       <Avatar nome={responsavel} />
     </span>
     <button type="button" className="text-left text-[15px] leading-snug font-semibold" aria-haspopup="dialog">{b.titulo}</button>
     <span className="flex flex-wrap gap-1.5 text-xs">
-      <span className="pilula pilula-mini">{b.area}{b.areaOrigem === 'ia' ? ' (sugerida)' : ''}</span>
+      <span className="pilula pilula-mini max-w-full"><span className="truncate">{b.area}{b.areaOrigem === 'ia' ? ' (sugerida)' : ''}</span></span>
       <span className={`pilula pilula-mini ${vencida ? 'pilula-problema' : ''}`}>{b.prazoCurto}</span>
     </span>
     <span className="text-xs text-ink-soft">{responsavel ? <>Responsável: <strong className="text-obsidian">{responsavel}</strong></> : <span className="num-problema font-semibold">Sem responsável</span>}</span>

@@ -26,7 +26,7 @@ export function FaqDaNorma({ norma, dados = FAQS[norma] }: { norma: NormaId; dad
     <ul className="mt-4 space-y-6">
       {f.perguntas.map((p) => <li key={p.pergunta} className="border-t border-line pt-4">
         <h3 className="text-lg font-bold">{p.pergunta}</h3>
-        <p className="mt-2 text-[15px] leading-relaxed">{p.resposta}</p>
+        <p className="limite-leitura mt-2 text-[15px] leading-relaxed">{p.resposta}</p>
         {p.citacoes.map((c, i) => <figure key={i} className="mt-3">
           <blockquote className="border-l-2 border-bronze bg-white p-2 text-sm [overflow-wrap:anywhere]">“{c.trecho}”</blockquote>
           <figcaption className="mt-1 flex flex-wrap items-center gap-x-3 text-xs text-ink-soft">

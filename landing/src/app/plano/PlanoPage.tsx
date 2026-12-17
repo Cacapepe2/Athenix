@@ -237,7 +237,7 @@ export function PlanoPage() {
 
       <Prontidao sim={sim} modo={modo} />
 
-      <section aria-labelledby="temas" className={gerado ? 'print:hidden' : ''}>
+      <section aria-labelledby="temas" className={`faixa ${gerado ? 'print:hidden' : ''}`}>
         <p className={kicker}>Plano por tema</p>
         <h2 id="temas" className="font-display mt-2 text-3xl sm:text-4xl">Temas por valor em risco</h2>
         <details className="mt-3 max-w-3xl text-sm print:hidden">
@@ -261,6 +261,7 @@ export function PlanoPage() {
         </div>
       </section>
 
+      <div className="faixa space-y-6">
       <div id="aprofundar" className="space-y-4 print:hidden">
         <Expansivel id="reduzir" titulo="Como reduzir a exposição" resumo="atenuantes do art. 24 da REN 846, regras comuns e valores por tema">{() => <ComoReduzir temas={temas} />}</Expansivel>
         <Expansivel id="linha" titulo="Quando cada coisa vence" resumo={`${r.por_situacao.vencida} vencidas, ${r.por_situacao['90dias']} em 90 dias, ${r.por_situacao.recorrente} recorrentes, ${semData} sem data`}>{() => <LinhaDoTempo />}</Expansivel>
@@ -272,11 +273,12 @@ export function PlanoPage() {
         <Expansivel id="referencia" titulo="Referência do setor" resumo={`autos de infração publicados em distribuição (${plano.referencia_escala.autos}, amostra pequena)`}>{() => <ReferenciaSetor />}</Expansivel>
       </div>
       <FaqDaNorma norma={normaDaUrl()} />
+      </div>
       <div className="print:hidden"><button type="button" onClick={() => setImprimindo(true)} className="botao botao-escuro"><FileText aria-hidden="true" className="h-4 w-4" />Baixar meu relatório</button> <span className="text-sm">Página para imprimir ou salvar em PDF, com o que vocês escreveram e marcaram. Nada é enviado.</span></div>
       <footer className="border-t border-line pt-6 text-sm text-ink-soft">{plano.aviso} Iniciativa em validação. Não constitui parecer jurídico. <a className="botao ml-2 print:hidden" href="/">← Voltar à Athenix</a></footer>
     </main></div>}
     <Relatorio ativo={imprimindo} fim={fimRelatorio} diag={diag} sim={sim} modo={modo} />
-    <div role="note" className="z-30 border-t md:fixed md:inset-x-0 md:bottom-0 lg:left-60 border-line bg-obsidian/95 px-4 py-2.5 text-center text-xs leading-snug text-ivory print:hidden">
+    <div role="note" className="faixa-nota z-30 border-t border-line px-4 py-2.5 text-center text-xs leading-snug text-obsidian md:fixed md:inset-x-0 md:bottom-0 print:hidden">
       Iniciativa em validação · títulos resumidos por IA · não constitui parecer jurídico
     </div>
   </Cenario.Provider></RespostasProvider></LayoutDemo>
@@ -608,26 +610,30 @@ function CartaoTema({ tema: t, posicao, diag, marcar, maiorPct }: { tema: Tema; 
 
     <Recomendamos t={t} />
 
-    <div className="mt-5">
+    <section aria-label="Quanto pode custar" className="painel-tom mt-5 p-4 sm:p-5">
+      <p className="rotulo mb-2">Quanto pode custar</p>
       {e ? <>
         <p className="text-lg"><span className="font-display num-problema text-2xl font-semibold sm:text-3xl">até {valor(e)}</span> <span className="text-ink-soft">por infração{t.contagem.vencida > 0 && <> · <span className="num-problema font-semibold">{textoVencidas(t.contagem.vencida)}</span></>}</span></p>
         <Escada e={e} maiorPct={maiorPct} />
         <p className="mt-1 text-xs text-ink-soft">{textoFaixa(e.faixa, sim)} ({NOTA_ADVERTENCIA}){e.origem === 'sugerido' ? ` · ${PRELIMINAR}` : ''}</p>
       </> : <p className="text-lg font-semibold">exposição a enquadrar <span className="block text-xs font-normal text-ink-soft">Sem enquadramento identificado nem sugerido: não há valor a mostrar.</span></p>}
-    </div>
+    </section>
 
-    <dl className="mt-5 grid gap-4 border-y border-line py-5 text-sm sm:grid-cols-3">
-      <div><dt className="text-ink-soft">Prazo mais urgente</dt><dd className="mt-1 font-semibold">{textoPrazoDoTema(plano, t)}</dd>
+    <p className="rotulo mt-6 mb-2">Prazo, enquadramento e prova</p>
+    <dl className="grid gap-3 text-sm sm:grid-cols-3">
+      <div className="painel-tom p-4"><dt className="text-ink-soft">Prazo mais urgente</dt><dd className="mt-1 font-semibold">{textoPrazoDoTema(plano, t)}</dd>
         <dd className="mt-1 text-xs text-ink-soft">{[cont('vencida') && `${cont('vencida')} vencida(s)`, cont('recorrente') && `${cont('recorrente')} recorrente(s)`, cont('evento') && `${cont('evento')} dependem de evento`, cont('sem_prazo') && `${cont('sem_prazo')} sem prazo`].filter(Boolean).join(' · ')}</dd></div>
-      <div><dt className="text-ink-soft">Enquadramento na REN 846</dt>
+      <div className="painel-tom p-4"><dt className="text-ink-soft">Enquadramento na REN 846</dt>
         {t.grupo_mais_grave ? <><dd className="mt-1 font-semibold">{t.grupos.map(rotuloDoGrupo).join(', ')} <AjudaGrupos p={plano} /> · {t.infracoes.join('; ')}</dd><dd className="mt-1 text-xs text-ink-soft">Identificado pelo texto em {t.na_fila} de {t.n}; {t.a_confirmar} a confirmar.</dd></>
           : <dd className="mt-1 font-semibold">A confirmar</dd>}
         {t.ia && <dd className="mt-2 text-xs"><Tag kind="ai" /> <span className="text-ink-soft">sugere {t.ia.dispositivo} em {t.ia.n} de {t.ia.de}. Aguarda revisão humana; entra só no cenário preliminar, marcada.</span></dd>}</div>
-      <div><dt className="text-ink-soft">Como provar que cumpriu <Tag kind="review" label="Sugestão" /></dt>
+      <div className="painel-tom p-4"><dt className="text-ink-soft">Como provar que cumpriu <Tag kind="review" label="Sugestão" /></dt>
         {t.evidencias.length ? <dd><ul className="mt-1 list-disc space-y-1 pl-4">{t.evidencias.map((x) => <li key={x.id}>{plano.evidencias[x.id]} <span className="text-xs text-ink-soft">({x.n})</span></li>)}</ul></dd> : <dd className="mt-1">Definir com a equipe responsável.</dd>}</div>
     </dl>
-    <div className="mt-5"><h4 className="text-sm font-semibold">Obrigações principais</h4>
-      <ul className="mt-2 space-y-2">{t.principais.map((id) => { const o = obrigacao(id); return <li key={id} className="flex flex-wrap items-baseline gap-x-3 gap-y-1"><Titulo o={o} /><span className="text-xs text-ink-soft">{o.prazo.texto}</span></li> })}</ul></div>
+    <div className="mt-6"><h4 className="rotulo mb-1">Obrigações principais</h4>
+      {/* Título longo fica em 2 linhas com o texto inteiro na dica; o texto completo e o porquê estão em "Ver as N obrigações". */}
+      <ul className="limite-leitura divide-y divide-line">{t.principais.map((id) => { const o = obrigacao(id); return <li key={id} className="flex flex-col gap-0.5 py-2.5">
+        <span className="line-clamp-2" data-dica={o.titulo_completo.length > 160 ? o.titulo_completo : undefined}><Titulo o={o} /></span><span className="text-xs text-ink-soft">{o.prazo.texto}</span></li> })}</ul></div>
 
     <AnalisePreliminar t={t} />
 

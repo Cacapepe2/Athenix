@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react'
-import { CalendarDays, Download, Inbox, Search, UserPlus, UserRound, X } from 'lucide-react'
+import { CalendarDays, Download, Inbox, Search, UserPlus, UserRound, X, Check } from 'lucide-react'
 import { LayoutDemo } from './LayoutDemo'
 import { FAQS, urlPerguntas } from '../plano/FaqNorma'
 import { useHoje } from '../../shared/hooks/useHoje'
@@ -39,8 +39,8 @@ const DADOS_REAIS = 'Dados reais do plano gerado a partir da norma oficial.'
 const Demonstracao = () => <span className="cartao px-2 py-0.5 text-sm font-semibold text-bronze-deep">Demonstração · dados fictícios</span>
 const Status = ({ s }: { s: StatusGeral }) => <strong className={`rounded-card px-2 py-0.5 ${classeDoStatus(s)}`}>{s}</strong>
 
-function Secao({ id, titulo, demo, acao, children }: { id: string; titulo: string; demo?: boolean; acao?: ReactNode; children: ReactNode }) {
-  return <section id={id} aria-labelledby={`titulo-${id}`} className="flex flex-col gap-4">
+function Secao({ id, titulo, demo, acao, faixa, children }: { id: string; titulo: string; demo?: boolean; acao?: ReactNode; faixa?: boolean; children: ReactNode }) {
+  return <section id={id} aria-labelledby={`titulo-${id}`} className={`flex flex-col gap-4 ${faixa ? 'faixa' : ''}`}>
     <div className="flex flex-wrap items-center gap-3 border-b-[length:var(--borda-titulo)] border-obsidian pb-2">
       <h2 id={`titulo-${id}`} className={demo ? 'text-xl font-bold' : 'text-[28px] leading-tight font-bold'}>{titulo}</h2>
       {demo && <Demonstracao />}
@@ -66,15 +66,26 @@ export function InicioPage() {
     </header>
     <main id="conteudo" className="mx-auto flex max-w-[1100px] flex-col gap-10 px-4 pt-6 pb-12 sm:px-8">
       <h1 className="sr-only">Home da demonstração Athenix</h1>
-      <p className="max-w-[85ch] text-base leading-relaxed">
-        Bem-vindo. Aqui você confere a <strong>conexão dos sistemas</strong> e as <strong>normas acompanhadas e recomendadas</strong>.
-        Veja também <strong>quem responde por cada área</strong> do seu time e quais tarefas estão <strong>em execução ou atrasadas</strong>.
-        No menu, acesse a Visão executiva, as Tarefas do time (o que já foi cumprido aparece nos Resultados da Visão executiva) e o Plano completo.
-      </p>
+      <section aria-label="Boas-vindas" className="painel-tom grid gap-4 p-5 sm:grid-cols-[1.2fr_1fr] sm:p-6">
+        <div className="flex flex-col gap-2">
+          <p className="text-lg font-bold">Bem-vindo. Aqui você confere:</p>
+          <ul className="flex flex-col gap-1.5 text-[15px]">
+            <li className="flex items-start gap-2"><Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-certo" /><span>a <strong>conexão dos sistemas</strong> e as <strong>normas acompanhadas e recomendadas</strong>;</span></li>
+            <li className="flex items-start gap-2"><Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-certo" /><span><strong>quem responde por cada área</strong> do seu time;</span></li>
+            <li className="flex items-start gap-2"><Check aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-certo" /><span>quais tarefas estão <strong>em execução ou atrasadas</strong>.</span></li>
+          </ul>
+        </div>
+        <div className="flex flex-col gap-2 text-[15px]">
+          <p className="rotulo">No menu</p>
+          <a href="/demo/executivo" className="font-semibold underline underline-offset-4">Visão executiva</a>
+          <span><a href="/demo/tarefas" className="font-semibold underline underline-offset-4">Tarefas do time</a> <span className="text-sm text-ink-soft">(o que foi cumprido aparece nos Resultados da Visão executiva)</span></span>
+          <a href="/demo" className="font-semibold underline underline-offset-4">Plano completo</a>
+        </div>
+      </section>
 
       <Time areas={areas} />
 
-      <Secao id="normas" titulo="Normas que a Athenix acompanha para você">
+      <Secao id="normas" titulo="Normas que a Athenix acompanha para você" faixa>
         <p className="text-sm">{DADOS_REAIS}</p>
         <Acoes />
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(260px,1fr))]">
@@ -85,13 +96,13 @@ export function InicioPage() {
               <a href={urlPlanoCompleto(n.slug as NormaId)} className="inline-flex min-h-11 items-center text-lg leading-tight font-bold underline underline-offset-4">{n.nome}</a>
               <span className="text-sm text-ink-soft">{n.rotuloData} {dataBR(n.data)} · <strong className="text-obsidian">{n.deveres}</strong> deveres</span>
               {!seguindo && <span className="text-sm font-semibold">Fora do acompanhamento</span>}
-              {n.resumo && <p className="text-sm"><span className="font-semibold text-bronze-deep">{n.resumo.rotulo}:</span> {n.resumo.texto}</p>}
+              {n.resumo && <p className="painel-tom p-3 text-sm" data-dica={n.resumo.texto}><span className="line-clamp-4"><span className="font-semibold text-bronze-deep">{n.resumo.rotulo}:</span> {n.resumo.texto}</span></p>}
               {faq && <div className="text-sm">
-                <h3 className="font-semibold">Perguntas frequentes</h3>
+                <h3 className="rotulo mt-1">Perguntas frequentes</h3>
                 <ul className="mt-1 list-disc pl-5">{faq.perguntas.slice(0, 3).map((p) => <li key={p.pergunta}>{p.pergunta}</li>)}</ul>
                 <a href={urlPerguntas(n.slug as NormaId)} className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ver todas<span className="sr-only"> as perguntas sobre {n.nome}</span></a>
               </div>}
-              <button type="button" className={seguindo ? "botao botao-remover mt-auto" : "botao mt-auto"} onClick={() => setFora(seguindo ? [...fora, n.slug] : fora.filter((x) => x !== n.slug))}>
+              <button type="button" className="botao mt-auto" onClick={() => setFora(seguindo ? [...fora, n.slug] : fora.filter((x) => x !== n.slug))}>
                 {seguindo ? 'Desacompanhar' : 'Voltar a acompanhar'}<span className="sr-only"> {n.nome}</span>
               </button>
             </li>
@@ -112,7 +123,7 @@ export function InicioPage() {
         {!areas.length && <div className="vazio text-sm"><Inbox aria-hidden="true" className="h-6 w-6" />Nenhuma área com obrigação vencida, a vencer ou recorrente nas normas acompanhadas.</div>}
       </Secao>
 
-      <Secao id="sistemas" titulo="Sistemas acoplados" demo>
+      <Secao id="sistemas" titulo="Sistemas acoplados" demo faixa>
         <p className="text-sm">Datas e conexões fictícias. Só a exportação para o SharePoint gera um arquivo de verdade (as tarefas do plano, em CSV).</p>
         <ul className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(220px,1fr))]">
           {SISTEMAS.map((s) => {
@@ -124,7 +135,7 @@ export function InicioPage() {
               <span>Conectado desde {dataBR(s.desde)} (data fictícia)</span>
               <span>Status: <Status s={on ? 'Ativo' : 'Desativado'} /></span>
               {s.id === 'sharepoint' && <button type="button" className="botao" onClick={() => baixar('tarefas-todas-as-areas.csv', `﻿${tarefasCsv(blocos, null)}`, 'text/csv;charset=utf-8')}><Download aria-hidden="true" className="h-4 w-4" />Exportar tarefas para o SharePoint</button>}
-              <button type="button" className={on ? "botao botao-remover" : "botao"} onClick={() => setLigados({ ...ligados, [s.id]: !on })}>{on ? 'Desativar' : 'Ativar'}<span className="sr-only"> {s.sistema}</span></button>
+              <button type="button" className="botao" onClick={() => setLigados({ ...ligados, [s.id]: !on })}>{on ? 'Desativar' : 'Ativar'}<span className="sr-only"> {s.sistema}</span></button>
             </li>
           })}
         </ul>

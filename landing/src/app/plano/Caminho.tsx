@@ -50,7 +50,7 @@ export function Caminho() {
   const total = plano.obrigacoes.length
   const feitasObs = plano.obrigacoes.filter((o) => feitas.includes(o.id))
 
-  return <section id="caminho" aria-labelledby="titulo-caminho" className="scroll-mt-6 space-y-6 print:hidden">
+  return <section id="caminho" aria-labelledby="titulo-caminho" className="faixa scroll-mt-6 space-y-6 print:hidden">
     <h2 id="titulo-caminho" className="border-b border-line pb-3 text-[32px] leading-none font-bold">Seu caminho nesta norma</h2>
 
     <div className="space-y-2">
