@@ -128,13 +128,14 @@ function Avatar({ nome }: { nome: string | null }) {
 
 function Card({ b, codigo, responsavel, abrir }: { b: BlocoPlano; codigo: string; responsavel: string | null; abrir: () => void }) {
   const vencida = b.situacaoPrazo === 'vencida'
-  return <li draggable data-problema={vencida} className="bloco cartao-issue flex flex-col gap-2 p-3 text-left"
+  // O card inteiro abre o detalhe; o botão do título fica para teclado e leitor de tela (o clique sobe até o li).
+  return <li draggable data-problema={vencida} onClick={abrir} className="bloco cartao-issue flex cursor-pointer flex-col gap-2 p-3 text-left"
     onDragStart={(e) => { e.dataTransfer.setData('text/plain', chaveIssue(b)); e.dataTransfer.effectAllowed = 'move' }}>
     <span className="flex items-start justify-between gap-2 text-xs text-ink-soft">
       <span className="flex min-w-0 items-center gap-1"><GripVertical aria-hidden="true" className="h-3.5 w-3.5 shrink-0" /><span className="mono">{codigo}</span><span className="truncate">· {b.dispositivo ?? 'dispositivo a confirmar'}</span></span>
       <Avatar nome={responsavel} />
     </span>
-    <button type="button" onClick={abrir} className="text-left text-[15px] leading-snug font-semibold hover:underline" aria-haspopup="dialog">{b.titulo}</button>
+    <button type="button" className="text-left text-[15px] leading-snug font-semibold" aria-haspopup="dialog">{b.titulo}</button>
     <span className="flex flex-wrap gap-1.5 text-xs">
       <span className="pilula pilula-mini">{b.area}{b.areaOrigem === 'ia' ? ' (sugerida)' : ''}</span>
       <span className={`pilula pilula-mini ${vencida ? 'pilula-problema' : ''}`}>{b.prazoCurto}</span>
@@ -143,24 +144,33 @@ function Card({ b, codigo, responsavel, abrir }: { b: BlocoPlano; codigo: string
   </li>
 }
 
+const STATUS: Record<Coluna, string> = { pendente: 'Pendente', 'a-fazer': 'A fazer', andamento: 'Em andamento', revisao: 'Em revisão', concluida: 'Concluída' }
+
 function Detalhe({ b, codigo, coluna, responsavel, pessoas, moverPara, atribuirA, sessao, salvar, aplicar, fechar }: { b: BlocoPlano; codigo: string; coluna: Coluna; responsavel: string | null; pessoas: string[]; moverPara: (c: Coluna) => void; atribuirA: (p: string | null) => void; sessao: Sessao | undefined; salvar: (s: Sessao) => void; aplicar: Parameters<typeof AgentePainel>[0]['aplicar']; fechar: () => void }) {
+  const IconeStatus = ICONE[coluna]
   return <div className="flex flex-col gap-4 text-[15px]">
     <div className="flex items-start justify-between gap-3">
       <div className="flex min-w-0 flex-col gap-1">
         <span className="mono text-xs text-ink-soft">{codigo} · {b.normaRotulo}</span>
         <h2 id="titulo-issue" className="text-xl leading-snug font-bold">{b.frase}</h2>
+        <span className="flex flex-wrap items-center gap-2 text-sm">
+          <span className={`pilula pilula-mini ${coluna === 'pendente' ? 'pilula-problema' : 'pilula-certo'}`}><IconeStatus aria-hidden="true" className="h-3.5 w-3.5" />{STATUS[coluna]}</span>
+          <span className="text-ink-soft">{responsavel ? <>com <strong className="text-obsidian">{responsavel}</strong></> : 'sem responsável'}</span>
+        </span>
       </div>
       <button type="button" className="botao-tema" aria-label="Fechar" onClick={fechar}><X aria-hidden="true" className="h-4 w-4" /></button>
     </div>
-    <label className="flex flex-col gap-1 font-semibold">Responsável
-      <select value={responsavel ?? ''} onChange={(e) => atribuirA(e.target.value || null)} className="min-h-11 px-3 font-normal">
-        <option value="">Sem responsável (Pendentes)</option>{pessoas.map((p) => <option key={p}>{p}</option>)}
-      </select>
-    </label>
-    <div className="flex flex-col gap-1"><span className="font-semibold">Etapa</span>
-      <div role="group" aria-label="Etapa" className="flex flex-wrap">
-        {COLUNAS.map((c) => <button key={c.id} type="button" className="seg" aria-pressed={coluna === c.id} onClick={() => moverPara(c.id)}>{c.rotulo}</button>)}
-      </div>
+    <div className="grid gap-3 sm:grid-cols-2">
+      <label className="flex flex-col gap-1 font-semibold">Atualizar status
+        <select value={coluna} onChange={(e) => moverPara(e.target.value as Coluna)} className="min-h-11 px-3 font-normal">
+          {COLUNAS.map((c) => <option key={c.id} value={c.id}>{STATUS[c.id]}{c.id === 'pendente' ? ' (tira o responsável)' : ''}</option>)}
+        </select>
+      </label>
+      <label className="flex flex-col gap-1 font-semibold">Atualizar responsável
+        <select value={responsavel ?? ''} onChange={(e) => atribuirA(e.target.value || null)} className="min-h-11 px-3 font-normal">
+          <option value="">Ninguém (volta para Pendente)</option>{pessoas.map((p) => <option key={p}>{p}</option>)}
+        </select>
+      </label>
     </div>
     <dl className="grid gap-3 sm:grid-cols-2">
       <div><dt className="rotulo">Área (sugestão)</dt><dd>{b.area}{b.areaOrigem === 'ia' ? ' · sugerida pela IA' : ''}</dd></div>
