@@ -56,7 +56,7 @@ function Bloco({ b, aberta, alternar }: { b: BlocoPlano; aberta: boolean; altern
   return <article id={`bloco-${b.id}`} className={`flex flex-col ${aberta ? 'col-span-full' : ''}`}>
     <button type="button" data-problema={vencida} className="bloco flex min-h-[150px] flex-col gap-2 p-4 text-left" aria-expanded={aberta} aria-controls={painel} onClick={alternar}>
       <span className="text-xs font-semibold text-ink-soft">{b.normaRotulo.replace('/2025', '').replace('/2026', '')} · {b.dispositivo ?? 'dispositivo a confirmar'}</span>
-      <span className="text-base leading-tight font-semibold" title={b.titulo.endsWith('…') ? b.frase : undefined}>{b.titulo}</span>
+      <span className="text-base leading-tight font-semibold" data-dica={b.titulo.endsWith('…') ? b.frase : undefined}>{b.titulo}</span>
       <span className="mt-auto flex flex-col gap-1">
         <ValorInfracao texto={valorCurto(b)} enquadrado={!!b.valor} preliminar={!!b.preliminar} />
         <span className={`inline-flex items-center gap-2 text-xs font-semibold ${vencida ? 'num-problema' : ''}`}>

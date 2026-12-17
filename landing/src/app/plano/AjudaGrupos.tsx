@@ -35,7 +35,7 @@ export function AjudaGrupos({ p }: { p: PlanoDados }) {
       </span>
       <span className="mt-1 block text-ink-soft">Cada grupo tem um teto de multa em % da receita da empresa, por infração.</span>
       <span className="mt-3 block divide-y divide-line">
-        {t.grupos.map((g) => <span key={g.grupo} className="flex items-baseline justify-between gap-3 py-1.5" title={g.trecho ?? undefined}>
+        {t.grupos.map((g) => <span key={g.grupo} className="flex items-baseline justify-between gap-3 py-1.5" data-dica={g.trecho ?? undefined}>
           <span>{g.rotulo}</span>
           <span className="text-right whitespace-nowrap"><strong>{g.pct != null ? `até ${pct(g.pct)}` : 'sem teto citado'}</strong> <span className="block text-xs text-ink-soft"><LinkFonte sha256={g.sha256} trecho={g.trecho}>{g.dispositivo ?? 'dispositivo a confirmar'}</LinkFonte></span></span>
         </span>)}

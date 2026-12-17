@@ -145,7 +145,7 @@ function Executiva({ normaId, setNormaId }: { normaId: NormaId; setNormaId: (id:
             <span className={`inline-flex items-center gap-2 text-xs font-bold ${vencida ? 'num-problema' : ''}`}>
               <span aria-hidden="true" className={`ponto ${vencida ? 'ponto-problema' : ''}`} />{l.prazoCurto}
             </span>
-            <span className="text-base leading-tight font-semibold" title={l.titulo.endsWith('…') ? l.frase : undefined}>{l.titulo}</span>
+            <span className="text-base leading-tight font-semibold" data-dica={l.titulo.endsWith('…') ? l.frase : undefined}>{l.titulo}</span>
             <span className="mt-auto"><ValorInfracao texto={valorDoBloco(l)} enquadrado={l.valor?.reais != null} preliminar={!!l.preliminar} className="text-[30px]" /></span>
             <span className="flex items-center justify-between border-t border-line pt-2.5 text-[13px] font-semibold">
               <span>{aberta ? 'Fechar' : 'Ver o que fazer'}</span><span aria-hidden="true" className="seta text-lg">{aberta ? '↑' : '↓'}</span>

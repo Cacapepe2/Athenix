@@ -68,7 +68,7 @@ export function AgentePainel({ b, chave, sessao, salvar, aplicar }: { b: BlocoPl
           const marcavel = sessao.fase === 'executado' && !p.ferramenta
           return <li key={i} className="flex items-start gap-2">
             {marcavel
-              ? <input type="checkbox" className="mt-1" checked={p.feito} onChange={() => salvar(marcarPasso(sessao, i))} aria-label={`Passo ${i + 1} feito`} />
+              ? <input type="checkbox" className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--cor-certo)]" checked={p.feito} onChange={() => salvar(marcarPasso(sessao, i))} aria-label={`Passo ${i + 1} feito`} />
               : <span className="mono w-5 shrink-0 text-ink-soft">{p.feito ? <Check aria-label="feito" className="num-certo h-4 w-4" /> : `${i + 1}.`}</span>}
             <span className={p.feito ? 'text-ink-soft' : ''}>{p.texto}
               {p.ferramenta && FERRAMENTAS[p.ferramenta].escreve && <span className="pilula pilula-mini ml-1.5">escreve</span>}

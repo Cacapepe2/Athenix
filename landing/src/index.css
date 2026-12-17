@@ -708,6 +708,118 @@ html {
   outline-offset: 1px;
 }
 
+/* Seletor próprio (shared/ui/Seletor.tsx) no lugar do <select> nativo: campo igual aos outros, lista em card,
+   opção escolhida em verde com marca, opção ativa (mouse ou teclado) com fundo de hover. */
+[data-area="app"] .seletor-botao {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-pagina);
+  color: var(--cor-texto);
+  font: inherit;
+  font-weight: 400;
+  cursor: pointer;
+}
+[data-area="app"] .seletor-botao:hover {
+  border-color: var(--cor-borda-forte);
+}
+[data-area="app"] .seletor-botao:focus-visible {
+  outline: 2px solid var(--cor-certo);
+  outline-offset: 1px;
+}
+[data-area="app"] .seletor-botao[aria-expanded="true"] {
+  border-color: var(--cor-certo);
+}
+[data-area="app"] .seletor-seta {
+  color: var(--cor-barra-media);
+  transition: transform 150ms ease;
+}
+[data-area="app"] .seletor-botao[aria-expanded="true"] .seletor-seta {
+  transform: rotate(180deg);
+}
+[data-area="app"] .seletor-lista {
+  position: absolute;
+  z-index: 30;
+  width: max-content;
+  min-width: 100%;
+  max-width: min(90vw, 28rem);
+  max-height: 18rem;
+  margin-top: 6px;
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  box-shadow: var(--sombra-cartao);
+  list-style: none;
+}
+[data-area="app"] .seletor-lista[hidden] {
+  display: none;
+}
+[data-area="app"] .seletor-opcao {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  padding-right: 8px;
+  border-radius: calc(var(--raio) - 4px);
+  color: var(--cor-texto);
+  cursor: pointer;
+}
+[data-area="app"] .seletor-opcao[data-ativa="true"] {
+  background: var(--cor-hover);
+}
+[data-area="app"] .seletor-opcao[aria-selected="true"] {
+  color: var(--cor-certo);
+  font-weight: 600;
+}
+[data-area="app"] .seletor-marca {
+  visibility: hidden;
+}
+[data-area="app"] .seletor-opcao[aria-selected="true"] .seletor-marca {
+  visibility: visible;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-area="app"] .seletor-seta {
+    transition: none;
+  }
+}
+
+/* Dica própria (shared/ui/Dicas.tsx) no lugar do title nativo. Fica fora do [data-area="app"] (vai para o <body>
+   ou para dentro do <dialog>), por isso é uma classe solta, usada só pelas telas do app. */
+.dica {
+  position: fixed;
+  z-index: 60;
+  max-width: min(22rem, calc(100vw - 16px));
+  padding: 6px 10px;
+  border-radius: var(--raio);
+  background: var(--cor-texto);
+  box-shadow: var(--sombra-cartao);
+  color: var(--cor-texto-invertido);
+  font-family: var(--fonte-base);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  animation: dica-entra 120ms ease-out;
+}
+@keyframes dica-entra {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dica {
+    animation: none;
+  }
+}
+
 /* Menu lateral da demo: item ativo com fundo verde suave, como ícone selecionado. */
 [data-area="app"] .menu-topico {
   padding-inline: 12px;
