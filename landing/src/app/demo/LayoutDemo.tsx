@@ -6,6 +6,8 @@ import { LogoMark } from '../../shared/ui/Logo'
 import { armazemDoNavegador } from '../../content/respostas'
 import { normaDaUrl, planos, type NormaId } from '../../content/plano'
 import { NORMAS, tituloCurto, urlDetalhe } from '../../content/executivo'
+import { Seletor } from '../../shared/ui/Seletor'
+import { Dicas } from '../../shared/ui/Dicas'
 import { buscarNaNorma } from '../../content/busca'
 
 export type PaginaDemo = 'inicio' | 'executivo' | 'tarefas' | 'plano'
@@ -25,13 +27,14 @@ export function LayoutDemo({ atual, children }: { atual: PaginaDemo; children: R
   // Login ligado e sem sessão: vai para a tela de login e volta para cá depois.
   useEffect(() => { if (estado === 'fora') location.replace(`/demo/entrar?volta=${encodeURIComponent(location.pathname + location.search + location.hash)}`) }, [estado])
   return <div data-area="app" className="min-h-screen print:block">
+    <Dicas />
     {(estado === 'verificando' || estado === 'fora') && <div className="verificando-acesso" role="status">Verificando acesso…</div>}
     <header className="z-30 border-b border-line bg-superficie print:hidden">
       <div className="mx-auto flex max-w-[1440px] items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-8">
         <a href="/" className="inline-flex min-h-11 shrink-0 items-center gap-2 text-xl font-bold"><LogoMark /><span className="hidden sm:inline">Athenix</span></a>
         <nav aria-label="Menu da demonstração" className="min-w-0 sm:ml-4">
           <ul className="flex items-center gap-1">
-            {ITENS.map((i) => <li key={i.id}><a href={norma !== 'rn1137' && (i.id === 'executivo' || i.id === 'plano' || i.id === 'tarefas') ? i.href + '?norma=' + norma : i.href} aria-current={i.id === atual ? 'page' : undefined} title={i.rotulo} className="menu-topico gap-2 px-2"><i.Icone aria-hidden="true" className="h-5 w-5 shrink-0" /><span className="max-md:sr-only">{i.rotulo}</span></a></li>)}
+            {ITENS.map((i) => <li key={i.id}><a href={norma !== 'rn1137' && (i.id === 'executivo' || i.id === 'plano' || i.id === 'tarefas') ? i.href + '?norma=' + norma : i.href} aria-current={i.id === atual ? 'page' : undefined} data-dica={i.rotulo} className="menu-topico gap-2 px-2"><i.Icone aria-hidden="true" className="h-5 w-5 shrink-0" /><span className="max-md:sr-only">{i.rotulo}</span></a></li>)}
           </ul>
         </nav>
         <span aria-hidden="true" className="ml-auto h-8 border-l border-line" />
@@ -50,8 +53,8 @@ function Conta({ usuario }: { usuario: Usuario }) {
     {usuario.foto
       ? <img src={usuario.foto} alt="" referrerPolicy="no-referrer" className="h-9 w-9 shrink-0 object-cover" style={{ borderRadius: 'var(--raio-ponto)' }} />
       : <span aria-hidden="true" className="numero-passo h-9 w-9 text-xs">{usuario.nome.slice(0, 2).toUpperCase()}</span>}
-    <span className="hidden max-w-[16ch] truncate text-sm font-semibold lg:inline" title={usuario.email}>{usuario.nome}</span>
-    <button type="button" className="botao-tema" aria-label={`Sair (${usuario.email})`} title="Sair" onClick={() => void sair()}><LogOut aria-hidden="true" className="h-4 w-4" /></button>
+    <span className="hidden max-w-[16ch] truncate text-sm font-semibold lg:inline" data-dica={usuario.email}>{usuario.nome}</span>
+    <button type="button" className="botao-tema" aria-label={`Sair (${usuario.email})`} data-dica="Sair" onClick={() => void sair()}><LogOut aria-hidden="true" className="h-4 w-4" /></button>
   </span>
 }
 
@@ -61,7 +64,7 @@ export function BotaoTema() {
   // O HTML pré-renderizado sai claro; depois de montar, lê o que o index.html já aplicou.
   useEffect(() => { setTema(document.documentElement.dataset.tema === 'escuro' ? 'escuro' : 'claro') }, [])
   const outro: TemaEscolhido = tema === 'escuro' ? 'claro' : 'escuro'
-  return <button type="button" className="botao-tema" aria-label={`Usar tema ${outro}`} title={`Tema ${outro}`} aria-pressed={tema === 'escuro'}
+  return <button type="button" className="botao-tema" aria-label={`Usar tema ${outro}`} data-dica={`Tema ${outro}`} aria-pressed={tema === 'escuro'}
     onClick={() => { escolherTema(outro); setTema(outro) }}>
     {tema === 'escuro' ? <Sun aria-hidden="true" className="h-5 w-5" /> : <Moon aria-hidden="true" className="h-5 w-5" />}
   </button>
@@ -126,11 +129,7 @@ function BuscarNaNorma() {
   const achados = useMemo(() => buscarNaNorma(planos[norma].obrigacoes, termo), [norma, termo])
   return <div className="flex flex-col gap-3 text-[15px]">
     <p className="rotulo">Busca no texto, sem IA</p>
-    <label className="flex flex-col gap-1 font-semibold">Norma
-      <select value={norma} onChange={(e) => setNorma(e.target.value as NormaId)} className="cartao min-h-11 bg-white px-3 font-normal">
-        {NORMAS.map((n) => <option key={n.id} value={n.id}>{n.rotulo}</option>)}
-      </select>
-    </label>
+    <Seletor rotulo="Norma" valor={norma} onChange={(v) => setNorma(v as NormaId)} opcoes={NORMAS.map((n) => ({ valor: n.id, rotulo: n.rotulo }))} />
     <label className="flex flex-col gap-1 font-semibold">Palavras
       <span className="relative flex items-center">
         <Search aria-hidden="true" className="pointer-events-none absolute left-3 h-4 w-4 text-ink-soft" />

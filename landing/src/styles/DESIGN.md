@@ -58,6 +58,8 @@ vermelho). Todo par de texto e fundo passa de 4,5:1 nos dois temas (o teste conf
 | Barra do topo com ícones | `LayoutDemo` + `.menu-topico` | Item ativo com fundo verde suave (`aria-current`) |
 | Card | `.cartao` | Contêiner com borda fina e canto de 16 px |
 | Bloco clicável | `.bloco` | Sobe 2 px com sombra suave no hover; aberto, borda e fundo verdes; `data-problema="true"` põe filete vermelho |
+| Seletor (no lugar do `<select>`) | `Seletor` (`shared/ui/Seletor.tsx`) + `.seletor-*` | Campo igual aos outros; lista em card; escolhida em verde com ✓; aceita ícone e dica por opção |
+| Dica (no lugar do `title`) | `data-dica="…"` + `Dicas` no `LayoutDemo` (`.dica`) | Balão com cores invertidas; mouse ou foco pelo teclado; não usar `title` nas telas do app |
 | Segmentado | `.seg` dentro de `role="group"` | Trilho cinza, opção ativa em verde (`aria-pressed`) |
 | Botão | `.botao`, principal `.botao-escuro` (verde cheio), `.botao-certo`, `.botao-remover` (vermelho) | |
 | Filtros como camadas | `.filtro` | Linha com ponto: vazio = desligado, verde aceso = ativo |

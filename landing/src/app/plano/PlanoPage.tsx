@@ -473,7 +473,7 @@ function ComoCalculamos() {
     <p><strong>Prontidão para fiscalização.</strong> {CRITERIO_PRONTIDAO}</p>
     <p>A ANEEL classifica cada infração em 5 grupos de gravidade (REN 846, o regulamento de multas). Cada grupo tem um teto de multa em % da receita da empresa.</p>
     <ul className="grid gap-2 sm:grid-cols-5" aria-label="Teto de multa por grupo">
-      {t.grupos.map((g) => <li key={g.grupo} className="border border-line px-3 py-2" title={g.trecho ?? undefined}>
+      {t.grupos.map((g) => <li key={g.grupo} className="border border-line px-3 py-2" data-dica={g.trecho ?? undefined}>
         <span className="block">{g.rotulo}</span>
         <strong className="block">{g.pct != null ? `até ${pct(g.pct)} da receita` : 'sem teto citado'}</strong>
         <span className="block text-xs text-ink-soft">REN 846, <LinkFonte sha256={g.sha256} trecho={g.trecho}>{g.dispositivo ?? 'dispositivo a confirmar'}</LinkFonte></span>
@@ -556,7 +556,7 @@ function Recomendamos({ t }: { t: Tema }) {
     <div className="mt-4 grid gap-4 text-sm sm:grid-cols-2">
       <div><h5 className="font-bold">O que guardar como prova</h5>
         {rec.provas.length ? <ul className="mt-1 space-y-1">{rec.provas.map((x) => <li key={x.id}><label className="flex min-h-11 cursor-pointer items-start gap-2 py-1">
-          <input type="checkbox" className="mt-1 h-5 w-5 shrink-0 accent-[var(--cor-texto)]" checked={marcadas.includes(x.id)} onChange={() => marcarProva(t.id, x.id)} /><span>{x.texto}</span></label></li>)}</ul> : <p className="mt-1">—</p>}
+          <input type="checkbox" className="mt-1 h-5 w-5 shrink-0 accent-[var(--cor-certo)]" checked={marcadas.includes(x.id)} onChange={() => marcarProva(t.id, x.id)} /><span>{x.texto}</span></label></li>)}</ul> : <p className="mt-1">—</p>}
         {rec.provas.length > 0 && <p className="mt-1 text-xs" aria-live="polite">Marque o que vocês já têm. {marcadas.length > 0 ? <strong>Provas em mãos neste tema: {pr.porTema[t.id].x} de {pr.porTema[t.id].y}.</strong> : 'Fica só no seu navegador.'}</p>}</div>
       <div className="space-y-3">
         {rec.efeito && <div><h5 className="font-bold">Efeito financeiro de agir</h5>

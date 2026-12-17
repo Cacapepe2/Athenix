@@ -11,6 +11,7 @@ import { armazemDoNavegador } from '../../content/respostas'
 import { UploadNorma } from './UploadNorma'
 import { useQuadro } from '../tarefas/useQuadro'
 import { abertasPorPessoa } from '../../content/quadro'
+import { Seletor } from '../../shared/ui/Seletor'
 import { adicionarIntegrante, AREAS_DO_TIME, areasPendentes, classeDoStatus, filtrarRadar, iniciais, LIMITE_CAMPO, normasDaDemo, situacaoDaArea, SISTEMAS, statusGeral, TIME, VOCE, type AreaPendente, type IndiceNormas, type Integrante, type RadarInlabs, type StatusGeral } from '../../content/inicio'
 
 // Os arquivos do gerador podem ainda não existir: o glob devolve {} e a página segue com o que há.
@@ -138,6 +139,7 @@ function Time({ areas }: { areas: AreaPendente[] }) {
   const [extras, setExtras] = useLocal<Integrante[]>('athenix:demo:time', [])
   const [aberto, setAberto] = useState(false)
   const [erro, setErro] = useState('')
+  const [areaNova, setAreaNova] = useState<string>(AREAS_DO_TIME[0])
   const { quadro } = useQuadro()
   const abertas = useMemo(() => abertasPorPessoa(quadro), [quadro])
   const adicionar = (e: FormEvent<HTMLFormElement>) => {
@@ -156,9 +158,7 @@ function Time({ areas }: { areas: AreaPendente[] }) {
     {aberto && <form id="novo-integrante" onSubmit={adicionar} className="cartao grid gap-3 p-4 text-[15px] sm:grid-cols-[1fr_1fr_1fr_auto] sm:items-end">
       <label className="flex flex-col gap-1 font-semibold">Nome<input name="nome" required minLength={2} maxLength={LIMITE_CAMPO} autoComplete="off" className="min-h-11 px-3 font-normal" /></label>
       <label className="flex flex-col gap-1 font-semibold">Cargo<input name="cargo" maxLength={LIMITE_CAMPO} autoComplete="off" placeholder="Opcional" className="min-h-11 px-3 font-normal" /></label>
-      <label className="flex flex-col gap-1 font-semibold">Área
-        <select name="area" required defaultValue={AREAS_DO_TIME[0]} className="min-h-11 px-3 font-normal">{AREAS_DO_TIME.map((a) => <option key={a}>{a}</option>)}</select>
-      </label>
+      <Seletor rotulo="Área" name="area" valor={areaNova} onChange={setAreaNova} larguraMin="w-full" opcoes={AREAS_DO_TIME.map((a) => ({ valor: a, rotulo: a }))} />
       <span className="flex gap-2"><button type="submit" className="botao botao-escuro">Adicionar</button><button type="button" className="botao" onClick={() => setAberto(false)}>Cancelar</button></span>
       <p role="alert" className="num-problema text-sm sm:col-span-4">{erro}</p>
     </form>}
@@ -183,7 +183,7 @@ function Pessoa({ p, areas, nota, tarefas, remover }: { p: Integrante; areas: Ar
   return <li className="cartao flex items-center gap-3 p-3 text-sm">
     <span aria-hidden="true" className="numero-passo h-11 w-11">{iniciais(p.nome)}</span>
     <span className="flex min-w-0 flex-1 flex-col"><strong>{p.nome} <span className="text-xs font-semibold text-ink-soft">({nota})</span></strong><span>{p.cargo} · {p.area}</span><span className="font-semibold">{situacaoDaArea(p.area, areas)}</span><ContagemTarefas n={tarefas} /></span>
-    {remover && <button type="button" className="botao-tema" aria-label={`Remover ${p.nome}`} title="Remover" onClick={remover}><X aria-hidden="true" className="h-4 w-4" /></button>}
+    {remover && <button type="button" className="botao-tema" aria-label={`Remover ${p.nome}`} data-dica="Remover" onClick={remover}><X aria-hidden="true" className="h-4 w-4" /></button>}
   </li>
 }
 

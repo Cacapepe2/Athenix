@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState, type DragEvent } from 'react'
-import { Circle, CircleCheckBig, CircleDashed, CircleDot, Eye, GripVertical, UserRound, X } from 'lucide-react'
+import { GripVertical, UserRound, UserRoundX, X } from 'lucide-react'
 import { LayoutDemo } from '../demo/LayoutDemo'
 import { LinkFonte } from '../../shared/ui/LinkFonte'
 import { NORMAS } from '../../content/executivo'
@@ -8,14 +8,14 @@ import { iniciais, VOCE } from '../../content/inicio'
 import type { BlocoPlano } from '../../content/filtros'
 import { atribuir, chaveIssue, codigoIssue, colunaDe, COLUNAS, estadoDe, mover, type Coluna } from '../../content/quadro'
 import { useQuadro } from './useQuadro'
+import { Seletor } from '../../shared/ui/Seletor'
+import { IconeStatus } from './IconeStatus'
 import { AgentePainel, useAgente } from './AgentePainel'
 import { iniciar, type Sessao } from '../../content/agente'
 
 // Tarefas (/demo/tarefas): quem faz cada parte do plano completo. Cada issue é um dever da distribuidora;
 // arrastar troca a etapa; sem responsável, fica em Pendentes. Tudo fica no navegador (content/quadro.ts).
 // Levar um card para "Em andamento" pela primeira vez chama o agente da fase 0 (AgentePainel.tsx).
-const ICONE: Record<Coluna, typeof Circle> = { pendente: CircleDashed, 'a-fazer': Circle, andamento: CircleDot, revisao: Eye, concluida: CircleCheckBig }
-const COR: Record<Coluna, string> = { pendente: 'text-ink-soft', 'a-fazer': 'text-ink-soft', andamento: 'text-certo', revisao: 'text-certo', concluida: 'text-certo' }
 const rotuloNorma = (r: string) => r.replace('/2025', '').replace('/2026', '')
 
 export function TarefasPage() {
@@ -80,11 +80,7 @@ function Quadro() {
           <button type="button" className="seg" aria-pressed={!soMinhas} onClick={() => setSoMinhas(false)}>Todas</button>
           <button type="button" className="seg" aria-pressed={soMinhas} onClick={() => setSoMinhas(true)}>Minhas</button>
         </div>
-        <label className="flex items-center gap-2 text-sm font-semibold">Área
-          <select value={area} onChange={(e) => setArea(e.target.value)} className="min-h-11 px-3 font-normal">
-            <option value="todas">Todas</option>{areas.map((a) => <option key={a}>{a}</option>)}
-          </select>
-        </label>
+        <div className="text-sm"><Seletor rotulo="Área" emLinha valor={area} onChange={setArea} opcoes={[{ valor: 'todas', rotulo: 'Todas' }, ...areas.map((a) => ({ valor: a, rotulo: a }))]} /></div>
       </div>
     </header>
 
@@ -93,13 +89,12 @@ function Quadro() {
     <div className="grid auto-cols-[minmax(272px,1fr)] grid-flow-col gap-4 overflow-x-auto pb-2">
       {COLUNAS.map((c) => {
         const lista = porColuna(c.id)
-        const Icone = ICONE[c.id]
         return <section key={c.id} aria-labelledby={`coluna-${c.id}`} data-sobre={sobre === c.id} className="coluna flex min-h-[420px] flex-col gap-3 p-3"
           onDragOver={(e) => { e.preventDefault(); e.dataTransfer.dropEffect = 'move'; setSobre(c.id) }}
           onDragLeave={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setSobre(null) }}
           onDrop={(e) => soltar(e, c.id)}>
           <h2 id={`coluna-${c.id}`} className="flex items-center gap-2 px-1 text-[15px] font-semibold">
-            <Icone aria-hidden="true" className={`h-4 w-4 ${COR[c.id]}`} />{c.rotulo}
+            <IconeStatus coluna={c.id} />{c.rotulo}
             <span className={`text-sm font-normal ${c.id === 'pendente' && lista.length ? 'num-problema' : 'text-ink-soft'}`}>{lista.length}</span>
             {c.ajuda && <span className="ml-auto text-xs font-normal text-ink-soft">{c.ajuda}</span>}
           </h2>
@@ -122,8 +117,8 @@ function Quadro() {
 }
 
 function Avatar({ nome }: { nome: string | null }) {
-  if (!nome) return <span title="Sem responsável" className="grid h-7 w-7 shrink-0 place-items-center border border-dashed border-borda text-ink-soft" style={{ borderRadius: 'var(--raio-ponto)' }}><UserRound aria-hidden="true" className="h-4 w-4" /></span>
-  return <span title={nome} className="numero-passo h-7 w-7 text-[11px]">{nome === VOCE.nome ? <UserRound aria-hidden="true" className="h-4 w-4" /> : iniciais(nome)}</span>
+  if (!nome) return <span role="img" aria-label="Sem responsável" data-dica="Sem responsável" className="grid h-7 w-7 shrink-0 place-items-center border border-dashed border-borda text-ink-soft" style={{ borderRadius: 'var(--raio-ponto)' }}><UserRound aria-hidden="true" className="h-4 w-4" /></span>
+  return <span role="img" aria-label={nome} data-dica={nome} className="numero-passo h-7 w-7 text-[11px]">{nome === VOCE.nome ? <UserRound aria-hidden="true" className="h-4 w-4" /> : iniciais(nome)}</span>
 }
 
 function Card({ b, codigo, responsavel, abrir }: { b: BlocoPlano; codigo: string; responsavel: string | null; abrir: () => void }) {
@@ -147,30 +142,24 @@ function Card({ b, codigo, responsavel, abrir }: { b: BlocoPlano; codigo: string
 const STATUS: Record<Coluna, string> = { pendente: 'Pendente', 'a-fazer': 'A fazer', andamento: 'Em andamento', revisao: 'Em revisão', concluida: 'Concluída' }
 
 function Detalhe({ b, codigo, coluna, responsavel, pessoas, moverPara, atribuirA, sessao, salvar, aplicar, fechar }: { b: BlocoPlano; codigo: string; coluna: Coluna; responsavel: string | null; pessoas: string[]; moverPara: (c: Coluna) => void; atribuirA: (p: string | null) => void; sessao: Sessao | undefined; salvar: (s: Sessao) => void; aplicar: Parameters<typeof AgentePainel>[0]['aplicar']; fechar: () => void }) {
-  const IconeStatus = ICONE[coluna]
   return <div className="flex flex-col gap-4 text-[15px]">
     <div className="flex items-start justify-between gap-3">
       <div className="flex min-w-0 flex-col gap-1">
         <span className="mono text-xs text-ink-soft">{codigo} · {b.normaRotulo}</span>
         <h2 id="titulo-issue" className="text-xl leading-snug font-bold">{b.frase}</h2>
         <span className="flex flex-wrap items-center gap-2 text-sm">
-          <span className={`pilula pilula-mini ${coluna === 'pendente' ? 'pilula-problema' : 'pilula-certo'}`}><IconeStatus aria-hidden="true" className="h-3.5 w-3.5" />{STATUS[coluna]}</span>
+          <span className={`pilula pilula-mini ${coluna === 'pendente' ? 'pilula-problema' : 'pilula-certo'}`}><IconeStatus coluna={coluna} className="h-3.5 w-3.5" herdaCor />{STATUS[coluna]}</span>
           <span className="text-ink-soft">{responsavel ? <>com <strong className="text-obsidian">{responsavel}</strong></> : 'sem responsável'}</span>
         </span>
       </div>
       <button type="button" className="botao-tema" aria-label="Fechar" onClick={fechar}><X aria-hidden="true" className="h-4 w-4" /></button>
     </div>
     <div className="grid gap-3 sm:grid-cols-2">
-      <label className="flex flex-col gap-1 font-semibold">Atualizar status
-        <select value={coluna} onChange={(e) => moverPara(e.target.value as Coluna)} className="min-h-11 px-3 font-normal">
-          {COLUNAS.map((c) => <option key={c.id} value={c.id}>{STATUS[c.id]}{c.id === 'pendente' ? ' (tira o responsável)' : ''}</option>)}
-        </select>
-      </label>
-      <label className="flex flex-col gap-1 font-semibold">Atualizar responsável
-        <select value={responsavel ?? ''} onChange={(e) => atribuirA(e.target.value || null)} className="min-h-11 px-3 font-normal">
-          <option value="">Ninguém (volta para Pendente)</option>{pessoas.map((p) => <option key={p}>{p}</option>)}
-        </select>
-      </label>
+      <Seletor rotulo="Atualizar status" valor={coluna} onChange={(v) => moverPara(v as Coluna)}
+        opcoes={COLUNAS.map((c) => ({ valor: c.id, rotulo: STATUS[c.id], dica: c.id === 'pendente' ? 'Tira o responsável' : undefined, icone: <IconeStatus coluna={c.id} /> }))} />
+      <Seletor rotulo="Atualizar responsável" valor={responsavel ?? ''} onChange={(v) => atribuirA(v || null)}
+        opcoes={[{ valor: '', rotulo: 'Ninguém', dica: 'Volta para Pendente', icone: <UserRoundX aria-hidden="true" className="h-4 w-4 shrink-0 text-ink-soft" /> },
+          ...pessoas.map((p) => ({ valor: p, rotulo: p, icone: <UserRound aria-hidden="true" className="h-4 w-4 shrink-0 text-ink-soft" /> }))]} />
     </div>
     <dl className="grid gap-3 sm:grid-cols-2">
       <div><dt className="rotulo">Área (sugestão)</dt><dd>{b.area}{b.areaOrigem === 'ia' ? ' · sugerida pela IA' : ''}</dd></div>
