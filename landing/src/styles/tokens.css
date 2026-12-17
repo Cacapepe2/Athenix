@@ -66,6 +66,7 @@
   --espaco-rotulo: 0.08em; /* rótulo pequeno em caixa-alta */
   --sombra-cartao: 0 6px 20px rgb(0 0 0 / 8%);
   --cor-veu: rgb(0 0 0 / 55%); /* fundo atrás de diálogos */
+  --cor-faixa: #f5f5f3; /* faixa de fundo que separa seções longas e painéis dentro de cards (telas do app) */
 }
 
 /* Telas da demo (data-area="app" no LayoutDemo): bordas finas, cantos maiores e pílulas. A landing não muda. */
@@ -94,6 +95,7 @@
   --cor-limpar-borda: #6b5a1a;
   --cor-limpar-hover: #332a0a;
   --cor-linha-suave: #2e2e2e;
+  --cor-faixa: #151515;
   --cor-hover: #262626;
   --cor-barra-teto: #f2f2f2;
   --cor-barra-media: #a3a3a3;

@@ -820,6 +820,23 @@ html {
   }
 }
 
+/* Leitura de páginas longas: .faixa pinta a seção de ponta a ponta (sem rolagem lateral: a sombra larga é cortada
+   pelo clip-path só nas laterais); .painel-tom separa blocos dentro de um card; .limite-leitura segura a linha
+   em ~75 caracteres (50 a 75 é a faixa de leitura confortável). */
+[data-area="app"] .faixa {
+  padding-block: 2.5rem;
+  background: var(--cor-faixa);
+  box-shadow: 0 0 0 100vmax var(--cor-faixa);
+  clip-path: inset(0 -100vmax);
+}
+[data-area="app"] .painel-tom {
+  border-radius: var(--raio);
+  background: var(--cor-faixa);
+}
+[data-area="app"] .limite-leitura {
+  max-width: 75ch;
+}
+
 /* Menu lateral da demo: item ativo com fundo verde suave, como ícone selecionado. */
 [data-area="app"] .menu-topico {
   padding-inline: 12px;
