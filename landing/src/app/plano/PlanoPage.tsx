@@ -278,7 +278,7 @@ export function PlanoPage() {
       <footer className="border-t border-line pt-6 text-sm text-ink-soft">{plano.aviso} Iniciativa em validação. Não constitui parecer jurídico. <a className="botao ml-2 print:hidden" href="/">← Voltar à Athenix</a></footer>
     </main></div>}
     <Relatorio ativo={imprimindo} fim={fimRelatorio} diag={diag} sim={sim} modo={modo} />
-    <div role="note" className="z-30 border-t md:fixed md:inset-x-0 md:bottom-0 lg:left-60 border-line bg-obsidian/95 px-4 py-2.5 text-center text-xs leading-snug text-ivory print:hidden">
+    <div role="note" className="faixa-nota z-30 border-t border-line px-4 py-2.5 text-center text-xs leading-snug text-obsidian md:fixed md:inset-x-0 md:bottom-0 print:hidden">
       Iniciativa em validação · títulos resumidos por IA · não constitui parecer jurídico
     </div>
   </Cenario.Provider></RespostasProvider></LayoutDemo>

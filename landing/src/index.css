@@ -836,6 +836,10 @@ html {
 [data-area="app"] .limite-leitura {
   max-width: 75ch;
 }
+/* Aviso fixo no rodapé do plano ("Iniciativa em validação"): largura toda, no mesmo tom da faixa. */
+[data-area="app"] .faixa-nota {
+  background: var(--cor-faixa);
+}
 
 /* Menu lateral da demo: item ativo com fundo verde suave, como ícone selecionado. */
 [data-area="app"] .menu-topico {
