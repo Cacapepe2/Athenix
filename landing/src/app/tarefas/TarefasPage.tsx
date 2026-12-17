@@ -8,9 +8,12 @@ import { iniciais, VOCE } from '../../content/inicio'
 import type { BlocoPlano } from '../../content/filtros'
 import { atribuir, chaveIssue, codigoIssue, colunaDe, COLUNAS, estadoDe, mover, type Coluna } from '../../content/quadro'
 import { useQuadro } from './useQuadro'
+import { AgentePainel, useAgente } from './AgentePainel'
+import { iniciar, type Sessao } from '../../content/agente'
 
 // Tarefas (/demo/tarefas): quem faz cada parte do plano completo. Cada issue é um dever da distribuidora;
 // arrastar troca a etapa; sem responsável, fica em Pendentes. Tudo fica no navegador (content/quadro.ts).
+// Levar um card para "Em andamento" pela primeira vez chama o agente da fase 0 (AgentePainel.tsx).
 const ICONE: Record<Coluna, typeof Circle> = { pendente: CircleDashed, 'a-fazer': Circle, andamento: CircleDot, revisao: Eye, concluida: CircleCheckBig }
 const COR: Record<Coluna, string> = { pendente: 'text-ink-soft', 'a-fazer': 'text-ink-soft', andamento: 'text-certo', revisao: 'text-certo', concluida: 'text-certo' }
 const rotuloNorma = (r: string) => r.replace('/2025', '').replace('/2026', '')
@@ -27,6 +30,7 @@ function Quadro() {
   const [sobre, setSobre] = useState<Coluna | null>(null)
   const [aviso, setAviso] = useState('')
   const { blocos, quadro, setQuadro, pessoas } = useQuadro()
+  const { sessoes, salvar } = useAgente()
   const dialogo = useRef<HTMLDialogElement>(null)
 
   const daNorma = useMemo(() => blocos.filter((b) => b.norma === norma), [blocos, norma])
@@ -49,6 +53,9 @@ function Quadro() {
     setQuadro(r.quadro, norma)
     const rot = COLUNAS.find((c) => c.id === destino)!.rotulo
     setAviso(`Movida para ${rot}${r.atribuiu ? ' e atribuída a você (sem responsável não sai de Pendentes)' : ''}.`)
+    // Pegou o card: o agente lê a demanda na hora (só na primeira vez; depois, a sessão continua de onde parou).
+    const b = destino === 'andamento' && !sessoes[chave] ? daNorma.find((x) => chaveIssue(x) === chave) : undefined
+    if (b) { salvar(iniciar(b, chave)); abrir(chave) }
   }
   const soltar = (e: DragEvent<HTMLElement>, destino: Coluna) => {
     e.preventDefault()
@@ -56,7 +63,7 @@ function Quadro() {
     const chave = e.dataTransfer.getData('text/plain')
     if (chave) moverPara(chave, destino)
   }
-  const abrir = (chave: string) => { setAberta(chave); dialogo.current?.showModal() }
+  const abrir = (chave: string) => { setAberta(chave); if (!dialogo.current?.open) dialogo.current?.showModal() }
 
   return <main id="tarefas" className="mx-auto flex max-w-[1600px] flex-col gap-6 px-4 pt-6 pb-12 sm:px-8">
     <header className="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-5">
@@ -104,10 +111,11 @@ function Quadro() {
       })}
     </div>
 
-    <dialog ref={dialogo} aria-labelledby="titulo-issue" className="cartao m-auto w-[min(94vw,560px)] bg-superficie p-5 text-obsidian" onClose={() => setAberta(null)}>
+    <dialog ref={dialogo} aria-labelledby="titulo-issue" className="cartao m-auto w-[min(94vw,720px)] bg-superficie p-5 text-obsidian" onClose={() => setAberta(null)}>
       {sel && <Detalhe b={sel} codigo={codigoIssue(sel.norma, posicao.get(sel.id) ?? 0)} coluna={colunaDe(quadro, chaveIssue(sel))} responsavel={estadoDe(quadro, chaveIssue(sel)).responsavel} pessoas={pessoas.map((p) => p.nome)}
         moverPara={(c) => moverPara(chaveIssue(sel), c)}
         atribuirA={(p) => { setQuadro(atribuir(quadro, chaveIssue(sel), p), norma); setAviso(p ? `Atribuída a ${p}.` : 'Sem responsável: voltou para Pendentes.') }}
+        sessao={sessoes[chaveIssue(sel)]} salvar={salvar} aplicar={(a) => moverPara(chaveIssue(sel), a.destino)}
         fechar={() => dialogo.current?.close()} />}
     </dialog>
   </main>
@@ -135,7 +143,7 @@ function Card({ b, codigo, responsavel, abrir }: { b: BlocoPlano; codigo: string
   </li>
 }
 
-function Detalhe({ b, codigo, coluna, responsavel, pessoas, moverPara, atribuirA, fechar }: { b: BlocoPlano; codigo: string; coluna: Coluna; responsavel: string | null; pessoas: string[]; moverPara: (c: Coluna) => void; atribuirA: (p: string | null) => void; fechar: () => void }) {
+function Detalhe({ b, codigo, coluna, responsavel, pessoas, moverPara, atribuirA, sessao, salvar, aplicar, fechar }: { b: BlocoPlano; codigo: string; coluna: Coluna; responsavel: string | null; pessoas: string[]; moverPara: (c: Coluna) => void; atribuirA: (p: string | null) => void; sessao: Sessao | undefined; salvar: (s: Sessao) => void; aplicar: Parameters<typeof AgentePainel>[0]['aplicar']; fechar: () => void }) {
   return <div className="flex flex-col gap-4 text-[15px]">
     <div className="flex items-start justify-between gap-3">
       <div className="flex min-w-0 flex-col gap-1">
@@ -164,5 +172,6 @@ function Detalhe({ b, codigo, coluna, responsavel, pessoas, moverPara, atribuirA
     </div>}
     {b.fazer && <p className="text-sm"><span className="num-certo font-bold">✓</span> {b.fazer.texto} <span className="text-xs font-semibold text-ink-soft">Sugestão (IA)</span></p>}
     <a href={b.link} className="botao self-start">Ver no plano completo →</a>
+    <AgentePainel b={b} chave={chaveIssue(b)} sessao={sessao} salvar={salvar} aplicar={aplicar} />
   </div>
 }
